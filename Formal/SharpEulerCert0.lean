@@ -1,0 +1,44 @@
+import SharpEulerBox
+
+/-! R11 and R12. Closed cover of row 1. The kernel evaluates
+the inequalities for each of the 131 leaves. -/
+namespace Colouring.Continuum.Residual.Euler
+open Colouring.Dyadic
+open Colouring.Sharp.Cover (BoxLo BoxHi)
+
+set_option maxHeartbeats 12000000
+set_option maxRecDepth 8192
+
+private theorem row0_split0 : Covered (Box.span (80/1000) (90/1000)) (Box.span (65/1000) (68/1000)) (176/1000) (BoxLo (BoxLo (Box.span 0 1))) := by
+  refine ⟨(.w (.w .leaf (.w .leaf .leaf)) (.w (.w .leaf .leaf) (.w (.w .leaf .leaf) (.w .leaf (.x .leaf .leaf))))), ?_⟩
+  decide +kernel
+
+private theorem row0_split1 : Covered (Box.span (80/1000) (90/1000)) (Box.span (65/1000) (68/1000)) (176/1000) (BoxLo (BoxLo (BoxHi (BoxLo (Box.span 0 1))))) := by
+  refine ⟨(.w (.w (.x .leaf .leaf) (.x (.y .leaf .leaf) .leaf)) (.w (.x (.y .leaf .leaf) (.y .leaf .leaf)) (.x (.y .leaf .leaf) (.y .leaf .leaf)))), ?_⟩
+  decide +kernel
+
+private theorem row0_split2 : Covered (Box.span (80/1000) (90/1000)) (Box.span (65/1000) (68/1000)) (176/1000) (BoxHi (BoxLo (BoxHi (BoxLo (Box.span 0 1))))) := by
+  refine ⟨(.w (.w (.x (.y (.w .leaf .leaf) (.w .leaf .leaf)) (.y .leaf .leaf)) (.x (.y (.w .leaf .leaf) (.w .leaf .leaf)) (.y (.w .leaf .leaf) (.w .leaf .leaf)))) (.w (.x (.y (.w .leaf .leaf) (.w .leaf .leaf)) (.y (.w .leaf .leaf) (.w .leaf .leaf))) (.x (.y (.w .leaf .leaf) (.w .leaf .leaf)) (.y (.w .leaf .leaf) (.w .leaf .leaf))))), ?_⟩
+  decide +kernel
+
+private theorem row0_split3 : Covered (Box.span (80/1000) (90/1000)) (Box.span (65/1000) (68/1000)) (176/1000) (BoxLo (BoxLo (BoxHi (BoxHi (BoxLo (Box.span 0 1)))))) := by
+  refine ⟨(.w (.x (.y (.w .leaf (.x .leaf .leaf)) (.w (.x .leaf .leaf) (.x .leaf .leaf))) (.y (.w (.x .leaf .leaf) (.x .leaf .leaf)) (.w (.x .leaf .leaf) (.x .leaf .leaf)))) (.x (.y (.w (.x .leaf .leaf) (.x .leaf .leaf)) (.w (.x .leaf .leaf) (.x .leaf .leaf))) (.y (.w (.x .leaf .leaf) (.x .leaf .leaf)) (.w (.x .leaf .leaf) (.x .leaf .leaf))))), ?_⟩
+  decide +kernel
+
+private theorem row0_split4 : Covered (Box.span (80/1000) (90/1000)) (Box.span (65/1000) (68/1000)) (176/1000) (BoxHi (BoxLo (BoxHi (BoxHi (BoxLo (Box.span 0 1)))))) := by
+  refine ⟨(.w (.x (.y (.w (.x .leaf .leaf) (.x .leaf .leaf)) (.w (.x .leaf .leaf) (.x .leaf .leaf))) (.y (.w (.x .leaf .leaf) (.x .leaf .leaf)) (.w (.x .leaf .leaf) (.x .leaf .leaf)))) (.x (.y (.w (.x .leaf .leaf) (.x .leaf .leaf)) (.w (.x .leaf .leaf) (.x .leaf .leaf))) (.y (.w (.x .leaf .leaf) (.x .leaf .leaf)) (.w (.x .leaf .leaf) (.x .leaf .leaf))))), ?_⟩
+  decide +kernel
+
+private theorem row0_split5 : Covered (Box.span (80/1000) (90/1000)) (Box.span (65/1000) (68/1000)) (176/1000) (BoxHi (BoxHi (BoxHi (BoxLo (Box.span 0 1))))) := by
+  refine ⟨(.w (.w (.x (.y (.w (.x .leaf .leaf) .leaf) (.w .leaf .leaf)) (.y (.w .leaf .leaf) .leaf)) (.x (.y .leaf .leaf) .leaf)) (.w (.x .leaf .leaf) .leaf)), ?_⟩
+  decide +kernel
+
+private theorem row0_split6 : Covered (Box.span (80/1000) (90/1000)) (Box.span (65/1000) (68/1000)) (176/1000) (BoxHi (Box.span 0 1)) := by
+  refine ⟨.leaf, ?_⟩
+  decide +kernel
+
+theorem cert0 : Covered (Box.span (80/1000) (90/1000)) (Box.span (65/1000) (68/1000)) (176/1000) (Box.span 0 1) :=
+  (joinW (joinW row0_split0 (joinW (joinW row0_split1 row0_split2) (joinW (joinW row0_split3 row0_split4) row0_split5))) row0_split6)
+
+#print axioms cert0
+end Colouring.Continuum.Residual.Euler
