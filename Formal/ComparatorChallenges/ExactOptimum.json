@@ -1,0 +1,16 @@
+{
+  "challenge_module": "ComparatorChallenges.ExactOptimum",
+  "solution_module": "Solution.ExactOptimum",
+  "theorem_names": [
+    "Colouring.Challenge.exact_optimum",
+    "Colouring.Challenge.parameters_exist",
+    "Colouring.Challenge.attained"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

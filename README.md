@@ -1,26 +1,43 @@
 # The exact optimum for 2-coloring cycles in one round
 
-Paris Moschovakos (CERN), with two frontier AI models
+This repository contains a machine-checked proof, in Lean 4, of the result
+below. The result was obtained by Paris Moschovakos (CERN) with two
+frontier AI models.
 
-Flin, Raevskaya, Stimpert, Suomela and Yang showed in March 2026
-([arXiv:2603.04235](https://arxiv.org/abs/2603.04235)) that the best one-round
-randomized algorithm for 2-coloring a directed cycle leaves a fraction p* of
-monochromatic edges with 0.23879 ≤ p* < 0.24118. The exact value was open.
+## Result
 
-I found it together with two frontier AI models.
+In one round on a directed cycle of length at least four, every node draws an
+independent uniform random label and applies a common measurable rule to its
+own label and those of its two neighbors to choose one of two colors. Let p*
+be the least expected fraction of monochromatic edges. Flin, Raevskaya,
+Stimpert, Suomela and Yang ([arXiv:2603.04235](https://arxiv.org/abs/2603.04235))
+proved 0.23879 ≤ p* < 0.24118. The exact value is
 
     p* = 1/4 − u(1−u)²/16 = 0.2411583850844628...
 
-Here r is the positive root of r³ + 3r = 1 and u is the root of
-(4 − 6r²)u³ − 9u² + 6u − 1 = 0 near 0.2546. An explicit algorithm attains it.
+where r is the positive root of r³ + 3r = 1 and u is the unique root of
+(4 − 6r²)u³ − 9u² + 6u − 1 = 0 in (0.2546266, 0.2546267). An explicit rule
+attains it.
 
-The proof is in Lean 4. It builds from source, passes a full kernel replay and
-uses only the three standard axioms `propext`, `Classical.choice` and
-`Quot.sound`. The problem definitions are those of Suomela and coauthors,
-unchanged.
+## Status
 
-There is no human-readable proof yet, and no outside mathematician has
-reviewed it.
+This repository is best read as research data: a statement and a
+machine-checked proof of it, produced with AI models. No outside
+mathematician has reviewed it. The checks below establish that Lean accepts
+the proof. They do not replace a reading of the statement, and they say
+nothing about parts that are not formalized. Corrections will be recorded in
+[HISTORY.md](HISTORY.md).
+
+On credit, precedence and concurrent work we defer to the community.
+
+| Item | State |
+|---|---|
+| Formal proof | Complete, with no `sorry` in the proof |
+| Axioms | `propext`, `Classical.choice`, `Quot.sound` |
+| Kernel replay | Passed, with `leanchecker --fresh` |
+| Statement | Uses the definitions of Flin et al. unchanged. A standalone statement is in `Formal/ComparatorChallenges` |
+| Human-readable proof | Upper bound only. For the lower bound there is an outline, [OUTLINE.md](OUTLINE.md) |
+| Outside review | None |
 
 ## The theorems
 
@@ -49,19 +66,36 @@ def Parameters (x k : ℝ) : Prop :=
 def P (k : ℝ) := 1/4 - k*(1-k)^2/16
 ```
 
-`Parameters` has exactly one solution, by `parameters` and `parameters_unique`.
+`Parameters` has exactly one solution, by `parameters` and
+`parameters_unique`.
 
-## What to read
+How to read these statements:
 
-Three short files show exactly what is claimed.
-
-- `Formal/Flin.lean`: the model and `pStar`. These are the definitions of
+- `ClassicalAlgorithm`, `p` and `pStar` are the definitions of
   [suomela/2-coloring-1-round](https://github.com/suomela/2-coloring-1-round),
-  copied unchanged.
-- `Formal/Target.lean`: `Parameters`, `P` and the statement `Exact`.
-- `Formal/TreeExact.lean`: the final theorems.
+  excerpted with the definitions unchanged into `Formal/Flin.lean`. A
+  `ClassicalAlgorithm` is a Borel measurable map from three labels in [0,1]
+  to two colors. `p` is the probability that the rule agrees on two
+  overlapping windows of four independent uniform labels. `pStar` is the
+  infimum of `p` over all such maps.
+- The value of p* is `pStar_exact`, and equally the first part of
+  `unrestricted_optimum`.
+- Attainment, and minimality over every `ClassicalAlgorithm`, are
+  `tree_optimal`.
+- `IsLeast uniformScores (P k)` is the same minimum for rules that are
+  measurable for the completed product measure. `Formal/Bridge.lean` defines
+  `uniformScores` and relates it to `pStar`.
+- `Tree.u` is defined in `Formal/TreeConstants.lean`.
 
-## Check it yourself
+The formal witness `Colouring.Tree.algorithm` is the nested construction of
+the paper written with other conventions. The low block is the top interval,
+the retained cube lies at the bottom of the high cube at every depth, the
+local rule outputs one at a strict maximum of the center, and the colors are
+reversed at each child. The correspondence between the two descriptions is
+not formalized. Lean proves the value for the witness. The paper proves it
+for the rule as written there.
+
+## Checking the proof
 
 You need Git, [elan](https://github.com/leanprover/elan) and Python 3.
 
@@ -71,20 +105,58 @@ lake exe cache get
 python3 recheck.py --only-fresh
 ```
 
-The first command fetches the pinned Mathlib build. The second copies the
-sources to a fresh folder, compiles all 1,485 modules, prints the axioms of
-782 declarations and replays everything from an empty environment with
-`leanchecker --fresh`. It ends with `Fresh replay passed`. Expect several
-hours on a laptop.
+The first command fetches the pinned Mathlib build. The script copies the
+sources to a fresh folder and compiles the root module `Results` with its
+project imports, 1,485 modules in all. It rejects `sorry`, `admit`,
+`native_decide`, `axiom`, `unsafe` and `implemented_by` in every module it
+builds. It compiles `Audit.lean`, which prints the axioms of 782
+declarations, and then runs `leanchecker --fresh -v Results`, which replays
+the whole environment, Mathlib included, in the kernel. A successful run ends
+with `Fresh replay passed`.
 
-Lean 4.34.1 and Mathlib `d13f23b` are pinned in `Formal/lean-toolchain` and
-`Formal/lake-manifest.json`.
+Of the 782 axiom reports, 780 list `propext`, `Classical.choice` and
+`Quot.sound`, one lists `propext` alone and one lists no axiom. The theorems
+above are among the 780.
+
+The replay uses the Lean kernel itself, started from an empty environment. It
+is not a second, independent kernel.
+
+A run from a fresh installation of the toolchain and a fresh clone took about
+two and a half hours on a laptop. Lean and Mathlib are pinned in
+`Formal/lean-toolchain` and `Formal/lake-manifest.json`.
+
+## Standalone statement
+
+`Formal/ComparatorChallenges/ExactOptimum.lean` states the result in three
+theorems without proofs. It imports only `Flin.lean` and Mathlib, so it can be
+read without the rest of the project. `Formal/Solution/ExactOptimum.lean`
+proves the same three statements from the theorems above. See
+[Formal/ComparatorChallenges/README.md](Formal/ComparatorChallenges/README.md)
+for how the two are compared and for the state of the check with
+[Comparator](https://github.com/leanprover/comparator).
+
+## Outline of the proof
+
+[OUTLINE.md](OUTLINE.md) lists, for each step of the proof of the lower
+bound, the Lean files and declarations that carry it.
+`Formal/formalization.yaml` is a catalogue entry for the project.
+
+## Citation
+
+```bibtex
+@misc{Moschovakos2026ExactOptimum,
+  author = {Paris Moschovakos},
+  title = {The exact optimum for 2-coloring cycles in one round},
+  howpublished = {Machine-checked proof, \url{https://github.com/parasxos/2-coloring-1-round-optimum}},
+  year = {2026}
+}
+```
 
 ## Credit
 
-The problem, the bounds and the Lean definitions of the model are due to
-Flin, Raevskaya, Stimpert, Suomela and Yang. The exact value and its proof
-were found and formalized with two frontier AI models.
+The bounds that this result closes and the Lean definitions of the model are
+due to Flin, Raevskaya, Stimpert, Suomela and Yang. Thanks to the authors of
+Lean 4, Mathlib and the other imported libraries.
 
 ## License
 
