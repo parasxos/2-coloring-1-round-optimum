@@ -1,0 +1,21 @@
+start 11:44:43
+Build completed successfully (8924 jobs).
+real	0m9.829s
+user	0m9.758s
+Building ComparatorChallenges.ExactOptimum
+[landrun:warn] 2026/12/16 10:45:59 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (8925 jobs).
+[landrun:warn] 2026/12/16 10:46:06 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Colouring.Challenge.exact_optimum, Colouring.Challenge.parameters_exist, Colouring.Challenge.attained, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, 
+Building Solution.ExactOptimum
+[landrun:warn] 2026/12/16 10:46:15 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Build completed successfully (10406 jobs).
+[landrun:warn] 2026/12/16 11:10:18 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Colouring.Challenge.exact_optimum, Colouring.Challenge.parameters_exist, Colouring.Challenge.attained, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, 
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+real	36m44.683s
+user	119m54.202s
+comparator exit 0
+end 12:22:44

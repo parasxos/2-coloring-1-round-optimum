@@ -35,7 +35,7 @@ On credit, precedence and concurrent work we defer to the community.
 | Formal proof | Complete, with no `sorry` in the proof |
 | Axioms | `propext`, `Classical.choice`, `Quot.sound` |
 | Kernel replay | Passed, with `leanchecker --fresh` |
-| Statement | Uses the definitions of Flin et al. unchanged. A standalone statement is in `Formal/ComparatorChallenges` |
+| Statement | Uses the definitions of Flin et al. unchanged. A standalone statement is in `Formal/ComparatorChallenges`, and Comparator accepts the proof of it |
 | Human-readable proof | Upper bound only. For the lower bound there is an outline, [OUTLINE.md](OUTLINE.md) |
 | Outside review | None |
 
@@ -130,10 +130,9 @@ two and a half hours on a laptop. Lean and Mathlib are pinned in
 `Formal/ComparatorChallenges/ExactOptimum.lean` states the result in three
 theorems without proofs. It imports only `Flin.lean` and Mathlib, so it can be
 read without the rest of the project. `Formal/Solution/ExactOptimum.lean`
-proves the same three statements from the theorems above. See
+proves the same three statements from the theorems above. [Comparator](https://github.com/leanprover/comparator) accepts the pair. See
 [Formal/ComparatorChallenges/README.md](Formal/ComparatorChallenges/README.md)
-for how the two are compared and for the state of the check with
-[Comparator](https://github.com/leanprover/comparator).
+for how to repeat that check.
 
 ## Outline of the proof
 

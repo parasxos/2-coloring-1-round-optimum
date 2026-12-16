@@ -36,8 +36,28 @@ This comparison has no sandbox and does not replay the proofs in the kernel.
 ## Comparator
 
 `ExactOptimum.json` is a configuration for
-[Comparator](https://github.com/leanprover/comparator). It has not been run.
-Comparator needs Linux, and it builds both modules with `lake build`, which
-requires every module of the project to be a Lake target. This project is
-compiled by `recheck.py` and not by Lake. Until that changes, the comparison
-above is the available check of the statement.
+[Comparator](https://github.com/leanprover/comparator). Comparator builds the
+two modules in a sandbox, exports the three theorems, checks that the proved
+statements are the challenge statements, that only the permitted axioms are
+used, and replays the proofs in the Lean kernel.
+
+It passed on 16 December 2026 in a Linux container built from the
+`Dockerfile` in this folder, which holds Lean 4.34.1, Comparator and
+lean4export at v4.34.0, and landrun. The run ended with
+`Your solution is okay!` after about half an hour on 12 cores, most of it the
+build.
+A summary of its output is in `evidence/`. The Mathlib build used in that run
+came from `lake exe cache get`.
+
+To repeat it on Linux, with `comparator`, `landrun` and `lean4export` on
+`PATH`, run from `Formal/`:
+
+```sh
+lake exe cache get
+lake env comparator ComparatorChallenges/ExactOptimum.json
+```
+
+Every module of the proof is listed as a Lake target in `lakefile.toml` for
+this purpose. The sandbox cannot read folders that Docker shares from macOS,
+so inside a container the project has to be copied to the container's own
+file system or to a volume first.

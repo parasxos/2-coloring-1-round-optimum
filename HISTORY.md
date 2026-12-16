@@ -10,6 +10,7 @@ in the Git history.
 - Added an outline of the proof by Lean file (`OUTLINE.md`) and a catalogue
   entry (`Formal/formalization.yaml`).
 - Rewrote the README. Added a citation entry and this file.
+- Listed every module of the proof as a Lake target (`Formal/lakefile.toml`) and ran Comparator on the standalone statement. It accepts the proof.
 - No change to the proof.
 
 ## 13 December 2026
