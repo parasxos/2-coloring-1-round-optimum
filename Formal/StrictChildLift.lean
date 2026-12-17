@@ -1,6 +1,11 @@
-import StrictChildRaw
-import StrictTopDual
-import RemovalScore
+module
+
+public import StrictChildRaw
+public import StrictTopDual
+public import RemovalScore
+
+@[expose] public section
+
 
 /-! E05. Realize the actual high child as an inward-pointing rule on
 the unit interval. The unrestricted loss is rescaled in dimension four. -/

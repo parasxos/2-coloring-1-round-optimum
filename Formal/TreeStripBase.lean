@@ -1,4 +1,9 @@
-import TreeStripPrice
+module
+
+public import TreeStripPrice
+
+@[expose] public section
+
 
 /-! A09. The terminal representative already has a pure first block
 of width b. The plateau test and both outer traces give its decisions. -/

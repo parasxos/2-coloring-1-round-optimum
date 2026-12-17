@@ -1,4 +1,9 @@
-import SharpSupportPrelude
+module
+
+public import SharpSupportPrelude
+
+@[expose] public section
+
 
 /-! W08. Scalar consequences of the Euler identity, the two payments,
 the parent exchange and deletion at the price of the retained interval.

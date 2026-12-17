@@ -1,4 +1,9 @@
-import SharpHighEvent
+module
+
+public import SharpHighEvent
+
+@[expose] public section
+
 
 /-! Four consecutive ranks with an inserted type. Only two
 placements of a single H, two placements of two H's and one
@@ -17,7 +22,7 @@ private lemma full_diff {S : Set Triple} (hh : MeasurableSet S) (h : S ≤ᵐ[la
   rw [measureReal_sdiff' hh]
   have he : g ∪ S =ᵐ[law₃ μ] g := by
     filter_upwards [h] with p hp
-    exact propext (or_iff_left_of_imp hp)
+    exact or_iff_left_of_imp hp
   rw [measureReal_congr he]
 
 private lemma left_mass (μ : Measure I) [IsFiniteMeasure μ] (hb : MeasurableSet B) :

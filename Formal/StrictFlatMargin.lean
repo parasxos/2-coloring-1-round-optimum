@@ -1,4 +1,9 @@
-import StrictFlatEntry
+module
+
+public import StrictFlatEntry
+
+@[expose] public section
+
 
 /-! A14. Use the slack in the length condition to separate all hit columns from the lower cutoff. -/
 open Set MeasureTheory Filter

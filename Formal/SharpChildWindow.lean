@@ -1,4 +1,9 @@
-import SharpChildCommon
+module
+
+public import SharpChildCommon
+
+@[expose] public section
+
 
 /-! W13. The common displacement bound and the impossibility of
 a reversed gap of at least .07 within this range. -/

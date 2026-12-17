@@ -1,4 +1,9 @@
-import GapBase
+module
+
+public import GapBase
+
+@[expose] public section
+
 
 /-! No surplus from the separated pair even when the crossing is at the
 left endpoint. With no overflow the two product terms combine exactly. -/

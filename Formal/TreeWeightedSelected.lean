@@ -1,7 +1,12 @@
-import TreeTransportFinal
-import TreeWeightedPremium
-import StrictPlateauLayer
-import SharpProjectionTail
+module
+
+public import TreeTransportFinal
+public import TreeWeightedPremium
+public import StrictPlateauLayer
+public import SharpProjectionTail
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -18,8 +23,7 @@ theorem select_row (ha:Alternating f) (hs:OneAtTies (1-(r:ℝ)) f) (hp:0<r) :
   rw [tailWidth,←outBand_zero ha]
   apply measureReal_congr
   filter_upwards [hi,hr] with y hy hw
-  change ((inDeg f (i,y):ℝ)=1) = ((outDeg f (i,y):ℝ)=0)
-  apply propext
+  change (inDeg f (i,y):ℝ)=1 ↔ (outDeg f (i,y):ℝ)=0
   constructor
   · intro hn
     by_contra ht
@@ -31,7 +35,7 @@ theorem select_row (ha:Alternating f) (hs:OneAtTies (1-(r:ℝ)) f) (hp:0<r) :
     have hne : (outDeg f (z,i):ℝ)≠0 := fun h =>
       hu.not_ge ((lowerCut_le_upperTrace f (lt_of_le_of_ne z.2.1 hn.symm)).trans
         (le_of_outDeg_zero ha h))
-    refine propext (iff_of_true (hs.mpr ?_) (mem_univ _))
+    refine iff_of_true (hs.mpr ?_) (mem_univ _)
     change (inDeg f (z,i):ℝ)+outDeg f (i,y)≤_
     rw [hd,add_zero]
     exact hz hne

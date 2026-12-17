@@ -1,4 +1,9 @@
-import TreeCollapseSlots
+module
+
+public import TreeCollapseSlots
+
+@[expose] public section
+
 
 /-! F03. Separate the adjacent ordered pairs and the surviving
 nonadjacent contribution. The latter uses the changed middle law

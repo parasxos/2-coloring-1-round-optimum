@@ -1,4 +1,9 @@
-import SharpStripCutoff
+module
+
+public import SharpStripCutoff
+
+@[expose] public section
+
 
 /-! A07. Both the vertical weight and the amount missing from a row
 are nondecreasing. Their covariance is enough, without choosing an

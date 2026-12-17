@@ -1,6 +1,11 @@
-import TreeEndpoint
-import SharpBorder
-import Full
+module
+
+public import TreeEndpoint
+public import SharpBorder
+public import Full
+
+@[expose] public section
+
 
 /-!
 C04. One-sided endpoint identity for compressed contact rules.

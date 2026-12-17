@@ -1,4 +1,9 @@
-import SharpCap
+module
+
+public import SharpCap
+
+@[expose] public section
+
 
 /-! E02 and the scalar conclusion of E03. The functional inputs from
 the equal-cut plateau, truncation and reweighting lemmas are listed

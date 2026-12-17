@@ -1,4 +1,9 @@
-import SharpSupportScale
+module
+
+public import SharpSupportScale
+
+@[expose] public section
+
 
 /-! W04. Sharpened localization and the two extension margins in
 the original units of the parent. -/

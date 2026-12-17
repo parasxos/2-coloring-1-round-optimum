@@ -1,4 +1,9 @@
-import StrictAnchorKernel
+module
+
+public import StrictAnchorKernel
+
+@[expose] public section
+
 
 /-! W00. The two nominal costs and both exact surplus terms are integrable. -/
 open Set MeasureTheory Filter

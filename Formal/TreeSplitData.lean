@@ -1,5 +1,10 @@
-import TreeSplitMark
-import TreeStripExtension
+module
+
+public import TreeSplitMark
+public import TreeStripExtension
+
+@[expose] public section
+
 
 /-! A09. Local hypotheses for a split in original coordinates.
 Only the sections touching the block and the unchanged exterior

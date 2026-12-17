@@ -1,5 +1,10 @@
-import StrictAnchorLocal
-import SharpChildDiscriminant
+module
+
+public import StrictAnchorLocal
+public import SharpChildDiscriminant
+
+@[expose] public section
+
 
 /-! W00. Pointwise analysis follows only after averaging, including at ties. -/
 open Set MeasureTheory Filter

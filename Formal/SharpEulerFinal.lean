@@ -1,5 +1,10 @@
-import SharpEulerCost
-import SharpCubicReady
+module
+
+public import SharpEulerCost
+public import SharpCubicReady
+
+@[expose] public section
+
 
 /-! R11 and R12. In the complementary range of stopping prefixes,
 the raw Euler price strictly misses its required value. -/

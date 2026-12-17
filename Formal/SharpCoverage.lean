@@ -1,4 +1,9 @@
-import SharpChecker
+module
+
+public import SharpChecker
+
+@[expose] public section
+
 
 /-! A closed cover certificate is a tree of dyadic bisections. The
 midpoint belongs to both children. No grid restriction on the

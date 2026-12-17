@@ -1,5 +1,10 @@
-import LowInitial
-import TreeTrade
+module
+
+public import LowInitial
+public import TreeTrade
+
+@[expose] public section
+
 
 /-! P12 and P14. All twelve sections of the two endpoint classes.
 The terminal interval can be strictly shorter than the top projection. -/

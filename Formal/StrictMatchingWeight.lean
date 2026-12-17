@@ -1,4 +1,9 @@
-import StrictMatchingShell
+module
+
+public import StrictMatchingShell
+
+@[expose] public section
+
 /-!
 Scalar normalization and weighting for the large-gap branch of K06.
 All inputs are explicit. In particular neither an active-pair test nor

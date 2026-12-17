@@ -1,4 +1,9 @@
-import TreeMatchForm
+module
+
+public import TreeMatchForm
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

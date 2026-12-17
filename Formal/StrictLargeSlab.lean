@@ -1,5 +1,10 @@
-import StrictLargeMass
-import LargePrimitive
+module
+
+public import StrictLargeMass
+public import LargePrimitive
+
+@[expose] public section
+
 
 /-! A12. Integration of one pure strip, also for trial rules with no optimality assumptions. -/
 open Set MeasureTheory Filter

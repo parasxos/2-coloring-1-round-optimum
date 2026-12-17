@@ -1,4 +1,9 @@
-import StrictLiftIncome
+module
+
+public import StrictLiftIncome
+
+@[expose] public section
+
 
 /-! W11–W18. Kernel transposition and the exact sum of the two lower endpoint placements. -/
 open Set MeasureTheory Filter

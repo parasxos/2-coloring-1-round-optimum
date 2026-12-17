@@ -1,5 +1,10 @@
-import StrictPlateauTail
-import ZeroMatch
+module
+
+public import StrictPlateauTail
+public import ZeroMatch
+
+@[expose] public section
+
 
 /-! Z07. Add the central bound to both outer bounds, using the common
 overflow cap. The resulting estimate holds with any R ≥ q/u. -/

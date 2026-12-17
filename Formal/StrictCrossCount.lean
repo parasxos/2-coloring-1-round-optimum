@@ -1,4 +1,9 @@
-import StrictCrossActions
+module
+
+public import StrictCrossActions
+
+@[expose] public section
+
 
 /-! R07. The reset installs exactly the geometry used in the crossing test. -/
 open Set MeasureTheory Filter
@@ -28,7 +33,6 @@ lemma ring_count : piece g (extendRule g h l β) (σ l) \ piece g (extendRule g 
     my.quasiMeasurePreserving.ae (volume.ae_ne (σ β)),
     mz.quasiMeasurePreserving.ae (volume.ae_ne (σ β))]
     with v hv hx hy hz
-  apply propext
   constructor
   · intro hm
     obtain ⟨hh,h₁,h₂,h₃⟩ := hm.1

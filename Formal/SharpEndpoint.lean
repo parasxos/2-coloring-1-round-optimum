@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-!
 S06 in verification/review-v1/REPAIRS.md (4328fb3).

@@ -1,4 +1,9 @@
-import TreeStrip
+module
+
+public import TreeStrip
+
+@[expose] public section
+
 
 /-!
 The rule uses the same ordering of blocks at every stage, with the colours

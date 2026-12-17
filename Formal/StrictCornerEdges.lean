@@ -1,4 +1,9 @@
-import StrictCornerMiddle
+module
+
+public import StrictCornerMiddle
+
+@[expose] public section
+
 
 /-! W09. Absolute width caps give a contact neighborhood with no additional low bits. -/
 open Set MeasureTheory Filter

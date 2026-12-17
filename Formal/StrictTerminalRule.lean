@@ -1,4 +1,9 @@
-import StrictTerminalFirst
+module
+
+public import StrictTerminalFirst
+
+@[expose] public section
+
 
 /-! P09. The limiting rule clamps proper thresholds at m and leaves
 a complete column complete. The outer positions use the upper traces. -/

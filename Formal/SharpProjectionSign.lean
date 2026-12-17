@@ -1,5 +1,10 @@
-import SharpProjectionCut
-import TreeTopAxis
+module
+
+public import SharpProjectionCut
+public import TreeTopAxis
+
+@[expose] public section
+
 
 /-! P04. Including equality in the top sign requires the endpoint
 tie theorem. Both degree bounds must be strictly below one when the
@@ -72,7 +77,7 @@ theorem plateau_sign (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 f)
         linarith only [hm,g,hv,l]
     apply Subtype.ext
     have eq : {z | f (p.1,z,p.2) = true} =ᵐ[volume] univ :=
-      he.mono (fun _ hz => propext (iff_of_true hz (mem_univ _)))
+      he.mono (fun _ hz => iff_of_true hz (mem_univ _))
     change volume.real {z | f (p.1,z,p.2) = true} = 1
     rw [measureReal_congr eq,probReal_univ]
 

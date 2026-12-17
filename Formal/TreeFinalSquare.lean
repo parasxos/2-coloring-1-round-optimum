@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! The last two clipped minima in the refined estimate of alt-contact §2.
 For an upper estimate, the coefficient of their difference can always

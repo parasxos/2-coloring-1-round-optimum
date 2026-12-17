@@ -1,5 +1,10 @@
-import SharpChildRaw
-import TreeWeightedEdges
+module
+
+public import SharpChildRaw
+public import TreeWeightedEdges
+
+@[expose] public section
+
 
 /-! W10. Assemble the two edge estimates together with the actual
 shell trial, without choosing an orientation. -/

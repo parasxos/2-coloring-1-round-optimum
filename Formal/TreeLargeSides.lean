@@ -1,6 +1,11 @@
-import StrictOneFlatInitial
-import TreeLargeBlocks
-import TreeLargeChange
+module
+
+public import StrictOneFlatInitial
+public import TreeLargeBlocks
+public import TreeLargeChange
+
+@[expose] public section
+
 
 /-! A13. Exterior sections for the restricted comparison. -/
 open Set MeasureTheory Filter

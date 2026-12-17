@@ -1,5 +1,10 @@
-import SharpChecker
-import TreeBoxBasic
+module
+
+public import SharpChecker
+public import TreeBoxBasic
+
+@[expose] public section
+
 
 /-! No assumption that the intervals contain solutions is used to
 select the trial parameters. At each step the old box must enclose

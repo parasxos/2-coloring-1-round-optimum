@@ -1,4 +1,9 @@
-import StrictWeightedCount
+module
+
+public import StrictWeightedCount
+
+@[expose] public section
+
 
 /-! W07. The exact unweighted score in the residual, without assuming independent optimality there. -/
 open Set MeasureTheory Filter
@@ -16,7 +21,6 @@ include a b c
 theorem breadth_collision : Tree.J (piece g g (σ l))=collision h (breadth g l) := by
   have he : piece g h (σ l) =ᵐ[volume] piece g g (σ l) := by
     filter_upwards [c.blocks.residual] with v hv
-    apply propext
     by_cases hm : v∈hcube (tailSet g (σ l))
     · have hh : h v = g v := hv hm.1.2 hm.2.1.2 hm.2.2.2
       simp only [piece,event,mem_inter_iff,mem_compl_iff,mem_setOf_eq,hh]

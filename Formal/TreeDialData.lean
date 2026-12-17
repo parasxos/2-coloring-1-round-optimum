@@ -1,4 +1,9 @@
-import TreeDialStrict
+module
+
+public import TreeDialStrict
+
+@[expose] public section
+
 open Set MeasureTheory Filter
 open scoped unitInterval Classical
 noncomputable section

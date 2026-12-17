@@ -1,6 +1,11 @@
-import StrictContact
-import CompactCut
-import Low
+module
+
+public import StrictContact
+public import CompactCut
+public import Low
+
+@[expose] public section
+
 
 /-!
 C02. A full-column transition and the one-sided upper cut coincide.

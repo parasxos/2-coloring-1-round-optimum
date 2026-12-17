@@ -1,5 +1,10 @@
-import StrictMatchLayer
-import SharpMatchBlocks
+module
+
+public import StrictMatchLayer
+public import SharpMatchBlocks
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

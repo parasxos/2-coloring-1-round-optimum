@@ -1,4 +1,9 @@
-import SharpCubicRows
+module
+
+public import SharpCubicRows
+
+@[expose] public section
+
 
 /-! R11. A quartic remainder identity gives a uniform tangent
 minorant and an explicit estimate at each endpoint. -/

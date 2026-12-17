@@ -1,5 +1,10 @@
-import LargeFaces
-import SharpLargeCost
+module
+
+public import LargeFaces
+public import SharpLargeCost
+
+@[expose] public section
+
 
 /-! A12. The two exact integrals whose difference is the directed score. -/
 open Set MeasureTheory Filter

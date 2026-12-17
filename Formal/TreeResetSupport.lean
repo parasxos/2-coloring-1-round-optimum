@@ -1,4 +1,9 @@
-import TreeResetMean
+module
+
+public import TreeResetMean
+
+@[expose] public section
+
 
 /-! F04 and F05. The change in the joint moment is exactly the change
 in the mean times the mass above the smaller cut. Both the original

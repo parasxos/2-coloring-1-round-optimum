@@ -1,4 +1,9 @@
-import StrictLiftIntegral
+module
+
+public import StrictLiftIntegral
+
+@[expose] public section
+
 
 /-! W11–W18. Delete the low class at arbitrary masses without appealing to a stationarity equation. -/
 open Set MeasureTheory Filter
@@ -24,7 +29,7 @@ lemma split_box (hV:Bounded V) (hs:MeasurableSet S) (x:I) :
     box v S univ V=box v S (Iio x) V+box v S (Ioi x) V := by
   have he : S ×ˢ (univ:Set I)=ᵐ[volume] S ×ˢ (Iio x∪Ioi x) := by
     filter_upwards [measurePreserving_snd.quasiMeasurePreserving.ae (split_rank x)] with z hz
-    exact propext (and_congr Iff.rfl (iff_of_eq hz))
+    exact and_congr Iff.rfl hz
   have hd : Disjoint (S ×ˢ Iio x) (S ×ˢ Ioi x) :=
     disjoint_left.mpr fun p h h' => lt_asymm (show p.2<x from h.2) h'.2
   rw [box,setIntegral_congr_set he,Set.prod_union,setIntegral_union hd (hs.prod measurableSet_Ioi)

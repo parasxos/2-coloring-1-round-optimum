@@ -1,4 +1,9 @@
-import TreeSwapRegions
+module
+
+public import TreeSwapRegions
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical

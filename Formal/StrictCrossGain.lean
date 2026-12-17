@@ -1,5 +1,10 @@
-import StrictCrossScalar
-import LargeSum
+module
+
+public import StrictCrossScalar
+public import LargeSum
+
+@[expose] public section
+
 
 /-! R04. Allow an overshooting final strip and charge the retained part at the matching interval. -/
 open Set MeasureTheory Filter

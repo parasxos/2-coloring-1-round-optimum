@@ -1,4 +1,9 @@
-import SharpKernelScalar
+module
+
+public import SharpKernelScalar
+
+@[expose] public section
+
 
 /-! A05. Coarse localization under failure, without an interval
 cover. Retaining the lower bound on B improves the gap inequality

@@ -1,5 +1,10 @@
-import TreeOrdered
-import SharpMarked
+module
+
+public import TreeOrdered
+public import SharpMarked
+
+@[expose] public section
+
 
 /-! A09. Exact simultaneous replacement at a measurable family of
 ordered pairs. The end-pair interaction is zero as soon as the

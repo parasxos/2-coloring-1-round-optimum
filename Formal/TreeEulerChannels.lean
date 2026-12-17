@@ -1,4 +1,9 @@
-import TreeEulerResponse
+module
+
+public import TreeEulerResponse
+
+@[expose] public section
+
 
 /-! R10. A common intermediate rank in the two interface decisions
 gives the joint column. Its remaining term is the band cube. -/

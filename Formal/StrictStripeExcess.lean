@@ -1,6 +1,11 @@
-import StrictStripeGain
-import SharpKernelInitial
-import DeleteCount
+module
+
+public import StrictStripeGain
+public import SharpKernelInitial
+public import DeleteCount
+
+@[expose] public section
+
 
 /-! A04. Ordered pair tests near the two cuts. The price at each
 omitted incoming action is at least the square side. Above the side,

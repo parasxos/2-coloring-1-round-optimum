@@ -1,4 +1,9 @@
-import StrictEulerOrdered
+module
+
+public import StrictEulerOrdered
+
+@[expose] public section
+
 
 /-! R10. One-sided edge limits and vanishing integral defects for both ordered comparisons. -/
 open Set MeasureTheory Filter

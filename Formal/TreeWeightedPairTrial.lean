@@ -1,5 +1,10 @@
-import TreeWeightedPairRows
-import StrictCornerPrice
+module
+
+public import TreeWeightedPairRows
+public import StrictCornerPrice
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical

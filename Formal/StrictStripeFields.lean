@@ -1,5 +1,10 @@
-import StrictStripeMark
-import TreeEndpoint
+module
+
+public import StrictStripeMark
+public import TreeEndpoint
+
+@[expose] public section
+
 /-! Express both the marked and the original score through the same
 two-dimensional integrals. -/
 open Set MeasureTheory Filter

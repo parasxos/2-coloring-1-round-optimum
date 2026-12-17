@@ -1,5 +1,10 @@
-import StrictLiftJoint
-import StrictLiftBase
+module
+
+public import StrictLiftJoint
+public import StrictLiftBase
+
+@[expose] public section
+
 
 /-! W11–W18. Homogeneous cancellation of the scaled optimal value under the strip identity. -/
 open Set MeasureTheory Filter

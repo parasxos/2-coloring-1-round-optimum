@@ -1,4 +1,9 @@
-import StrictLiftDelta
+module
+
+public import StrictLiftDelta
+
+@[expose] public section
+
 
 /-! W11–W18. Two transported charges of the selected incoming interface. -/
 open Set MeasureTheory Filter

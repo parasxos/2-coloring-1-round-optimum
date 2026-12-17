@@ -1,4 +1,9 @@
-import LowTrace
+module
+
+public import LowTrace
+
+@[expose] public section
+
 
 /-! P12. The concentrated rules are ordered after identifying the
 support of their center bits. Their common mean forces equality. -/

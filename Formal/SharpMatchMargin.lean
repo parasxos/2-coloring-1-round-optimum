@@ -1,4 +1,9 @@
-import SharpMatchBinary
+module
+
+public import SharpMatchBinary
+
+@[expose] public section
+
 
 /-! W17. The positive area and displaced projection terms are kept
 separate. These two homogeneous estimates pay the rest of the loss. -/

@@ -1,5 +1,10 @@
-import SharpKernelSquare
-import SharpKernelScalar
+module
+
+public import SharpKernelSquare
+public import SharpKernelScalar
+
+@[expose] public section
+
 
 /-! P16. The signed central estimate, before adding the estimate
 of the lower objective, supplies the needed upper charge directly. -/

@@ -1,5 +1,10 @@
-import StrictIntervalData
-import StrictPairedExcess
+module
+
+public import StrictIntervalData
+public import StrictPairedExcess
+
+@[expose] public section
+
 
 /-! R11. A low-mark variation preserves the global mean through every ordered reset. -/
 open Set MeasureTheory Filter
@@ -40,7 +45,7 @@ lemma same_terms {g h: Rule} {r:I}
         · exact he.2.1.1
         · exact he.2.2.1.1
         exact he.2.2.2.1
-      exact congrArg (Removal.mask (Iic r) i.succ x*·) (weighted_equal (iff_of_eq hx) (he _) (he _))
+      exact congrArg (Removal.mask (Iic r) i.succ x*·) (weighted_equal hx (he _) (he _))
     simp [marginal,Removal.mask,h]
   filter_upwards [order4_pres.quasiMeasurePreserving.ae hj] with x hx
   apply Finset.sum_congr rfl
@@ -54,7 +59,7 @@ lemma same_terms {g h: Rule} {r:I}
       · exact he.2.2.1.1
       · exact he.2.2.2.1.1
       exact he.2.2.2.2.1
-    exact congrArg (Removal.mask (Iic r) i x*·) (weighted_equal (iff_of_eq hx) (he _) (he _))
+    exact congrArg (Removal.mask (Iic r) i x*·) (weighted_equal hx (he _) (he _))
   simp [marginal,Removal.mask,h]
 
 include a b

@@ -1,4 +1,9 @@
-import StrictTerminalPair
+module
+
+public import StrictTerminalPair
+
+@[expose] public section
+
 
 /-! P09. An average of feasible rules attaining the lexicographic
 minimum is concentrated on rules at that minimum. -/

@@ -1,5 +1,10 @@
-import RemovalPairs
-import SharpAssembly
+module
+
+public import RemovalPairs
+public import SharpAssembly
+
+@[expose] public section
+
 
 /-! Deleting the initial class leaves an admissible unnormalized rule.
 The calculation only uses the two low-pair formulas and the null products. -/

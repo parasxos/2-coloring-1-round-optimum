@@ -1,4 +1,9 @@
-import TreeWeightedGeometry
+module
+
+public import TreeWeightedGeometry
+
+@[expose] public section
+
 
 /-! W15. Localize the positive central charge to the actual terminal
 rectangle. In particular its lower boundary is L, not the cut q. -/

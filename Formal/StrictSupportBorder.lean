@@ -1,5 +1,10 @@
-import StrictSupportTrace
-import TreeEulerLowPin
+module
+
+public import StrictSupportTrace
+public import TreeEulerLowPin
+
+@[expose] public section
+
 
 /-! W02. The necessary scalar support tests force a strict gap on both missing borders. -/
 open Set MeasureTheory Filter

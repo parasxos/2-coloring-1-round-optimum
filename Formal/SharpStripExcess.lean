@@ -1,4 +1,9 @@
-import SharpStripWeights
+module
+
+public import SharpStripWeights
+
+@[expose] public section
+
 
 /-! A07. Accumulated excess for the last trace. The paid excess is
 controlled both by its total mass and by how far the full rows

@@ -1,5 +1,10 @@
-import StrictWideFinal
-import StrictTie
+module
+
+public import StrictWideFinal
+public import StrictTie
+
+@[expose] public section
+
 
 /-! W05. The anchor ranks below both cuts rule out every tie in the residual and its interfaces. -/
 open Set MeasureTheory Filter

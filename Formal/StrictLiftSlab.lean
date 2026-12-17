@@ -1,4 +1,9 @@
-import StrictLiftRect
+module
+
+public import StrictLiftRect
+
+@[expose] public section
+
 
 /-! W11–W18. Signed increments of the retained mass and the retained collision on a full strip. -/
 open Set MeasureTheory Filter
@@ -26,7 +31,7 @@ theorem single_slab :
   have he : piece g h r \ piece g h d=ᵐ[volume] midSet g d r∪E := by
     refine (single_diff a b c.blocks k).trans ?_
     filter_upwards [last_rect a c d r] with u hu
-    exact propext (or_congr Iff.rfl (iff_of_eq hu))
+    exact or_congr Iff.rfl hu
   have hs : Disjoint (midSet g d r) E := disjoint_left.mpr fun _ h h'=>h'.2.2.1.not_gt h.2.2.2
   have hm : MeasurableSet E := measurableSet_Ioo.prod (measurableSet_Ioo.prod measurableSet_Ioo)
   have hi := (pow3 hv).int

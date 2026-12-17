@@ -1,4 +1,9 @@
-import TreeLargeInputs
+module
+
+public import TreeLargeInputs
+
+@[expose] public section
+
 
 /-! A13. Direct cubic tangent bounds for the low area. -/
 

@@ -1,5 +1,10 @@
-import SharpLargeSubstitute
-import Removal
+module
+
+public import SharpLargeSubstitute
+public import Removal
+
+@[expose] public section
+
 
 /-! A12 §6. Integrating a sum of single-rank substitutions.
 An optimal rule's centered payoff has zero summed marginal.

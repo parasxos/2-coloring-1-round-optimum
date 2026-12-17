@@ -1,4 +1,9 @@
-import StrictHingeData
+module
+
+public import StrictHingeData
+
+@[expose] public section
+
 
 /-! W05. Equality of the support length on the initial interval fills each allowed section. -/
 open Set MeasureTheory Filter
@@ -20,7 +25,7 @@ lemma full_mask {S T:Set I} {p:I→Prop} (hs:MeasurableSet S) (ht:MeasurableSet 
   rw [integral_indicator_one hp,measureReal_def,Measure.restrict_apply hp] at hw
   have hm := set_same (hp.inter hs) ht (fun z hz => he z hz.2 hz.1) hw
   filter_upwards [hm] with z hz h'
-  exact ((iff_of_eq hz).mpr h').1
+  exact (hz.mpr h').1
 
 lemma mask_transfer {S T:Set I} {p:Pair→Prop}
     (hs:MeasurableSet S) (ht:MeasurableSet T) (hp:MeasurableSet {z|p z})
@@ -49,7 +54,7 @@ theorem level_in :
       (measurable_const.prodMk measurable_id)) (fun y hy => in_support a.flat.alt hi.1.2 hy)
     (hx hi).1
   filter_upwards [he,left_eq a c] with y hy hh h
-  exact hy (by_contra fun e => h.2 ((iff_of_eq hh).mpr ⟨h.1,e⟩))
+  exact hy (by_contra fun e => h.2 (hh.mpr ⟨h.1,e⟩))
 
 theorem level_out :
     ∀ᵐ v:Pair,v.1∈J g l \ rightSet g l → v.2∈initial g l → outDeg g v≤l := by
@@ -65,7 +70,7 @@ theorem level_out :
         (measurable_id.prodMk measurable_const)) (fun y hy => out_support a.flat.alt hy hi.1.2)
       (hx hi).2
     filter_upwards [hu,right_eq a c] with y hy hh h
-    exact hy (by_contra fun e => h.2 ((iff_of_eq hh).mpr ⟨h.1,e⟩))
+    exact hy (by_contra fun e => h.2 (hh.mpr ⟨h.1,e⟩))
   exact (mp.quasiMeasurePreserving.ae he).mono fun _ hv hx hy => hv hy hx
 
 #print axioms level_in

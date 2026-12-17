@@ -1,6 +1,11 @@
-import StrictTerminalSelected
-import SharpProjectionSign
-import SharpProjectionInverse
+module
+
+public import StrictTerminalSelected
+public import SharpProjectionSign
+public import SharpProjectionInverse
+
+@[expose] public section
+
 
 /-! P09. Strict coefficient bounds for every potential loss of trace.
 The left-hand bound uses the sign test at the new rule, whose opposite

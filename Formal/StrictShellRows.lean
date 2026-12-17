@@ -1,5 +1,10 @@
-import StrictShellBand
-import TreeStripEarly
+module
+
+public import StrictShellBand
+public import TreeStripEarly
+
+@[expose] public section
+
 
 /-! A07. Row prices in the original high block at a surviving marker. -/
 open Set MeasureTheory Filter

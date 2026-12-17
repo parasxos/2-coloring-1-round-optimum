@@ -1,5 +1,10 @@
-import TreeSplitGain
-import TreeSplitLast
+module
+
+public import TreeSplitGain
+public import TreeSplitLast
+
+@[expose] public section
+
 
 /-! A09. A pure block at an optimum has strictly negative split
 gain. An optimal division of two adjacent blocks has equal lengths. -/

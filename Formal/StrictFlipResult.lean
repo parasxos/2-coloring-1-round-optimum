@@ -1,4 +1,9 @@
-import StrictFlipTrace
+module
+
+public import StrictFlipTrace
+
+@[expose] public section
+
 /-!
 Z02 in trace notation. Inverse formulas that are sensitive to atoms
 are only asserted almost everywhere.

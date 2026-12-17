@@ -1,4 +1,9 @@
-import StrictCrossCount
+module
+
+public import StrictCrossCount
+
+@[expose] public section
+
 
 /-! R07. Matching the unrestricted optimum excludes all overshoots, including equality. -/
 open Set MeasureTheory Filter

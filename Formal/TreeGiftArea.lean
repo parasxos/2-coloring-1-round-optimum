@@ -1,4 +1,9 @@
-import TreeGiftOffer
+module
+
+public import TreeGiftOffer
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

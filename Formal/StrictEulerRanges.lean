@@ -1,4 +1,9 @@
-import StrictEulerOverlap
+module
+
+public import StrictEulerOverlap
+
+@[expose] public section
+
 
 /-! R10. Both directional deficits have the same maximum, as required for their product bound. -/
 open Set MeasureTheory Filter

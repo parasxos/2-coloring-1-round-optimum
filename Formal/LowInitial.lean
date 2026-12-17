@@ -1,4 +1,9 @@
-import LowConcentration
+module
+
+public import LowConcentration
+
+@[expose] public section
+
 
 /-! P12. Concentration and monotonicity identify the actual low
 spectators. This uses the given rule, with no change of representative. -/

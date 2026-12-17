@@ -1,4 +1,9 @@
-import TreeLossRefund
+module
+
+public import TreeLossRefund
+
+@[expose] public section
+
 
 /-! W15 (4) specialized to θ=1 and λ=2/5. This is a polynomial
 calculation; the placement counts themselves remain analytic inputs. -/

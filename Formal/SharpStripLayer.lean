@@ -1,4 +1,9 @@
-import SharpStripShell
+module
+
+public import SharpStripShell
+
+@[expose] public section
+
 
 /-! A07. Exact integrated weights over the two surviving intervals.
 A full low row and the reflected trace bound the cutoff from both

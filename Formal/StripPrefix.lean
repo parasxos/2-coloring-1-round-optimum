@@ -1,4 +1,9 @@
-import TreeSpikeReset
+module
+
+public import TreeSpikeReset
+
+@[expose] public section
+
 
 /-! A07 through A09. A pure prefix, described in original coordinates.
 The depth l and widths b are lengths from the right, and the block

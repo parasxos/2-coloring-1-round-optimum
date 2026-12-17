@@ -1,6 +1,11 @@
-import StripJoin
-import StrictShellSingle
-import TreeSplitSections
+module
+
+public import StripJoin
+public import StrictShellSingle
+public import TreeSplitSections
+
+@[expose] public section
+
 
 /-! A07. On the innermost complete block the two marker sections
 are exact thresholds. The two exterior prices survive the reset. -/

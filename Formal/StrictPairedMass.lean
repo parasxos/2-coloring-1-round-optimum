@@ -1,5 +1,10 @@
-import StrictPairedJoint
-import StrictPairedSupport
+module
+
+public import StrictPairedJoint
+public import StrictPairedSupport
+
+@[expose] public section
+
 
 /-! A15. Exact mean and overlap corrections for the surviving low class. -/
 open Set MeasureTheory Filter

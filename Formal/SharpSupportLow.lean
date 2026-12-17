@@ -1,4 +1,9 @@
-import SharpSupportActual
+module
+
+public import SharpSupportActual
+
+@[expose] public section
+
 
 /-! W04. The enlarged missing border removes the low-column
 allowance in the Euler bound, including the cube charge. -/

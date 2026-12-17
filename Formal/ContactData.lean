@@ -1,7 +1,12 @@
-import SharpBorder
-import Full
-import TreeContact
-import TreeDensity
+module
+
+public import SharpBorder
+public import Full
+public import TreeContact
+public import TreeDensity
+
+@[expose] public section
+
 
 /-! A choice of the *same* measurable maximizer for the subsequent contact arguments.
 Reflection is a symmetry of the optimization problem. No symmetry of a rule is assumed. -/

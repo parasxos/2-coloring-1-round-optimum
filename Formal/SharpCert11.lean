@@ -1,4 +1,9 @@
-import SharpCoverage
+module
+
+public import SharpCoverage
+
+@[expose] public section
+
 
 /-! Part 12 of 14 of the real contact cover.
 The kernel checks every one of these 596 closed dyadic cells. -/

@@ -1,4 +1,9 @@
-import StrictCornerOuter
+module
+
+public import StrictCornerOuter
+
+@[expose] public section
+
 
 /-! W09. The intervening slot pays at least the fixed truncation. Equality holds with an initial endpoint. -/
 open Set MeasureTheory Filter

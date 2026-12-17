@@ -1,8 +1,13 @@
-import Selection
-import Strict
-import Tree
-import SharpTransfer
-import CompactCut
+module
+
+public import Selection
+public import Strict
+public import Tree
+public import SharpTransfer
+public import CompactCut
+
+@[expose] public section
+
 
 open MeasureTheory Set Distributed2Coloring
 open scoped unitInterval

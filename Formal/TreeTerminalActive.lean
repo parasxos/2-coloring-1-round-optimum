@@ -1,5 +1,10 @@
-import TreeTerminalFloor
-import TreeProjection
+module
+
+public import TreeTerminalFloor
+public import TreeProjection
+
+@[expose] public section
+
 
 /-! P10. The next outgoing degree, rather than the adjacent one,
 vanishes after a low entering rank on a terminal row. -/

@@ -1,4 +1,9 @@
-import SharpSupportExtension
+module
+
+public import SharpSupportExtension
+
+@[expose] public section
+
 
 /-! W04. The interval tests locate the omitted arm and support an
 affine minorant of its rational margin. -/

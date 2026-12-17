@@ -1,8 +1,13 @@
-import TreeFlatRows
-import TreeFlatFinal
-import StrictCrossStop
-import StrictFlatLayer
-import SharpLargeExclusion
+module
+
+public import TreeFlatRows
+public import TreeFlatFinal
+public import StrictCrossStop
+public import StrictFlatLayer
+public import SharpLargeExclusion
+
+@[expose] public section
+
 
 /-! A14 through A16. Continue equal strips while the height exceeds the
 shorter cutoff. The terminal prefix is strictly below the smaller cut. -/

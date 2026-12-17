@@ -1,4 +1,9 @@
-import TreeWeightedHinge
+module
+
+public import TreeWeightedHinge
+
+@[expose] public section
+
 
 /-! W06 and W15. The sign of the central action follows by taking
 typical centers to the endpoint. No response at the endpoint itself

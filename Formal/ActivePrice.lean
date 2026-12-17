@@ -1,4 +1,9 @@
-import ActiveTriangle
+module
+
+public import ActiveTriangle
+
+@[expose] public section
+
 
 open MeasureTheory Set Filter
 open scoped unitInterval

@@ -1,4 +1,9 @@
-import SharpEulerBox
+module
+
+public import SharpEulerBox
+
+@[expose] public section
+
 
 /-! R11 and R12. Closed cover of row 6. The kernel evaluates
 the inequalities for each of the 298 leaves. -/

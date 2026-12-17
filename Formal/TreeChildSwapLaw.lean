@@ -1,4 +1,9 @@
-import TreeChildSwap
+module
+
+public import TreeChildSwap
+
+@[expose] public section
+
 
 /-! W03. The reflected optimizer remains an optimizer of the entire parent.
 No independent support theorem for the child is needed. -/
@@ -67,7 +72,6 @@ theorem Gates.best (hh : Measurable h) (ho : Tree.Best 1 (event h))
       (Tree.both_meas (event_meas hh)).nullMeasurableSet)
     apply measureReal_congr
     filter_upwards [d.pair_law hf] with v hv
-    apply propext
     exact and_congr (iff_of_eq (congrArg (· = true) hv.1))
       (iff_of_eq (congrArg (· = true) hv.2))
   intro e he

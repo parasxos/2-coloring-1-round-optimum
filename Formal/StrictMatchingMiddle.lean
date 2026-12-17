@@ -1,4 +1,9 @@
-import StrictMatchingFactor
+module
+
+public import StrictMatchingFactor
+
+@[expose] public section
+
 /-!
 Both H endpoints in the middle rectangle, with comparison weights 3/5 and 2/5.
 -/

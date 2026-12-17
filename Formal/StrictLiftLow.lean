@@ -1,4 +1,9 @@
-import StrictLiftTranspose
+module
+
+public import StrictLiftTranspose
+
+@[expose] public section
+
 
 /-! W11–W18. Only the ordered adjacent comparison is needed for lower pairs. -/
 open Set MeasureTheory Filter

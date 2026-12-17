@@ -1,5 +1,10 @@
-import SharpEulerData
-import TreeEulerDenom
+module
+
+public import SharpEulerData
+public import TreeEulerDenom
+
+@[expose] public section
+
 
 /-! R11 and R12. Exact rational witnesses for the common denominator. -/
 noncomputable section

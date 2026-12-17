@@ -1,4 +1,9 @@
-import SharpEdgeLayer
+module
+
+public import SharpEdgeLayer
+
+@[expose] public section
+
 
 /-! P06–P08. Approach the upper label at a regular second rank.
 The only error added to the positive part is the scalar degree

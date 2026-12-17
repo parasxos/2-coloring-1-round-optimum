@@ -1,6 +1,11 @@
-import StrictOneFlatScore
-import TreeSplitEqual
-import LowInitial
+module
+
+public import StrictOneFlatScore
+public import TreeSplitEqual
+public import LowInitial
+
+@[expose] public section
+
 
 /-! A11. The full initial interval is a single type, including the inverse identity above the larger cut. -/
 open Set MeasureTheory Filter
@@ -33,7 +38,6 @@ theorem inverse_high : ∀ᵐ y:I, (lowerTrace g y:ℝ) = inverseTrace g y := by
   rw [← inBand_one c.alt]
   apply measureReal_congr
   filter_upwards [hy,hf,hn,volume.ae_ne (lowerCut g)] with x hx hx' hne hxq
-  apply propext
   refine ⟨fun h => le_of_outDeg_zero c.alt (hx'.1 h),fun h => ?_⟩
   have hh : upperTrace g x < y := lt_of_le_of_ne h hne.symm
   have he : x<lowerCut g := by

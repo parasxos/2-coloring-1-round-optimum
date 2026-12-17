@@ -1,4 +1,9 @@
-import StrictIntervalMass
+module
+
+public import StrictIntervalMass
+
+@[expose] public section
+
 
 /-! R11. Reprice the retained interval at its actual mass, invoking unrestricted optimality on the full restriction. -/
 open Set MeasureTheory Filter

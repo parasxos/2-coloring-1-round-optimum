@@ -1,4 +1,9 @@
-import StrictHingeActions
+module
+
+public import StrictHingeActions
+
+@[expose] public section
+
 
 /-! W05. The true degree at the residual price is either saturated or no larger than the threshold after complementation. -/
 open Set MeasureTheory Filter
@@ -19,7 +24,6 @@ lemma common_mass {S:Set I} (hg:lowerCut g≤σ l) (hs:MeasurableSet S) (hx:Ioi 
     volume.real S-volume.real (Strip.band g∩S)=(l:ℝ)+volume.real (S∩J g l) := by
   have he : S=ᵐ[volume] (Strip.band g∩S) ∪ ((S∩J g l)∪Ioi (σ l)) := by
     filter_upwards [zone g l,hx,hy] with z hz h₁ h₂
-    apply propext
     refine ⟨fun h => ?_,fun h => h.elim And.right (fun h => h.elim And.left h₁)⟩
     rcases hz with hp|hp|hp|hp
     · exact (hp.not_gt (h₂ h)).elim

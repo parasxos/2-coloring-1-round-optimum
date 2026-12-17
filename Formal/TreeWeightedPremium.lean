@@ -1,5 +1,10 @@
-import TreeWeightedDerivative
-import TreeWeightedPins
+module
+
+public import TreeWeightedDerivative
+public import TreeWeightedPins
+
+@[expose] public section
+
 
 /-! W06. Differentiate the two transported interfaces, retaining
 both possible placements of the incoming pair. -/

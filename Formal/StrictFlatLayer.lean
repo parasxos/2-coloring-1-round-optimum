@@ -1,4 +1,9 @@
-import StrictFlatMargin
+module
+
+public import StrictFlatMargin
+
+@[expose] public section
+
 
 /-! A14. A witness-dependent margin localizes every positive column strictly above the edge. -/
 open Set MeasureTheory Filter

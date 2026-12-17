@@ -1,5 +1,10 @@
-import StripMark
-import StrictResetIn
+module
+
+public import StripMark
+public import StrictResetIn
+
+@[expose] public section
+
 
 /-! A07. Upper prices for the surviving outgoing decisions. -/
 open Set MeasureTheory Filter

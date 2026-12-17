@@ -1,4 +1,9 @@
-import TreeSwapExistingPair
+module
+
+public import TreeSwapExistingPair
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical

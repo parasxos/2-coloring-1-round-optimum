@@ -1,4 +1,9 @@
-import StrictResidualRaw
+module
+
+public import StrictResidualRaw
+
+@[expose] public section
+
 
 /-! R09. Evaluate the convex marked contribution at its two endpoints. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import StrictWeightedSplit
+module
+
+public import StrictWeightedSplit
+
+@[expose] public section
+
 
 /-! W07. Four exact collision costs according to the two common ranks. -/
 open Set MeasureTheory Filter

@@ -1,6 +1,11 @@
-import SharpEulerJoin
-import StrictEulerBudget
-import TreeEulerUpper
+module
+
+public import SharpEulerJoin
+public import StrictEulerBudget
+public import TreeEulerUpper
+
+@[expose] public section
+
 
 /-! R10 through R12. Quantitative restrictions on the actual first
 residual, obtained before claiming any structure on its two traces. -/

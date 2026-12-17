@@ -1,4 +1,9 @@
-import TreeTerminalEdge
+module
+
+public import TreeTerminalEdge
+
+@[expose] public section
+
 
 /-! A lower estimate for the mean correction from flipping endpoint ties.
 The inverse trace integral runs over the true smaller projection. -/

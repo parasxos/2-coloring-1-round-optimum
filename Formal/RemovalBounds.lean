@@ -1,5 +1,10 @@
-import RemovalScore
-import TreeExclusion
+module
+
+public import RemovalScore
+public import TreeExclusion
+
+@[expose] public section
+
 
 open MeasureTheory
 open scoped unitInterval

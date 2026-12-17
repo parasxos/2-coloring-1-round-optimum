@@ -1,4 +1,9 @@
-import StrictHingePins
+module
+
+public import StrictHingePins
+
+@[expose] public section
+
 
 /-! W05. Exact area of the two saturated cross sections. -/
 open Set MeasureTheory Filter
@@ -23,7 +28,7 @@ theorem U_area :
   have he : ((J g l ×ˢ J g l) ∩ {v|inDeg g v≤l})=ᵐ[volume]
       ((leftSet g l ×ˢ J g l) ∩ {v|inDeg g v≤l}) := by
     filter_upwards [in_region a b c d] with v hv
-    exact propext ⟨fun h => ⟨⟨(hv h.1.1 h.1.2 h.2).1,h.1.2⟩,h.2⟩,
+    exact ⟨fun h => ⟨⟨(hv h.1.1 h.1.2 h.2).1,h.1.2⟩,h.2⟩,
       fun h => ⟨⟨h.1.1.1,h.1.2⟩,h.2⟩⟩
   rw [measureReal_congr he,area_indicator _ (measurableSet_le (inDeg_meas a.flat.meas) measurable_const)]
   change (∫ v in leftSet g l ×ˢ J g l,incomingTrace g l v)=_
@@ -39,7 +44,7 @@ theorem V_area :
   have he : ((J g l ×ˢ J g l) ∩ {v|outDeg g v≤l})=ᵐ[volume]
       ((J g l ×ˢ rightSet g l) ∩ {v|outDeg g v≤l}) := by
     filter_upwards [out_region a b c d] with v hv
-    exact propext ⟨fun h => ⟨⟨h.1.1,(hv h.1.1 h.1.2 h.2).2⟩,h.2⟩,
+    exact ⟨fun h => ⟨⟨h.1.1,(hv h.1.1 h.1.2 h.2).2⟩,h.2⟩,
       fun h => ⟨⟨h.1.1,h.1.2.1⟩,h.2⟩⟩
   rw [measureReal_congr he,area_indicator _ (measurableSet_le (outDeg_meas a.flat.meas) measurable_const)]
   change (∫ v in J g l ×ˢ rightSet g l,outgoingTrace g l v)=_

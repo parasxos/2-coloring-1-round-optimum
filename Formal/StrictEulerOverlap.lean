@@ -1,4 +1,9 @@
-import StrictEulerFund
+module
+
+public import StrictEulerFund
+
+@[expose] public section
+
 
 /-! R10. Integrate the nonrectangular part of each arm and transfer the first loss by Fubini. -/
 open Set MeasureTheory Filter

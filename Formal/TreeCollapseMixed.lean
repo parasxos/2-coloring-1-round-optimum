@@ -1,5 +1,10 @@
-import TreeCollapseLow
-import SharpSplitPenalty
+module
+
+public import TreeCollapseLow
+public import SharpSplitPenalty
+
+@[expose] public section
+
 
 /-!
 F03. Evaluate the separated perturbation at the original prices.

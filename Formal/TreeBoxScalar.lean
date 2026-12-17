@@ -1,4 +1,9 @@
-import TreeBoxBasic
+module
+
+public import TreeBoxBasic
+
+@[expose] public section
+
 
 namespace Colouring.Sharp.FirstData
 

@@ -1,7 +1,12 @@
-import SharpChildOrient
-import SharpChildAdjustment
-import TreeWeightedPairTrial
-import StrictAxesFinal
+module
+
+public import SharpChildOrient
+public import SharpChildAdjustment
+public import TreeWeightedPairTrial
+public import StrictAxesFinal
+
+@[expose] public section
+
 
 /-! W11. Under a null upper plateau, both upper tails vanish after
 their respective cut. Consequently the nonnegative upper correction

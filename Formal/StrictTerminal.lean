@@ -1,4 +1,9 @@
-import SharpProjectionData
+module
+
+public import SharpProjectionData
+
+@[expose] public section
+
 
 /-! P09. On a terminal class each of the three slots has the same
 action as its one-sided endpoint limit almost everywhere. -/

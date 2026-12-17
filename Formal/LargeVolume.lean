@@ -1,4 +1,9 @@
-import StrictOneFlatPins
+module
+
+public import StrictOneFlatPins
+
+@[expose] public section
+
 
 /-! A12. Directed value in a real interval above the flat class.
 The cutoffs and price refer to g even if a reset has been made. -/

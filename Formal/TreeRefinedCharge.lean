@@ -1,4 +1,9 @@
-import SharpCornerBound
+module
+
+public import SharpCornerBound
+
+@[expose] public section
+
 
 /-!
 Revised direction test, alt-contact §2. Use the exterior price cap

@@ -1,4 +1,9 @@
-import StrictLiftMap
+module
+
+public import StrictLiftMap
+
+@[expose] public section
+
 
 /-! W11–W18. Signed changes to the low class, band, residual and equal-width strips. -/
 open Set MeasureTheory Filter

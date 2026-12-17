@@ -1,4 +1,9 @@
-import StrictWeightedData
+module
+
+public import StrictWeightedData
+
+@[expose] public section
+
 
 /-! W06. Retained marked mass before complementing the parent. -/
 open Set MeasureTheory Filter

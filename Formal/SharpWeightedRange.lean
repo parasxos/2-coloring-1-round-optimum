@@ -1,4 +1,9 @@
-import SharpWeightedPlanes
+module
+
+public import SharpWeightedPlanes
+
+@[expose] public section
+
 
 /-! W08. The secant of the reciprocal of the full initial length
 bounds the band displacement in the two limiting regimes. -/

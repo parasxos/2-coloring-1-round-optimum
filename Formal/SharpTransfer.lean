@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-!
 Scalar transfer at a first quartic contact. See reports/joint-ref-first.md §S7.

@@ -1,5 +1,10 @@
-import TreeWeightedPairTrial
-import TreeSplitInterp
+module
+
+public import TreeWeightedPairTrial
+public import TreeSplitInterp
+
+@[expose] public section
+
 open Set MeasureTheory Filter
 open scoped unitInterval Classical
 noncomputable section

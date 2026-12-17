@@ -1,4 +1,9 @@
-import SharpLargeData
+module
+
+public import SharpLargeData
+
+@[expose] public section
+
 
 /-! The three literal faces and their one-sided traces agree at a.e.
 height. Ties on the graphs of the three section endpoints are null. -/

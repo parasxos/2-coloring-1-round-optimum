@@ -1,6 +1,11 @@
-import StrictTerminalFinal
-import TreeHessian
-import TreeCollapse
+module
+
+public import StrictTerminalFinal
+public import TreeHessian
+public import TreeCollapse
+
+@[expose] public section
+
 
 /-! The two-rank kernel of the Hessian at zero tilt. The external
 mass multiplier contributes the three single-position means. -/

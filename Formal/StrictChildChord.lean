@@ -1,4 +1,9 @@
-import Sharp
+module
+
+public import Sharp
+
+@[expose] public section
+
 
 /-! E05. The two-variable shell coefficient for shells of length
 at least 1.21 times the price. A diagonal comparison at fixed sum

@@ -1,4 +1,9 @@
-import SharpJointRates
+module
+
+public import SharpJointRates
+
+@[expose] public section
+
 
 /-! W16, reversed orientation. The area carried in the Euler identity
 is now the second width in oriented coordinates. -/

@@ -1,4 +1,9 @@
-import StrictLiftBandPair
+module
+
+public import StrictLiftBandPair
+
+@[expose] public section
+
 
 /-! W11–W18. Contract the two interface charges using the free rank. -/
 open Set MeasureTheory Filter

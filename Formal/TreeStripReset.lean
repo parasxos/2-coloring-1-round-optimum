@@ -1,6 +1,11 @@
-import TreeStripPrice
-import TreeStripPin
-import StrictResetApply
+module
+
+public import TreeStripPrice
+public import TreeStripPin
+public import StrictResetApply
+
+@[expose] public section
+
 
 /-! A09. The new layer meets the full ordered response hypotheses.
 No monotonicity of the rule after earlier replacements is assumed. -/

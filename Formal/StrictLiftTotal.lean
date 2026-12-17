@@ -1,4 +1,9 @@
-import StrictLiftPolynomial
+module
+
+public import StrictLiftPolynomial
+
+@[expose] public section
+
 
 /-! W11–W18. Parent value as the true residual value plus an explicit weighted polynomial. -/
 open Set MeasureTheory Filter

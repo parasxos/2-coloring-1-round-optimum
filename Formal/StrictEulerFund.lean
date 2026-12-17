@@ -1,4 +1,9 @@
-import StrictEulerPrice
+module
+
+public import StrictEulerPrice
+
+@[expose] public section
+
 
 /-! R10. An exact budget inequality retaining both signed trace corrections. -/
 open Set MeasureTheory Filter

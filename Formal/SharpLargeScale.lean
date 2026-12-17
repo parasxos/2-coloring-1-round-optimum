@@ -1,4 +1,9 @@
-import SharpLargeBounds
+module
+
+public import SharpLargeBounds
+
+@[expose] public section
+
 
 /-! A12. Exact rescaling from interval lengths to units of u. -/
 noncomputable section

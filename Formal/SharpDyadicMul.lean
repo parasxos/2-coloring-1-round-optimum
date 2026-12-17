@@ -1,4 +1,9 @@
-import SharpDyadic
+module
+
+public import SharpDyadic
+
+@[expose] public section
+
 
 /-! Correctness of the outward rounding for products and quotients. -/
 

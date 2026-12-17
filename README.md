@@ -36,8 +36,9 @@ On credit, precedence and concurrent work we defer to the community.
 |---|---|
 | Formal proof | Complete, with no `sorry` in the proof |
 | Axioms | `propext`, `Classical.choice`, `Quot.sound` |
-| Kernel replay | Passed, with `leanchecker --fresh` |
-| Statement | Uses the definitions of Flin et al. unchanged. A standalone statement is in `Formal/ComparatorChallenges`, and Comparator accepts the proof of it |
+| Kernel replay | Passed in the Lean kernel and in four other checkers (lean4lean, nanoda, con-leche, con-ron), with `lake comparator --paranoid`, run without its sandbox |
+| Statement | Uses the definitions of Flin et al. unchanged. A standalone statement that imports only Mathlib is in `Formal/ComparatorChallenges`, and Comparator accepts the proof of it |
+| Toolchain | Lean 4.37.0 and Mathlib v4.37.0, with Lean's module system |
 | Human-readable proof | Upper bound only. For the lower bound there is an outline, [OUTLINE.md](OUTLINE.md) |
 | Outside review | None |
 
@@ -75,7 +76,8 @@ How to read these statements:
 
 - `ClassicalAlgorithm`, `p` and `pStar` are the definitions of
   [suomela/2-coloring-1-round](https://github.com/suomela/2-coloring-1-round),
-  excerpted with the definitions unchanged into `Formal/Flin.lean`. A
+  excerpted with the definitions unchanged into `Formal/Flin.lean` and
+  repeated in the standalone statement. A
   `ClassicalAlgorithm` is a Borel measurable map from three labels in [0,1]
   to two colors. `p` is the probability that the rule agrees on two
   overlapping windows of four independent uniform labels. `pStar` is the
@@ -104,35 +106,38 @@ You need Git, [elan](https://github.com/leanprover/elan) and Python 3.
 ```sh
 cd Formal
 lake exe cache get
-python3 recheck.py --only-fresh
+python3 recheck.py
 ```
 
 The first command fetches the pinned Mathlib build. The script copies the
-sources to a fresh folder and compiles the root module `Results` with its
-project imports, 1,485 modules in all. It rejects `sorry`, `admit`,
-`native_decide`, `axiom`, `unsafe` and `implemented_by` in every module it
-builds. It compiles `Audit.lean`, which prints the axioms of 782
-declarations, and then runs `leanchecker --fresh -v Results`, which replays
-the whole environment, Mathlib included, in the kernel. A successful run ends
-with `Fresh replay passed`.
+sources to a fresh folder and builds every module with Lake, 1,497 in all. It
+rejects `sorry`, `admit`, `native_decide`, `axiom`, `unsafe` and
+`implemented_by` in every source. The one exception is `sorry` in the
+standalone statement, which states the result without proofs. It reads the
+axioms of 782 declarations, printed by `Audit.lean`. A successful run ends
+with `Clean build passed 1497 modules, 782 audits`.
 
 Of the 782 axiom reports, 780 list `propext`, `Classical.choice` and
 `Quot.sound`, one lists `propext` alone and one lists no axiom. The theorems
 above are among the 780.
 
-The replay uses the Lean kernel itself, started from an empty environment. It
-is not a second, independent kernel.
+The script does not replay the proofs in the kernel. Comparator does, see the
+next section.
 
-A run from a fresh installation of the toolchain and a fresh clone took about
-two and a half hours on a laptop. Lean and Mathlib are pinned in
+A clean build took about twenty minutes on a laptop with 12 cores, after the
+Mathlib build was fetched. Lean and Mathlib are pinned in
 `Formal/lean-toolchain` and `Formal/lake-manifest.json`.
 
 ## Standalone statement
 
 `Formal/ComparatorChallenges/ExactOptimum.lean` states the result in three
-theorems without proofs. It imports only `Flin.lean` and Mathlib, so it can be
-read without the rest of the project. `Formal/Solution/ExactOptimum.lean`
-proves the same three statements from the theorems above. [Comparator](https://github.com/leanprover/comparator) accepts the pair. See
+theorems without proofs. It imports only Mathlib and repeats the definitions
+of the model, so it can be read without the rest of the project.
+`Formal/Solution/ExactOptimum.lean` proves the same three statements from the
+theorems above. Comparator, which ships with Lean as `lake comparator`,
+accepts the pair: the statements agree, the proofs use only the three axioms
+above, and the Lean kernel and four other checkers accept the proofs. That
+run had no sandbox, because the sandbox needs Linux. See
 [Formal/ComparatorChallenges/README.md](Formal/ComparatorChallenges/README.md)
 for how to repeat that check.
 
@@ -164,6 +169,7 @@ Lean 4, Mathlib and the other imported libraries.
 
 ## License
 
-Apache 2.0, see `LICENSE`. `Formal/Flin.lean` contains excerpts from
+Apache 2.0, see `LICENSE`. `Formal/Flin.lean` and
+`Formal/ComparatorChallenges/ExactOptimum.lean` contain excerpts from
 suomela/2-coloring-1-round under the MIT license, see
 `Formal/LICENSE-Suomela`.

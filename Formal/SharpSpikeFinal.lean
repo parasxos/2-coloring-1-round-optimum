@@ -1,6 +1,11 @@
-import SharpSpikeTrace
-import SharpSpikeScale
-import GapSpike
+module
+
+public import SharpSpikeTrace
+public import SharpSpikeScale
+public import GapSpike
+
+@[expose] public section
+
 
 /-! A05. A witness in the first three fifths of the low band incurs
 the strictly smaller comparison cost. Both choices of the cubic term

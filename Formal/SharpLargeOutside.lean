@@ -1,4 +1,9 @@
-import SharpLargeSkin
+module
+
+public import SharpLargeSkin
+
+@[expose] public section
+
 
 /-! A12 §6. Coordinatewise substitution outside the active cube. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import LargeProduct
+module
+
+public import LargeProduct
+
+@[expose] public section
+
 
 /-! A12. The unordered three and four coordinate integrals expand
 to the three decisions and the four collision charges, exactly. -/

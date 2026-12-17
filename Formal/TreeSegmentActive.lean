@@ -1,4 +1,9 @@
-import TreeSegmentFix
+module
+
+public import TreeSegmentFix
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -22,7 +27,7 @@ lemma costs (hl:r<lowerCut f) (hr:Pinned f r)
   rw [←length]
   refine ENNReal.toReal_mono (measure_ne_top _ _) (measure_mono_ae ?_)
   filter_upwards [hv,hh,volume.ae_ne r] with x hx he hn hy
-  exact lt_of_le_of_ne (le_of_not_gt fun h' => h (hx h'
+  exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h' => h (hx h'
     ((he (h'.trans hl)).symm.trans hy))) hn.symm
 
 lemma active_side (hf:Measurable f) (ha:Alternating f) (hs:OneAtTies (1-(r:ℝ)) f)
@@ -49,7 +54,7 @@ lemma active_side (hf:Measurable f) (ha:Alternating f) (hs:OneAtTies (1-(r:ℝ))
   have h₆ : (outDeg k v.2:ℝ)=(outDeg f v.2:ℝ) := by
     apply measureReal_congr
     filter_upwards [h₁] with z h'
-    exact congrArg (·=true) (h' h₅)
+    exact iff_of_eq (congrArg (·=true) (h' h₅))
   change (inDeg k (v.1,v.2.1):ℝ)+outDeg k v.2 ≤ _
   rw [h₆,h₄,add_zero]
   exact h₀ h₃
@@ -63,13 +68,12 @@ lemma pinned_reset (hp:0<r) (hl:r<lowerCut f) (hr:Pinned f r)
     rw [←probReal_univ (μ:=volume (α:=I))]
     apply measureReal_congr
     filter_upwards [hv] with z hz
-    exact propext (iff_of_true (hz (Or.inl h)) (mem_univ _))
+    exact iff_of_true (hz (Or.inl h)) (mem_univ _)
   constructor
   · filter_upwards [hr,he,measurePreserving_snd.quasiMeasurePreserving.ae hh] with v hv he hh hi h'
     exact hh (hv hi ((he (hi.trans hl)).symm.trans h'))
   apply measureReal_congr
   filter_upwards [hh,costs hl hr he] with v hv ht
-  apply propext
   exact ⟨fun h=>by_contra fun hn=>by
     change (inDeg k v:ℝ)=1 at h
     linarith only [ht hn,h,show (0:ℝ)<r from hp],hv⟩

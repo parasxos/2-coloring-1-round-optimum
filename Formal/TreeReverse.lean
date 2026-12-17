@@ -1,4 +1,9 @@
-import TreeReverseLayer
+module
+
+public import TreeReverseLayer
+
+@[expose] public section
+
 
 /-! P01. Clipped fractions and a strict bound on their sum. The
 middle product and the overflow are both controlled by that sum. -/

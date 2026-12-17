@@ -1,5 +1,10 @@
-import SharpWeightedBounds
-import TreeSwapBottom
+module
+
+public import SharpWeightedBounds
+public import TreeSwapBottom
+
+@[expose] public section
+
 
 /-! R13 and W08. The comparison and both deletion and exchange
 bounds at any stopping prefix of the optimizing parent. -/

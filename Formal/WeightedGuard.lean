@@ -1,4 +1,9 @@
-import TreeDiscriminant
+module
+
+public import TreeDiscriminant
+
+@[expose] public section
+
 
 /-! W10. The common lower bound for K comes from the shell budget.
 There is no lower bound of 0.308 required on K minus displacement. -/

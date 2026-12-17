@@ -1,4 +1,9 @@
-import Raw
+module
+
+public import Raw
+
+@[expose] public section
+
 
 /-! A single new label H is implemented as an atom at zero.
 These identities expand the product law by the occupied slots,
@@ -83,8 +88,6 @@ theorem quad (μ : Measure I) [IsFiniteMeasure μ] (hβ : 0 ≤ β) {S : Set Tre
   simp only [Measure.dirac_prod_dirac]
   simp (disch := first | assumption | measurability | fun_prop) only [
     Measure.dirac_prod,Measure.prod_dirac,prod_map_right,map_measureReal_apply]
-  simp only [↓ Measure.prod_add,↓ Measure.prod_smul_right,plus_real,smul_real hβ]
-  simp (disch := first | assumption | measurability | fun_prop) only [prod_map_right,map_measureReal_apply]
   rw [atom_real _ hs hz]
   simp only [preimage]
   ring!

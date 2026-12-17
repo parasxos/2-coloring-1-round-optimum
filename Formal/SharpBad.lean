@@ -1,4 +1,9 @@
-import SharpMargin
+module
+
+public import SharpMargin
+
+@[expose] public section
+
 
 /-! Scalar necessary conditions for an onset that fails the
 conclusion of the two finite trials. All divisions have real

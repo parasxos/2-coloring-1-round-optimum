@@ -1,4 +1,9 @@
-import StrictResetFrame
+module
+
+public import StrictResetFrame
+
+@[expose] public section
+
 
 /-! A09. The ordered test (7) holds simultaneously at almost all residual pairs. -/
 open Set MeasureTheory Filter

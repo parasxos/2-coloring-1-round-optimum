@@ -1,5 +1,10 @@
-import StrictResetWitness
-import TreeStripEarly
+module
+
+public import StrictResetWitness
+public import TreeStripEarly
+
+@[expose] public section
+
 
 /-! A09. A positive incoming trace fills every clean first coordinate above the witnessed column. -/
 open Set MeasureTheory Filter

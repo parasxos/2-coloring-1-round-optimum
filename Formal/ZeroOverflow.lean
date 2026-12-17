@@ -1,4 +1,9 @@
-import Zero
+module
+
+public import Zero
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

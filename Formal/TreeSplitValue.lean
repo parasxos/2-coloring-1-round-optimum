@@ -1,5 +1,10 @@
-import TreeStripBase
-import TreeCollapseSlots
+module
+
+public import TreeStripBase
+public import TreeCollapseSlots
+
+@[expose] public section
+
 
 /-! A09. Weighted exact variation between two arbitrary parent rules.
 The previous price is evaluated at the old rule and the following

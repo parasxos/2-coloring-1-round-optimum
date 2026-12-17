@@ -1,5 +1,10 @@
-import TreeEulerChannels
-import StrictEulerSlack
+module
+
+public import TreeEulerChannels
+public import StrictEulerSlack
+
+@[expose] public section
+
 
 /-! R10. A band-cube contribution is paid by omissions from the B
 interface over the low arm. No optimal replacement of that cube is used. -/

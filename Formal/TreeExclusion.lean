@@ -1,6 +1,11 @@
-import TreeForced
-import TreeBinary
-import Target
+module
+
+public import TreeForced
+public import TreeBinary
+public import Target
+
+@[expose] public section
+
 
 /-!
 S06. Transport the high child of a forced split to an initial segment
@@ -42,7 +47,6 @@ lemma binary_as_jump {f : Rule} (hf : Measurable f) {q : I}
         hy.quasiMeasurePreserving.tendsto_ae.eventually hh] with p hx hi hy
       exact ⟨hx,hi,hy⟩
     filter_upwards [hc,reflT_mp.quasiMeasurePreserving.tendsto_ae.eventually h] with p hc h
-    apply propext
     change p ∈ G ↔ p ∈ jump (σ q) 1 g
     have h1 : p.1 ≤ (1:I) := p.1.2.2
     have h2 : p.2.1 ≤ (1:I) := p.2.1.2.2
@@ -56,7 +60,7 @@ lemma binary_as_jump {f : Rule} (hf : Measurable f) {q : I}
     have hr : MeasurePreserving (Prod.snd : Tree.Quad → T) volume volume := measurePreserving_snd
     filter_upwards [hl.quasiMeasurePreserving.tendsto_ae.eventually he,
       hr.quasiMeasurePreserving.tendsto_ae.eventually he] with p hl hr
-    exact congrArg₂ And hl hr
+    exact and_congr hl hr
   have h4 : MeasurePreserving (fun p : Tree.Quad => (σ p.1,reflT p.2)) volume volume :=
     unitInterval.measurePreserving_symm.prod reflT_mp
   exact ⟨(reflT_mp.measureReal_preimage hp.nullMeasurableSet).symm.trans (measureReal_congr he),

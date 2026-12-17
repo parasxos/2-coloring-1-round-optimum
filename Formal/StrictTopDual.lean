@@ -1,4 +1,9 @@
-import StrictTopSupport
+module
+
+public import StrictTopSupport
+
+@[expose] public section
+
 
 /-!
 The complement after reversing every rank. Closed ties for the flipped

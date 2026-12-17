@@ -1,4 +1,9 @@
-import StrictKernelData
+module
+
+public import StrictKernelData
+
+@[expose] public section
+
 
 /-! Bounded measurable fields in the zero-tilt Hessian. -/
 

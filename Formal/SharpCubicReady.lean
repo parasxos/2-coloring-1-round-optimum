@@ -1,8 +1,13 @@
-import SharpCubicScale
-import SharpCubicArms
-import SharpEulerData
-import TreeCubicCaps
-import StrictSpacing
+module
+
+public import SharpCubicScale
+public import SharpCubicArms
+public import SharpEulerData
+public import TreeCubicCaps
+public import StrictSpacing
+
+@[expose] public section
+
 
 /-! R11 and R12. Derive the normalized hypotheses from a stopping
 prefix, including the two arm bounds before any Euler cost estimates. -/

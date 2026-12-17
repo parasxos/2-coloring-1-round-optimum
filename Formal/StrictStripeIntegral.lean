@@ -1,4 +1,9 @@
-import StrictStripeKept
+module
+
+public import StrictStripeKept
+
+@[expose] public section
+
 
 /-! A03. Integrate the signed balance along the ranked child shells.
 All constants are exact rationals. -/

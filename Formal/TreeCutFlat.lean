@@ -1,5 +1,10 @@
-import TreeCutNormalize
-import TreeCutQuadratic
+module
+
+public import TreeCutNormalize
+public import TreeCutQuadratic
+
+@[expose] public section
+
 
 noncomputable section
 namespace Colouring.Sharp.CutBudget

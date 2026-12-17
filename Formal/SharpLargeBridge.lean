@@ -1,5 +1,10 @@
-import SharpLargeRows
-import TreeLargeActual
+module
+
+public import SharpLargeRows
+public import TreeLargeActual
+
+@[expose] public section
+
 
 /-! A12–A13. Transfer the normalized support bounds back to the
 one-sided faces in the actual optimizer. -/

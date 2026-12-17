@@ -1,4 +1,9 @@
-import StrictMatchSides
+module
+
+public import StrictMatchSides
+
+@[expose] public section
+
 
 /-! K07. Comparing weighted trials that alter only the three permitted blocks. -/
 open Set MeasureTheory Filter

@@ -1,5 +1,10 @@
-import TreeStripBlocks
-import TreeStripWing
+module
+
+public import TreeStripBlocks
+public import TreeStripWing
+
+@[expose] public section
+
 
 /-! A09. The simultaneous reset creates the prescribed high cube.
 The outer decisions are unchanged at every earlier strip centre. -/

@@ -1,4 +1,9 @@
-import StrictStripeTrial
+module
+
+public import StrictStripeTrial
+
+@[expose] public section
+
 
 /-! A03. Bound the total cost of the reset by the opposite integrated
 width and the gap. This form only needs the post-Hessian low square. -/

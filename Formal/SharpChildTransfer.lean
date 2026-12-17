@@ -1,4 +1,9 @@
-import SharpChildSegment
+module
+
+public import SharpChildSegment
+
+@[expose] public section
+
 open Set MeasureTheory Filter
 open scoped unitInterval
 noncomputable section

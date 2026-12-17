@@ -1,4 +1,9 @@
-import StrictSupportSamples
+module
+
+public import StrictSupportSamples
+
+@[expose] public section
+
 
 /-! W02. Compare both exterior actions at the sampled full neighboring pairs. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import StrictMatchingWeight
+module
+
+public import StrictMatchingWeight
+
+@[expose] public section
+
 /-!
 Scalar bounds for K06, alt-matching sections 2–5.
 The polynomial G is bounded before taking the infimum in y.

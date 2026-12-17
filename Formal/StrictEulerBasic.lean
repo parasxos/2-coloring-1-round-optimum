@@ -1,5 +1,10 @@
-import StrictEulerPins
-import TreeEulerData
+module
+
+public import StrictEulerPins
+public import TreeEulerData
+
+@[expose] public section
+
 
 /-! R10. Incoming, outgoing and marked pair values near either edge of the band. -/
 open Set MeasureTheory Filter
@@ -34,13 +39,12 @@ theorem pins : Mark.Pins g h := by
       rw [← length]
       apply measureReal_congr
       filter_upwards [hv,volume.ae_ne (small g)] with z hz hn
-      apply propext
       rcases lt_or_gt_of_ne hn with hl|hl
       · exact iff_of_false (fun h => h₂.not_gt ((hz.low hl hu).mp h)) hl.not_gt
       exact iff_of_true (hz.fill hl h₁) hl
     · change volume.real (outSet h v.1 v.2) = 1-(lowerCut g:ℝ)
       rw [← length]
-      exact measureReal_congr (hv'.mono fun _ hz => propext (hz.low h₁ h₂))
+      exact measureReal_congr (hv'.mono fun _ hz => hz.low h₁ h₂)
     · rw [inX,inside (a:=1) a.term.sel,mul_one]
       filter_upwards [hv] with z hz hz'
       exact W_true (hz.fill hz'.1 h₁)
@@ -51,10 +55,10 @@ theorem pins : Mark.Pins g h := by
     refine ⟨?_,?_,?_,?_⟩
     · change volume.real (inc h v.1 v.2) = 1
       rw [← probReal_univ (μ:=volume (α:=I))]
-      exact measureReal_congr (hv.mono fun _ hz => propext (iff_of_true (hz.high h₁ h₂) trivial))
+      exact measureReal_congr (hv.mono fun _ hz => iff_of_true (hz.high h₁ h₂) trivial)
     · change volume.real (outSet h v.1 v.2) = 0
       rw [← measureReal_empty (μ:=volume (α:=I))]
-      exact measureReal_congr (hv'.mono fun _ hz => propext (iff_of_false (hz.stop h₁ h₂) id))
+      exact measureReal_congr (hv'.mono fun _ hz => iff_of_false (hz.stop h₁ h₂) id)
     · rw [inX,inside (a:=1) a.term.sel,mul_one]
       filter_upwards [hv] with z hz _
       exact W_true (hz.high h₁ h₂)
@@ -65,7 +69,7 @@ theorem pins : Mark.Pins g h := by
     constructor
     · change volume.real (inc h v.1 v.2) = 0
       rw [← measureReal_empty (μ:=volume (α:=I))]
-      exact measureReal_congr (hv.mono fun _ hz => propext (iff_of_false (hz.last h₁ h₂) id))
+      exact measureReal_congr (hv.mono fun _ hz => iff_of_false (hz.last h₁ h₂) id)
     rw [inX,inside (a:=0) a.term.sel,mul_zero]
     filter_upwards [hv] with z hz _
     exact W_false (hz.last h₁ h₂)

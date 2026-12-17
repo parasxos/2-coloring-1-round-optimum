@@ -1,4 +1,9 @@
-import StrictSupportDemand
+module
+
+public import StrictSupportDemand
+
+@[expose] public section
+
 
 /-! W02. Outgoing incidence at residual pairs off the left arm includes the band payment. -/
 open Set MeasureTheory Filter

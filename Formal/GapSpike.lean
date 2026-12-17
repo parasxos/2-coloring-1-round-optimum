@@ -1,4 +1,9 @@
-import GapBill
+module
+
+public import GapBill
+
+@[expose] public section
+
 
 /-! A01 and A05. Conservative curvature at t and the full two-sided
 crossing comparison. -/

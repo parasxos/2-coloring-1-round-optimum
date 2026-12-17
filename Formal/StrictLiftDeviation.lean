@@ -1,4 +1,9 @@
-import StrictLiftDiagonal
+module
+
+public import StrictLiftDiagonal
+
+@[expose] public section
+
 
 /-! W11–W18. Propagate the small discrepancy on a terminal interval through arbitrary lower shifts. -/
 open Set MeasureTheory Filter

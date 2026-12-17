@@ -5,9 +5,21 @@ in the Git history.
 
 ## 17 December 2026
 
+- Ported the sources to Lean 4.37.0, Mathlib v4.37.0 and Lean's module
+  system. The proofs of 165 lemmas and theorems were repaired for the newer
+  Mathlib. No theorem statement changed.
+- Fifteen helper declarations that were private are now public, as the module
+  system requires for names used in public statements. The signature of
+  `Colouring.Tree.avg` now writes out the type `Fin 3 → I`.
+- The standalone statement now imports only Mathlib and repeats the
+  definitions of the model.
+- `recheck.py` now builds with Lake. Removed `verify.py`, `KernelReplay.lean`,
+  `ComparatorChallenges/check.py` and the Dockerfile, which the port made
+  obsolete. Comparator is now run as `lake comparator`.
+- Comparator, with every checker that ships with Lean, accepts the ported
+  proof. That run had no sandbox.
 - Added the arXiv identifier of the paper, arXiv:2612.26328 (`README.md`,
   `Formal/formalization.yaml`).
-- No change to the proof.
 
 ## 16 December 2026
 

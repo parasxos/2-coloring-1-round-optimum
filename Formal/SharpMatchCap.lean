@@ -1,4 +1,9 @@
-import SharpLargeActive
+module
+
+public import SharpLargeActive
+
+@[expose] public section
+
 
 /-! K07. Height obstruction directly on the capped corner of the
 actual shell. At zero gap the bound reduces to a single square. -/

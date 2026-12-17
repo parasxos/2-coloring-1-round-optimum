@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! A16. Affine lower bounds for the first line of the deletion
 inequality, by exact chords of two quartics. -/

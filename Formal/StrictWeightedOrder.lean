@@ -1,4 +1,9 @@
-import StrictWeightedMarked
+module
+
+public import StrictWeightedMarked
+
+@[expose] public section
+
 
 /-! W07. Reorder each paid position so the central pair gives its full collision cost. -/
 open Set MeasureTheory Filter

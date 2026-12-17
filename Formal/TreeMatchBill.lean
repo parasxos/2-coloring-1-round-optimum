@@ -1,4 +1,9 @@
-import StrictMatchFresh
+module
+
+public import StrictMatchFresh
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

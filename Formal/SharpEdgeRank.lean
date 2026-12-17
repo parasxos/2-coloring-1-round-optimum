@@ -1,4 +1,9 @@
-import SharpEdgeWidth
+module
+
+public import SharpEdgeWidth
+
+@[expose] public section
+
 
 /-! P07 and P08. Use the actual value of the generalized inverse
 at M, equal to its limit from above. Its lower bounds hold through

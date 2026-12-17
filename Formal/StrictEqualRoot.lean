@@ -1,5 +1,10 @@
-import StrictEqual
-import TreeForced
+module
+
+public import StrictEqual
+public import TreeForced
+
+@[expose] public section
+
 
 /-! E03. Vanishing low areas force the original rule itself to have
 the binary form almost everywhere, including the mixed triples. -/

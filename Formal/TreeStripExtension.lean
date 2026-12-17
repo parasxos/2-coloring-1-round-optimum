@@ -1,4 +1,9 @@
-import TreeStripCube
+module
+
+public import TreeStripCube
+
+@[expose] public section
+
 
 /-! A09. A new layer has the pure decisions on the wing and the cross.
 Every unaffected section remains equal to the original optimizer. -/

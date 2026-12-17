@@ -1,6 +1,11 @@
-import TreeCollapseBonus
-import SharpTrialLoss
-import RawDensity
+module
+
+public import TreeCollapseBonus
+public import SharpTrialLoss
+public import RawDensity
+
+@[expose] public section
+
 
 /-!
 F03, alt-contact (1). Loss from resampling the smaller cut inside

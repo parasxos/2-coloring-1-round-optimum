@@ -1,5 +1,10 @@
-import TreeChildCosts
-import StrictSupportCube
+module
+
+public import TreeChildCosts
+public import StrictSupportCube
+
+@[expose] public section
+
 
 /-! W03. The two exterior traces govern entire low sections. -/
 open Set MeasureTheory Filter

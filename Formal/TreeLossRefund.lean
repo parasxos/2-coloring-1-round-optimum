@@ -1,5 +1,10 @@
-import TreeLossBounds
-import TreeEulerRefund
+module
+
+public import TreeLossBounds
+public import TreeEulerRefund
+
+@[expose] public section
+
 
 /-! Exact substitution into the two scalar discriminant estimates.
 In the original order R denotes the baseline (5) without its Euler term.

@@ -6,27 +6,28 @@ project:
   name: "The exact optimum for 2-coloring cycles in one round"
   description: "Lean 4 proof that the least expected fraction of monochromatic edges of a one-round 2-coloring rule on directed cycles is 1/4 - u(1-u)^2/16."
   authors: ["Paris Moschovakos"]
+  responsible_maintainers: ["Paris Moschovakos"]
   license: "Apache-2.0"
 
 sources:
   - title: "The exact optimum for 2-coloring cycles in one round"
     authors: ["Paris Moschovakos"]
     id: "arXiv:2612.26328"
-    type: article
+    type: paper
     relationship: formalizes
     note: "The article proves the upper bound and outlines the lower bound. The complete proof of the lower bound exists only in this formalization."
 
   - title: "2-Coloring Cycles in One Round"
     authors: ["Maxime Flin", "Alesya Raevskaya", "Ronja Stimpert", "Jukka Suomela", "Qingxin Yang"]
     id: "arXiv:2603.04235"
-    type: article
+    type: paper
     relationship: background
     note: "Source of the problem, of the bounds 0.23879 and 0.24118, and of the formal definitions of the model."
 
 related_formalizations:
   - id: https://github.com/suomela/2-coloring-1-round
     relationship: builds-on
-    note: "Flin.lean excerpts the definitions ClassicalAlgorithm, p and pStar unchanged."
+    note: "Flin.lean excerpts the definitions ClassicalAlgorithm, p and pStar unchanged. The statement file ComparatorChallenges/ExactOptimum.lean repeats them, so that it imports only Mathlib."
 
   - id: https://github.com/leanprover-community/mathlib4
     relationship: builds-on

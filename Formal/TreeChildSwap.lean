@@ -1,4 +1,9 @@
-import TreeChildTurn
+module
+
+public import TreeChildTurn
+
+@[expose] public section
+
 
 /-! W03. The simultaneous change of variables on two windows.
 The conditional maps also preserve mass in the untouched strips. -/

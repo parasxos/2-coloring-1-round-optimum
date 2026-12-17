@@ -1,6 +1,11 @@
-import PositiveReduction
-import TreeEndFinal
-import SharpKernelSquare
+module
+
+public import PositiveReduction
+public import TreeEndFinal
+public import SharpKernelSquare
+
+@[expose] public section
+
 
 /-! Any failure of the unrestricted formula forces the simultaneous
 endpoint inequalities. This reduction has no assumed structural input. -/

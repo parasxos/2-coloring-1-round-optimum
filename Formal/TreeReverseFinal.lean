@@ -1,5 +1,10 @@
-import TreeReverse
-import StrictCutFinal
+module
+
+public import TreeReverse
+public import StrictCutFinal
+
+@[expose] public section
+
 
 /-! Reverse orientation from the refined tail inequality alone.
 Positivity of the tail height and of H imply that the height is

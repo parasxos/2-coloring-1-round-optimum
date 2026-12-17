@@ -1,4 +1,9 @@
-import Compact
+module
+
+public import Compact
+
+@[expose] public section
+
 
 /-! Exact threshold representation of an alternating rule up to a null set. -/
 

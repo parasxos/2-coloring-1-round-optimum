@@ -1,4 +1,9 @@
-import TreeCut
+module
+
+public import TreeCut
+
+@[expose] public section
+
 
 /-! Six exact rational rows. The strict inequalities needed below are
 checked over the reals by normalization of rational expressions. -/

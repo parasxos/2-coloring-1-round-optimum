@@ -1,5 +1,10 @@
-import SharpMatchExtend
-import SharpMatchPositive
+module
+
+public import SharpMatchExtend
+public import SharpMatchPositive
+
+@[expose] public section
+
 
 /-! K04. Compare an exact expansion at the parent ratio with the
 original score before adding its first new strip. -/

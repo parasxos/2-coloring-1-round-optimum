@@ -1,6 +1,11 @@
-import StrictBottomExterior
-import TreeBottom
-import SharpSign
+module
+
+public import StrictBottomExterior
+public import TreeBottom
+public import SharpSign
+
+@[expose] public section
+
 
 /-!
 Z04. Express the left and right bottom weights by degree sections.
@@ -49,7 +54,7 @@ lemma weight_bounds (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 f) :
   · intro hl
     apply measureReal_congr
     filter_upwards [hu] with y hy
-    refine propext ⟨hy.1.1,fun hz => ?_⟩
+    refine ⟨hy.1.1,fun hz => ?_⟩
     have e := (hy.2.1 hz).1
     change (inDeg f (i,y):ℝ) = 1 - (lowerTrace f i:ℝ) at e
     rw [trace_below_cut hf ha h hl] at e

@@ -1,4 +1,9 @@
-import SharpChildProject
+module
+
+public import SharpChildProject
+
+@[expose] public section
+
 
 /-! W10. Convert projected lengths, area losses and the upper
 correction into the same length units as the shell inequality. -/

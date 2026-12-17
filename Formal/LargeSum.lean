@@ -1,6 +1,11 @@
-import LargeCharge
-import StrictLargeTotal
-import TreeLargeActual
+module
+
+public import LargeCharge
+public import StrictLargeTotal
+public import TreeLargeActual
+
+@[expose] public section
+
 
 /-! A12. Integrating down to the matching interval and recombining
 the low class with the unchanged pure prefix. -/

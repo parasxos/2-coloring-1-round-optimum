@@ -1,7 +1,12 @@
-import SharpSupportChord
-import SharpSupportNewPrice
-import StrictSupportReady
-import TreeChildFinal
+module
+
+public import SharpSupportChord
+public import SharpSupportNewPrice
+public import StrictSupportReady
+public import TreeChildFinal
+
+@[expose] public section
+
 
 /-! W04. Convert the second tests to the original units of the parent,
 after the first reflected perturbation. -/

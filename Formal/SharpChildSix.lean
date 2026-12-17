@@ -1,4 +1,9 @@
-import SharpChildConcave
+module
+
+public import SharpChildConcave
+
+@[expose] public section
+
 
 /-! W18. The six endpoint evaluations, including the last interval
 where the sum of the two cuts is constant. -/

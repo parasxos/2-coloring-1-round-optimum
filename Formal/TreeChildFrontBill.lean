@@ -1,4 +1,9 @@
-import TreeChildBack
+module
+
+public import TreeChildBack
+
+@[expose] public section
+
 
 /-! W03. Exact first-slot contribution. The gain on RRX is retained
 even when the two residual arguments belong to the same low interval. -/
@@ -24,7 +29,6 @@ lemma band_pin : ∀ᵐ v:Pair,v.1∈H g l r → v.2∈Strip.band g →
   rw [show t g=(small g:ℝ) from rfl,← ResetData.length]
   apply measureReal_congr
   filter_upwards [hi',hs',volume.ae_ne (small g),volume.ae_ne (lowerCut g)] with z hi hs ht hq
-  apply propext
   rcases lt_or_gt_of_ne ht with h|h
   · exact iff_of_false (hs.last hy.1 h) h.not_gt
   rcases lt_or_gt_of_ne hq with h'|h'

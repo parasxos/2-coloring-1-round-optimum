@@ -1,5 +1,10 @@
-import StrictCrossStop
-import LargeBoundary
+module
+
+public import StrictCrossStop
+public import LargeBoundary
+
+@[expose] public section
+
 
 /-! R09. A single full row bounds the exterior incoming length by u, directly on the original optimizer. -/
 open Set MeasureTheory Filter

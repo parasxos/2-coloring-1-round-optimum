@@ -1,5 +1,10 @@
-import SharpChildSlice
-import TreeDiscriminant
+module
+
+public import SharpChildSlice
+public import TreeDiscriminant
+
+@[expose] public section
+
 
 /-! W16. Central-length units, original orientation. The variable W
 is the shell budget. No interval information on the parent size or

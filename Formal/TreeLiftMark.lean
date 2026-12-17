@@ -1,4 +1,9 @@
-import TreeLiftParent
+module
+
+public import TreeLiftParent
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

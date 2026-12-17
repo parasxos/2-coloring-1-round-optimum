@@ -1,4 +1,9 @@
-import DeleteEqual
+module
+
+public import DeleteEqual
+
+@[expose] public section
+
 
 /-! Any remaining obstruction to the binary optimum must have strictly
 unequal cuts, in every minimum-mean alternating representative. -/

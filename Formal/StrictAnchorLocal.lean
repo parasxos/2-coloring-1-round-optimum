@@ -1,4 +1,9 @@
-import StrictAnchorChord
+module
+
+public import StrictAnchorChord
+
+@[expose] public section
+
 
 /-! W00. Localization of a continuous law inequality uses support of the joint pushforward. -/
 open Set MeasureTheory Filter
@@ -39,7 +44,7 @@ theorem law_localize {A B C:I→ℝ} (ha:Bounded A) (hb:Bounded B) (hc:Bounded C
   let F:=fun x=>(A x,B x,C x)
   have hm : Measurable F := ha.meas.prodMk (hb.meas.prodMk hc.meas)
   let μ:=volume.restrict S
-  have hf : Measure.QuasiMeasurePreserving F μ (μ.map F) := ⟨hm,Measure.AbsolutelyContinuous.rfl⟩
+  have hf := hm.quasiMeasurePreserving μ
   have hf' : ∀ᵐ x∂volume.restrict S,F x∈(μ.map F).support :=
     hf.ae Measure.support_mem_ae
   rw [ae_restrict_iff' hs] at hf'

@@ -1,5 +1,10 @@
-import StrictCornerLeft
-import TreeTransportFinal
+module
+
+public import StrictCornerLeft
+public import TreeTransportFinal
+
+@[expose] public section
+
 
 /-! W09. A spectator trial bounds the parent adjacent kernel, with the full band charge. -/
 open Set MeasureTheory Filter

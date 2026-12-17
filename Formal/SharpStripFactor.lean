@@ -1,4 +1,9 @@
-import SharpStripExcess
+module
+
+public import SharpStripExcess
+
+@[expose] public section
+
 
 /-! A07. A common factor applies before splitting the two sources
 of excess. It can be bounded either by the nonfull-row indicator

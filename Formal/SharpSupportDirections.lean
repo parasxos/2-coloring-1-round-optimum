@@ -1,5 +1,10 @@
-import StrictEulerData
-import StrictKernelFinal
+module
+
+public import StrictEulerData
+public import StrictKernelFinal
+
+@[expose] public section
+
 
 /-! W03. The two centered complements of the ordinary degrees. -/
 open Set MeasureTheory Filter

@@ -1,5 +1,10 @@
-import TreeTransportCuts
-import StrictWeightedLimits
+module
+
+public import TreeTransportCuts
+public import StrictWeightedLimits
+
+@[expose] public section
+
 
 /-! W09. The actual middle band excludes incoming ties at the normalized price. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import StrictAnchorGain
+module
+
+public import StrictAnchorGain
+
+@[expose] public section
+
 
 /-! W00. Exact charge from crossing the first interface at an initial second rank. -/
 open Set MeasureTheory Filter

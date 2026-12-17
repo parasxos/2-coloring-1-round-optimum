@@ -1,5 +1,10 @@
-import TreeEulerPayout
-import StrictEulerPrefix
+module
+
+public import TreeEulerPayout
+public import StrictEulerPrefix
+
+@[expose] public section
+
 
 /-! R10. A constant translation of the interface coefficient lets us
 discard the entire prefix in the second integral. -/
@@ -51,7 +56,6 @@ lemma split_first {S : Set I} (hs : MeasurableSet S) {F : Pair → ℝ} (hf : Bo
     (∫ v in Ioi i ×ˢ S, F v) = (∫ v in Ioo i j ×ˢ S, F v)+(∫ v in Ioi j ×ˢ S, F v) := by
   have he : (Ioi i ×ˢ S) =ᵐ[volume] (Ioo i j ×ˢ S) ∪ (Ioi j ×ˢ S) := by
     filter_upwards [measurePreserving_fst.quasiMeasurePreserving.ae (volume.ae_ne j)] with v hv
-    apply propext
     refine ⟨fun h => ?_,fun h => h.elim (fun h => ⟨h.1.1,h.2⟩) (fun h => ⟨hi.trans_lt h.1,h.2⟩)⟩
     exact (lt_or_gt_of_ne hv).elim (fun h' => .inl ⟨⟨h.1,h'⟩,h.2⟩) (fun h' => .inr ⟨h',h.2⟩)
   have hd : Disjoint (Ioo i j ×ˢ S) (Ioi j ×ˢ S) :=

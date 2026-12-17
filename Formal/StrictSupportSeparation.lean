@@ -1,5 +1,10 @@
-import StrictSupportDebit
-import TreeChildFree
+module
+
+public import StrictSupportDebit
+public import TreeChildFree
+
+@[expose] public section
+
 
 /-! W02. The shared payment bounds the two nonrectangular corrections simultaneously. -/
 open Set MeasureTheory Filter

@@ -1,5 +1,10 @@
-import StrictResetLayer
-import SharpStripData
+module
+
+public import StrictResetLayer
+public import SharpStripData
+
+@[expose] public section
+
 
 /-! A09. Unchanged low decisions bound the outgoing price in both
 parts of the ordered comparison. -/

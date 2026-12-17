@@ -1,4 +1,9 @@
-import SharpEulerPrice
+module
+
+public import SharpEulerPrice
+
+@[expose] public section
+
 
 /-! R11 and R12. Bound both charges by the same coefficient
 per unit of the residual budget. -/

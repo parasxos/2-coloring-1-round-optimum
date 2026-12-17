@@ -1,4 +1,9 @@
-import SharpStripWindow
+module
+
+public import SharpStripWindow
+
+@[expose] public section
+
 
 /-! A07. Traces at the residual upper endpoint, using original ranks.
 The indicator traces describe missing values of the original rule. -/

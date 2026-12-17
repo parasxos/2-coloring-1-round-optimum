@@ -1,4 +1,9 @@
-import StrictKernel
+module
+
+public import StrictKernel
+
+@[expose] public section
+
 
 /-! Initial one-sided flat interval for the low Hessian argument. -/
 

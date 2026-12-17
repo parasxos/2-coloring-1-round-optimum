@@ -1,5 +1,10 @@
-import SharpRate
-import SharpDirection
+module
+
+public import SharpRate
+public import SharpDirection
+
+@[expose] public section
+
 
 /-! The absorption inequality in alt-delta §4. The iteration can
 be repeated with any new upper bound on the same correction. -/

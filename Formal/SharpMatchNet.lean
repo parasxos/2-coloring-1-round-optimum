@@ -1,6 +1,11 @@
-import SharpMatchShell
-import SharpMatchActual
-import StrictLiftFinal
+module
+
+public import SharpMatchShell
+public import SharpMatchActual
+public import StrictLiftFinal
+
+@[expose] public section
+
 
 /-! K05, K09. The shell budget in the normalized coordinates of K02. -/
 open Set MeasureTheory Filter

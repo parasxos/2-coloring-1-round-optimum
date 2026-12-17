@@ -1,5 +1,10 @@
-import TreeTransportCuts
-import StrictWeightedLimits
+module
+
+public import TreeTransportCuts
+public import StrictWeightedLimits
+
+@[expose] public section
+
 
 /-! W09. Every positive right section has an explicit lower bound near the initial class. -/
 open Set MeasureTheory Filter
@@ -61,7 +66,7 @@ theorem finite_jump : ∀ᵐ v:Pair,v.1∈J g l → v.2∈J g l → 0<outMiss g 
         Ioi (small g) \ (Ioi (small g) ∩ outSet h v.1 v.2) from fun _ h => ⟨h.1,fun e => h.2 e.2⟩)
     have hm : Ioi (small g) ∩ outSet h v.1 v.2=ᵐ[volume] outSet h v.1 v.2 := by
       filter_upwards [(hh hx hy).out_small] with z h'
-      exact propext ⟨And.right,fun h => ⟨h' h,h⟩⟩
+      exact ⟨And.right,fun h => ⟨h' h,h⟩⟩
     rw [measureReal_sdiff inter_subset_left (measurableSet_Ioi.inter (out_meas c.blocks.meas ..)),
       measureReal_congr hm,length] at hu
     change _ ≤ 1-t g-D h v.1 v.2 at hu

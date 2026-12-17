@@ -1,8 +1,13 @@
-import StrictWeightedSections
-import TreeSwapBottom
-import StrictWeightedPins
-import TreeWeightedBridge
-import SharpSupportParent
+module
+
+public import StrictWeightedSections
+public import TreeSwapBottom
+public import StrictWeightedPins
+public import TreeWeightedBridge
+public import SharpSupportParent
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical

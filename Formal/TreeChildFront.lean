@@ -1,4 +1,9 @@
-import TreeChildDirection
+module
+
+public import TreeChildDirection
+
+@[expose] public section
+
 
 /-! W03. The first marked slot can change only on the two free
 blocks RRR and RRX. A change at a residual pair pins the next degree. -/
@@ -92,7 +97,7 @@ theorem front_pin : ∀ᵐ v:Pair, nB h F v≠0 → v.2∈J g l →
     exact iff_of_true (hy.late hx.1 hj x) (a.sel.orient.trans_lt (a.order.trans x))
   constructor
   · rw [show t g=(small g:ℝ) from rfl,← ResetData.length]
-    exact measureReal_congr (hi.mono fun _ h => propext h)
+    exact measureReal_congr hi
   apply b.constant (v:=0)
   filter_upwards [hi] with z he hn
   rw [W_true (he.mpr (a.sel.orient.trans_lt (a.sandwich (b.supp _ hn)).1)),sub_self]

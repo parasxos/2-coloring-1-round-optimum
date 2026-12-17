@@ -1,6 +1,11 @@
-import TreeSplitMerged
-import TreeStripInduction
-import StrictResetFinal
+module
+
+public import TreeSplitMerged
+public import TreeStripInduction
+public import StrictResetFinal
+
+@[expose] public section
+
 
 /-! A09. Every new layer has exactly the terminal width. Given the
 residual shell conclusion at each continuation depth, finitely many

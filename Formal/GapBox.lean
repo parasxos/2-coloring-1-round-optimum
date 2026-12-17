@@ -1,4 +1,9 @@
-import GapSpike
+module
+
+public import GapSpike
+
+@[expose] public section
+
 
 /-! A02. Bound the total secondary charge in units of the squared
 gap. The mixed products e z are paid once. -/

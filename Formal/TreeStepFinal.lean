@@ -1,7 +1,12 @@
-import TreeStepMap
-import SharpMatchCuts
-import SharpMatchStep
-import SharpJointFinal
+module
+
+public import TreeStepMap
+public import SharpMatchCuts
+public import SharpMatchStep
+public import SharpJointFinal
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

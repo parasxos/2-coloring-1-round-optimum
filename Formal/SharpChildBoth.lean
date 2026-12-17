@@ -1,4 +1,9 @@
-import SharpChildSide
+module
+
+public import SharpChildSide
+
+@[expose] public section
+
 
 /-! W10. The extra charge in the cap remains on the original side
 under reversal. -/

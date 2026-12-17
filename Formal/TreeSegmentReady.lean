@@ -1,5 +1,10 @@
-import TreeSegmentJoin
-import StrictLiftKernel
+module
+
+public import TreeSegmentJoin
+public import StrictLiftKernel
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

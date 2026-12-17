@@ -1,4 +1,9 @@
-import TreeSwapData
+module
+
+public import TreeSwapData
+
+@[expose] public section
+
 
 /-! R13. Both ordinary clones and the new exchange rank are feasible
 marked policies, with the appropriate forced interface contacts. -/

@@ -1,4 +1,9 @@
-import SharpCubicData
+module
+
+public import SharpCubicData
+
+@[expose] public section
+
 
 /-! R10. The normalized price uses only the exact binary comparison
 and the actual number and length of the initial strips. -/

@@ -1,4 +1,9 @@
-import LowTransfer
+module
+
+public import LowTransfer
+
+@[expose] public section
+
 
 /-! P13. With the full terminal length, flatness up to the
 opposite projection identifies the first projection. Vanishing

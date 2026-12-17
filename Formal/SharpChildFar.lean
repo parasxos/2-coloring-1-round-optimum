@@ -1,4 +1,9 @@
-import SharpChildTest
+module
+
+public import SharpChildTest
+
+@[expose] public section
+
 
 /-! W10. The extra linear charge depends on the smaller projection.
 Keeping its denominator gives uniform price coefficients on two ranges. -/

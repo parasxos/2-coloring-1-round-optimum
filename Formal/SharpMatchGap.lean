@@ -1,5 +1,10 @@
-import SharpMatchNet
-import StrictMatchingGap
+module
+
+public import SharpMatchNet
+public import StrictMatchingGap
+
+@[expose] public section
+
 
 /-! K06. Use the actual integrated score, in the stripped central units.
 The bound at the matching ratio and the expenditure on the observed

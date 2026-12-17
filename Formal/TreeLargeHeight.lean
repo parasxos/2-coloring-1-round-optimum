@@ -1,4 +1,9 @@
-import TreeLargeSupports
+module
+
+public import TreeLargeSupports
+
+@[expose] public section
+
 
 /-! A13. Common height, area and full-row inequalities, and the
 small-gap exception to the uniform support of slope 0.36. -/

@@ -1,5 +1,10 @@
-import StrictStripeCost
-import StrictChildWindow
+module
+
+public import StrictStripeCost
+public import StrictChildWindow
+
+@[expose] public section
+
 
 /-! A03. Translate the central shell deficit to the unnormalized high
 interval. Its missing area counts the original ones in that shell. -/

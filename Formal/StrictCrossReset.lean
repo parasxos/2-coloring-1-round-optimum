@@ -1,5 +1,10 @@
-import StrictCrossWide
-import TreeStripCube
+module
+
+public import StrictCrossWide
+public import TreeStripCube
+
+@[expose] public section
+
 
 /-! R07. The reset stays optimal also when the final block would reach or pass t. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import LowAverage
+module
+
+public import LowAverage
+
+@[expose] public section
+
 
 /-! P12. Concentration at any interior low rank preserves both
 upper traces. The bottom sign then determines the low center bit. -/

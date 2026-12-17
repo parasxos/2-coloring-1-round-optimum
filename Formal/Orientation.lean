@@ -1,5 +1,10 @@
-import MiddleCharge
-import TreeReverseFinal
+module
+
+public import MiddleCharge
+public import TreeReverseFinal
+
+@[expose] public section
+
 
 /-! P01 and P02. The two opposite strict signs concern the widths
 where the upper trace equals one. They do not refer to plateauCut. -/

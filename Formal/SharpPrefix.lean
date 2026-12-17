@@ -1,4 +1,9 @@
-import SharpSlice
+module
+
+public import SharpSlice
+
+@[expose] public section
+
 
 /-!
 Slicing by the least seed. The two outside collision terms have the
@@ -81,7 +86,7 @@ private theorem square_eq (t : I) (f : I → I → ℝ)
   have he : (volume : Measure I).restrict (Ici t) = volume.restrict (Ioi t) := by
     apply Measure.restrict_congr_set
     filter_upwards [Measure.ae_ne volume t] with x hx
-    exact propext (show t ≤ x ↔ t < x from ⟨fun h => lt_of_le_of_ne h (Ne.symm hx), le_of_lt⟩)
+    exact show t ≤ x ↔ t < x from ⟨fun h => lt_of_le_of_ne h (Ne.symm hx), le_of_lt⟩
   change (∫ p : I × I, f p.1 p.2 ∂((volume : Measure I).prod volume).restrict (Ici t ×ˢ Ici t)) = _
   rw [← Measure.prod_restrict, he]
   exact integral_prod _ (int_of_bounded hf (fun p => h p.1 p.2))

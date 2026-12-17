@@ -1,5 +1,10 @@
-import StrictMatchOffer
-import SharpMatchWing
+module
+
+public import StrictMatchOffer
+public import SharpMatchWing
+
+@[expose] public section
+
 
 /-! K07. Ordered prices and exterior pins remain valid after every reset. -/
 open Set MeasureTheory Filter
@@ -34,14 +39,14 @@ lemma out_charge : ∀ᵐ v:Pair,endT g<v.2 → D h v.1 v.2≤1-t g := by
   rw [t,q,←length]
   apply len_ae
   filter_upwards [hv,volume.ae_ne (endT g)] with x hx hn hh
-  exact lt_of_le_of_ne (le_of_not_gt fun h' => hx.2 h h' hh) hn.symm
+  exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h' => hx.2 h h' hh) hn.symm
 
 lemma in_charge : ∀ᵐ v:Pair,lowerCut g<v.1 → N h v.1 v.2 ≤ 1-t g := by
   filter_upwards [ae_before c.idle,ae_before a.pins.first] with v hv hi h
   rw [t,q,←length]
   apply len_ae
   filter_upwards [hv,hi,volume.ae_ne (endT g)] with x hx he hn hh
-  refine lt_of_le_of_ne (le_of_not_gt fun h' => h.not_gt ((he h').mp ?_).1) hn.symm
+  refine lt_of_le_of_ne (α := I) (le_of_not_gt fun h' => h.not_gt ((he h').mp ?_).1) hn.symm
   exact (hx (.inl (fun h => (h'.trans a.pins.order).not_gt h.1))).symm.trans hh
 
 lemma upper_pin : ∀ᵐ v:T,σ l<v.1 → lowerCut g<v.2.1 → v.2.1<σ l → lowerCut g<v.2.2 →

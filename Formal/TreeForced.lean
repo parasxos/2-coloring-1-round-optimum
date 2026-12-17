@@ -1,5 +1,10 @@
-import TreeAreaBounds
-import SharpEndpoint
+module
+
+public import TreeAreaBounds
+public import SharpEndpoint
+
+@[expose] public section
+
 
 /-!
 S06. If both low areas vanish and the cuts coincide, the mixed

@@ -1,5 +1,10 @@
-import SharpMatchOrientation
-import StrictMatchingScale
+module
+
+public import SharpMatchOrientation
+public import StrictMatchingScale
+
+@[expose] public section
+
 
 /-! K02. The homogeneous binary polynomial, including the exact
 factorization at the tree root. The credit inequality is enough here.

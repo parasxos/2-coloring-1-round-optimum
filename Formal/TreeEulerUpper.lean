@@ -1,5 +1,10 @@
-import TreeEulerAverage
-import SharpEulerHigh
+module
+
+public import TreeEulerAverage
+public import SharpEulerHigh
+
+@[expose] public section
+
 
 /-! R10. The full Euler interface bound on the actual first residual.
 Both terms use the same parent with its original intermediate ranks. -/

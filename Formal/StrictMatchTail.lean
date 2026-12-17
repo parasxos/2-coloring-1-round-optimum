@@ -1,4 +1,9 @@
-import StrictMatchRows
+module
+
+public import StrictMatchRows
+
+@[expose] public section
+
 
 /-! K07. Height conditions force the vanishing trace on every free strip. -/
 open Set MeasureTheory Filter

@@ -1,6 +1,11 @@
-import StrictSaturation
-import ActivePair
-import StrictChildHigh
+module
+
+public import StrictSaturation
+public import ActivePair
+public import StrictChildHigh
+
+@[expose] public section
+
 
 /-! E06. The support at a right endpoint gives an exact lower triangle
 for the price paid by a pair. -/

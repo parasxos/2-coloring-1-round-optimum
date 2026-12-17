@@ -1,4 +1,9 @@
-import StrictTransport
+module
+
+public import StrictTransport
+
+@[expose] public section
+
 
 /-!
 M03. Finite, exact response formula, before any localization.

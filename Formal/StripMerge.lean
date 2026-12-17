@@ -1,5 +1,10 @@
-import StripSingle
-import TreeSplitData
+module
+
+public import StripSingle
+public import TreeSplitData
+
+@[expose] public section
+
 
 /-! A07. A competing marker placed in the innermost existing block.
 Its score difference is exactly the ordered pair gain on that block. -/

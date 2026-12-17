@@ -1,7 +1,12 @@
-import TreeTransportTable
-import TreeWeightedPremium
-import TreeWeightedBridge
-import SharpWeightedFinal
+module
+
+public import TreeTransportTable
+public import TreeWeightedPremium
+public import TreeWeightedBridge
+public import SharpWeightedFinal
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical

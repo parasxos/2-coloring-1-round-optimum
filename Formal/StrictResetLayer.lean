@@ -1,5 +1,10 @@
-import StripPrefix
-import StrictResetData
+module
+
+public import StripPrefix
+public import StrictResetData
+
+@[expose] public section
+
 
 /-! A09. A layer in original rank coordinates, with the incoming
 limit on columns below the layer specified by its essential infimum. -/

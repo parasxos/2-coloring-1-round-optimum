@@ -1,4 +1,9 @@
-import Colouring.Orbit
+module
+
+public import Colouring.Orbit
+
+@[expose] public section
+
 
 namespace Colouring
 noncomputable section

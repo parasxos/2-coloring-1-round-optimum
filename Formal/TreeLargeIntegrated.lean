@@ -1,4 +1,9 @@
-import TreeLargeScale
+module
+
+public import TreeLargeScale
+
+@[expose] public section
+
 
 /-! A13. The integrated comparison has degree four in the original
 length units. The attained upper bound supplies its strict sign. -/

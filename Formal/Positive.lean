@@ -1,5 +1,10 @@
-import Hole
-import Contact
+module
+
+public import Hole
+public import Contact
+
+@[expose] public section
+
 open MeasureTheory Set
 open scoped unitInterval
 noncomputable section

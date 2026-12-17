@@ -1,5 +1,10 @@
-import StrictResidualFinal
-import StrictStripeFields
+module
+
+public import StrictResidualFinal
+public import StrictStripeFields
+
+@[expose] public section
+
 
 /-! R10. Mark the middle ranks and keep the original unnormalized coordinates. -/
 open Set MeasureTheory Filter

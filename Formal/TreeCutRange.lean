@@ -1,4 +1,9 @@
-import TreeCutRows
+module
+
+public import TreeCutRows
+
+@[expose] public section
+
 
 noncomputable section
 namespace Colouring.Sharp.CutBudget

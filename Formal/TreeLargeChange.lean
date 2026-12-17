@@ -1,5 +1,10 @@
-import LargeVolume
-import TreeSplitValue
+module
+
+public import LargeVolume
+public import TreeSplitValue
+
+@[expose] public section
+
 
 /-! A13. Direct comparison in a complemented interval. The fixed
 price changes sign after subtracting the two exterior sections. -/

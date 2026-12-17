@@ -1,5 +1,10 @@
-import SharpSupportShort
-import SharpSupportFinal
+module
+
+public import SharpSupportShort
+public import SharpSupportFinal
+
+@[expose] public section
+
 
 /-! W04. Sharper high-column price from the constant phase. -/
 open Set MeasureTheory Filter

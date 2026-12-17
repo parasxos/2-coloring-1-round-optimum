@@ -1,5 +1,10 @@
-import StrictLowFinal
-import TreeEndpoints
+module
+
+public import StrictLowFinal
+public import TreeEndpoints
+
+@[expose] public section
+
 
 /-! P15. A central rank above the plateau cut pays at least the
 terminal length. The other part of the mixed contraction stops at

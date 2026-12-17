@@ -1,4 +1,9 @@
-import StrictEulerBudget
+module
+
+public import StrictEulerBudget
+
+@[expose] public section
+
 
 /-! W02. The second deficit is bounded by the same budget using the full product estimate. -/
 open Set MeasureTheory Filter

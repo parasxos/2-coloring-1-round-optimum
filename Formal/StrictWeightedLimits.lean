@@ -1,4 +1,9 @@
-import StrictWeightedWidths
+module
+
+public import StrictWeightedWidths
+
+@[expose] public section
+
 
 /-! W08. Both tail caps in normalized residual coordinates. -/
 open Set MeasureTheory Filter

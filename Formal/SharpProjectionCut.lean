@@ -1,6 +1,11 @@
-import ZeroBands
-import StrictSaturation
-import SharpLayer
+module
+
+public import ZeroBands
+public import StrictSaturation
+public import SharpLayer
+
+@[expose] public section
+
 
 /-! P03. The two opposite corner limits agree here by saturation
 on a non-null initial square. No exchange of monotone limits is used. -/

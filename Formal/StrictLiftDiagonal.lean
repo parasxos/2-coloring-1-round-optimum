@@ -1,4 +1,9 @@
-import StrictLiftMove
+module
+
+public import StrictLiftMove
+
+@[expose] public section
+
 
 /-! W11–W18. The diagonal estimate is bilinear in the two averaged upper rises. -/
 open Set MeasureTheory Filter

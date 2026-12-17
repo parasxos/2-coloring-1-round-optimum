@@ -1,4 +1,9 @@
-import SharpProjectionBand
+module
+
+public import SharpProjectionBand
+
+@[expose] public section
+
 
 /-! No gap on the far side uses only the strict response. This
 form may therefore be applied to a dual optimizer whose mean
@@ -32,7 +37,6 @@ theorem strict_plateau_inverse (hf : Measurable f) (ha : Alternating f) (hr : �
   rw [← h',← inBand_one ha]
   apply measureReal_congr
   filter_upwards [hx] with y hy
-  apply propext
   refine ⟨fun hd => ?_,fun h₀ => Classical.byContradiction fun h₁ => (hy.2 h₁).ne h₀⟩
   have h₀ : ∀ᵐ z : I, f (y,x,z) = false := mass_zero_ae hd
   obtain ⟨t,hp,ht,hr⟩ := Action.sample_high (hy.1.and h₀)

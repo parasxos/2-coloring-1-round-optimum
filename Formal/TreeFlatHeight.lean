@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! A14. Completing the square at the shorter cutoff.
 All lengths are in the original scale. -/

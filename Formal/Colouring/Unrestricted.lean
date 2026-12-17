@@ -1,4 +1,9 @@
-import Colouring.Sampling
+module
+
+public import Colouring.Sampling
+
+@[expose] public section
+
 
 open MeasureTheory ProbabilityTheory
 open scoped unitInterval

@@ -1,5 +1,10 @@
-import StrictNullBudget
-import StrictPlateau
+module
+
+public import StrictNullBudget
+public import StrictPlateau
+
+@[expose] public section
+
 
 /-!
 P02. Convert the refined reverse tail estimate to the same budget

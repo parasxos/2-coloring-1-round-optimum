@@ -1,4 +1,9 @@
-import SharpChildReverse
+module
+
+public import SharpChildReverse
+
+@[expose] public section
+
 
 /-! W13. The small- and large-arm support planes exclude reversed
 gaps outside the common displacement window. -/

@@ -1,5 +1,10 @@
-import StrictPlateauScore
-import ZeroOverflow
+module
+
+public import StrictPlateauScore
+public import ZeroOverflow
+
+@[expose] public section
+
 
 /-! Z07. Opposite monotonicity on the central interval controls
 both the product of missing areas and the exceptional tail masses. -/

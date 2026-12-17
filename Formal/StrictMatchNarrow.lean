@@ -1,6 +1,11 @@
-import StrictMatchTop
-import StrictMatchInterval
-import SharpMatchBlocks
+module
+
+public import StrictMatchTop
+public import StrictMatchInterval
+public import SharpMatchBlocks
+
+@[expose] public section
+
 
 /-! K09. The unvisited interval remains original and the visited strips have a bounded total gain. -/
 open Set MeasureTheory Filter
@@ -71,7 +76,6 @@ lemma total_equal :
       fun h => (hu.2.1.not_gt h).elim⟩
   have he : piece g h (σ l) =ᵐ[volume] piece g g (σ l) := by
     filter_upwards [c.idle] with v hv
-    apply propext
     by_cases hm : v ∈ Large.cell g (σ l)
     · have h' : h v=g v:=hv (.inl (fun h => h.2.2.elim hm.1.2.not_gt
         (fun hh=>hh.elim hm.2.1.2.not_gt hm.2.2.2.not_gt)))

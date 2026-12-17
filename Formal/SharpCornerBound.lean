@@ -1,8 +1,13 @@
-import SharpPrice
-import TreeMiddleCharge
-import TreeAreaBounds
-import SharpOrdered
-import SharpCorners
+module
+
+public import SharpPrice
+public import TreeMiddleCharge
+public import TreeAreaBounds
+public import SharpOrdered
+public import SharpCorners
+
+@[expose] public section
+
 
 /-! C13. The upper correction for an actual contact is bounded by one of
 the two scalar corners. The middle means and both exterior caps here are

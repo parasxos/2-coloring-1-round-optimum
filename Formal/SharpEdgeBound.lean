@@ -1,4 +1,9 @@
-import SharpEdgeLimit
+module
+
+public import SharpEdgeLimit
+
+@[expose] public section
+
 
 /-! P06 and P07. The two endpoint comparisons needed for the
 edge argument do not require a mean selection or an interior tie

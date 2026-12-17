@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! P08. Normalize both area errors against the same available
 deficit. A sharper estimate is needed near the upper end of q+t. -/

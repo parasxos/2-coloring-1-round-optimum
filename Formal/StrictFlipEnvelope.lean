@@ -1,5 +1,10 @@
-import StrictFlipMass
-import CompactCut
+module
+
+public import StrictFlipMass
+public import CompactCut
+
+@[expose] public section
+
 /-!
 Z02. The threshold after the simultaneous flip is the maximum of the old
 threshold and the two inverse zero-degree sections.
@@ -70,7 +75,7 @@ theorem flip_envelope (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 f)
     exact le_antisymm (le_trans (show (inDeg f (p.1,b):ℝ) ≤ inDeg f (p.1,c) from u)
       (le_of_eq hc)) (inDeg f (p.1,b)).2.1
   have eq : {b | flipTies f (p.1,b,p.2) = true} =ᵐ[volume] A ∪ (B ∪ C) :=
-    hp.mono fun _ he => propext he
+    hp
   change volume.real {b | flipTies f (p.1,b,p.2) = true} =
     max (volume.real A) (max (volume.real B) (volume.real C))
   rw [measureReal_congr eq,lower_union ma (mb.union mc),lower_union mb mc]

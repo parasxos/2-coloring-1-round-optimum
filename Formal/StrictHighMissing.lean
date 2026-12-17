@@ -1,4 +1,9 @@
-import StrictHighPrice
+module
+
+public import StrictHighPrice
+
+@[expose] public section
+
 
 /-! P15. Truncation of the exterior missing area at the plateau cut. -/
 

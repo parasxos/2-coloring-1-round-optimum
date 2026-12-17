@@ -1,4 +1,9 @@
-import StrictIntervalMean
+module
+
+public import StrictIntervalMean
+
+@[expose] public section
+
 
 /-! R11. Compute the mass removed with the low class using the paired interval count at zero. -/
 open Set MeasureTheory Filter
@@ -28,11 +33,9 @@ lemma top_piece (g h:Rule) (hh₀ : Measurable h) :
   let F := retained (event h) (small g)
   have he : Ioo (small g) 1 =ᵐ[volume] S := by
     filter_upwards [volume.ae_ne (1:I)] with x hx
-    apply propext
     exact ⟨fun h => ⟨h.1,h.2.le⟩,fun h => ⟨h.1,lt_of_le_of_ne h.2 hx⟩⟩
   have hh : piece g h 1 =ᵐ[volume] (hcube S \ F) := by
     filter_upwards [cube_ae he] with v hv
-    apply propext
     change v∈(event h)ᶜ ∩ hcube (Ioo (small g) 1) ↔
       v ∈ hcube S ∧ v ∉ event h ∩ hcube S
     rw [mem_inter_iff,mem_inter_iff,hv,mem_compl_iff]
@@ -55,7 +58,6 @@ lemma low_classes :
   have he : OneFlat.S g 0 =ᵐ[volume] univ := by
     filter_upwards [volume.ae_ne (0:I),volume.ae_ne (1:I),volume.ae_ne (small g)]
       with x h₀ h₁ hs
-    apply propext
     refine iff_of_true ?_ trivial
     rcases lt_or_gt_of_ne hs with h|h
     · exact .inl ⟨lt_of_le_of_ne x.2.1 h₀.symm,h⟩
@@ -67,11 +69,10 @@ lemma low_classes :
   have hr : OneFlat.P g 0 =ᵐ[volume] Ioc (small g) 1 := by
     rw [OneFlat.P,hσ]
     filter_upwards [volume.ae_ne (1:I)] with x hx
-    apply propext
     exact ⟨fun h => ⟨h.1,le_of_lt h.2⟩,fun h => ⟨h.1,lt_of_le_of_ne h.2 hx⟩⟩
   have hr' : OneFlat.R₀ g 0 =ᵐ[volume] retained (event g) (small g) := by
     filter_upwards [cube_ae hr] with v hv
-    exact congrArg (v∈event g ∧ ·) hv
+    exact and_congr Iff.rfl hv
   have h₁ := (stats_congr (he'.symm.trans (OneFlat.triple_count a b ht))).1
   rw [OneFlat.hit_mass a ht,OneFlat.A_mass a b ht,OneFlat.B_mass a ht,
     (stats_congr hr').1,show ((0:I):ℝ)=0 from rfl] at h₁

@@ -1,6 +1,11 @@
-import StrictChildMissing
-import Positive
-import TreeBinary
+module
+
+public import StrictChildMissing
+public import Positive
+public import TreeBinary
+
+@[expose] public section
+
 
 /-! E05. Scale the signed shell deficit back to actual volume,
 and integrate it against the full unrestricted child score loss.

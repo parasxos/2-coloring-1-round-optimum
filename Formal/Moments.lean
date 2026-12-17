@@ -1,5 +1,10 @@
-import Selection
-import Tree
+module
+
+public import Selection
+public import Tree
+
+@[expose] public section
+
 
 open MeasureTheory ProbabilityTheory Set
 open scoped unitInterval

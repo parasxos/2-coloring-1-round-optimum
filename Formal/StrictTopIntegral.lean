@@ -1,4 +1,9 @@
-import StrictTopWeight
+module
+
+public import StrictTopWeight
+
+@[expose] public section
+
 /-!
 Z04. Evaluate the bottom clone formula on the rank-reversed complement
 of the flipped optimizer, whose ones have strict response. This argument

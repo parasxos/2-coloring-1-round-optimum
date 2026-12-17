@@ -1,5 +1,10 @@
-import SharpDualLayer
-import SharpEdgeBound
+module
+
+public import SharpDualLayer
+public import SharpEdgeBound
+
+@[expose] public section
+
 
 /-! P08. Use the same ordered variation at the reflected complement
 to bound the original lower trace. No minimum mean is used at the

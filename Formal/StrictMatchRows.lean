@@ -1,5 +1,10 @@
-import StrictMatchClear
-import SharpMatchCap
+module
+
+public import StrictMatchClear
+public import SharpMatchCap
+
+@[expose] public section
+
 
 /-! K07. Comparing successive incoming widths rules out every positive block of full rows. -/
 open Set MeasureTheory Filter

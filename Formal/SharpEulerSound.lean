@@ -1,4 +1,9 @@
-import SharpEulerBounds
+module
+
+public import SharpEulerBounds
+
+@[expose] public section
+
 
 /-! R11 and R12. A checked negative discriminant contradicts the
 necessary scalar inequality. Every bisection includes both endpoints. -/

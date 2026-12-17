@@ -1,4 +1,9 @@
-import TreeLowWeight
+module
+
+public import TreeLowWeight
+
+@[expose] public section
+
 
 /-! F04. The first and last actions of the initial class. For either
 exterior degree, a bit seen on this class persists for almost every

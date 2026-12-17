@@ -1,4 +1,9 @@
-import StrictLiftMean
+module
+
+public import StrictLiftMean
+
+@[expose] public section
+
 
 /-! W11–W18. Weighted overlapping windows across both interfaces. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import SharpSign
+module
+
+public import SharpSign
+
+@[expose] public section
+
 
 /-!
 C00. A product using either exterior rank in the first interval vanishes.

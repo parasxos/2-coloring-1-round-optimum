@@ -1,4 +1,9 @@
-import SharpAbsorb
+module
+
+public import SharpAbsorb
+
+@[expose] public section
+
 
 /-! A single absorption step with the explicit scalar bounds of
 alt-delta §4. The directional lower estimate is used only after

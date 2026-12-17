@@ -1,5 +1,10 @@
-import SharpOrdered
-import SingleClass
+module
+
+public import SharpOrdered
+public import SingleClass
+
+@[expose] public section
+
 
 /-!
 C12. A flat trace at the lower end identifies the positive part of
@@ -51,7 +56,7 @@ theorem hinge_from_flat (hf : Measurable f) (ha : Alternating f)
         have h1 : {z | (z,i,y) ∈ event f} =ᵐ[volume] univ := by
           filter_upwards [volume.ae_ne (0:I)] with z hz
           have hz' : 0 < z := lt_of_le_of_ne (show (0:I) ≤ z from z.2.1) hz.symm
-          exact propext (iff_of_true (hc.2 _ hz') (mem_univ _))
+          exact iff_of_true (hc.2 _ hz') (mem_univ _)
         exact (measureReal_congr h1).trans probReal_univ
       rw [he,max_eq_left (sub_nonneg.mpr hu.le),L,ind,indicator_of_mem hc,Pi.one_apply,mul_one]
     · have he : Tree.incoming (event f) (i,y) ≤ τ := by

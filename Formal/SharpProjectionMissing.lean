@@ -1,5 +1,10 @@
-import SharpProjectionBand
-import SharpEtaTrial
+module
+
+public import SharpProjectionBand
+public import SharpEtaTrial
+
+@[expose] public section
+
 
 /-! P06. A bottom interval with no incoming bits gives a uniformly
 positive lower bound on every positive outgoing section. Only

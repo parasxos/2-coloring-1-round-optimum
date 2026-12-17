@@ -1,4 +1,9 @@
-import StrictLiftPrices
+module
+
+public import StrictLiftPrices
+
+@[expose] public section
+
 
 /-! W12. Both outer placements can be controlled by their one-rank errors. -/
 open Set MeasureTheory Filter

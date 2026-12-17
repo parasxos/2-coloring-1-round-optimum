@@ -1,4 +1,9 @@
-import SharpCommonArea
+module
+
+public import SharpCommonArea
+
+@[expose] public section
+
 
 /-! Localize the positive part of the low interaction to the two
 strips separately, retaining the product estimate on each strip. -/

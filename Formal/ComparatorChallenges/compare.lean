@@ -1,18 +1,22 @@
-import Lean
+module
+
+public import Lean
+
+@[expose] public section
+
 open Lean
 
 /-!
 Compares the statements of `ComparatorChallenges/ExactOptimum.lean` with those
 proved in `Solution/ExactOptimum.lean`, and lists the axioms of the proofs.
 
-Run from `Formal/`, after the project is built, with `LEAN_PATH` as `recheck.py`
-sets it:
+Run from `Formal/`, after `lake build Proof`:
 
-    lean --run ComparatorChallenges/compare.lean
+    lake env lean --run ComparatorChallenges/compare.lean
 
 This is a plain comparison of the elaborated statements. It has no sandbox and
-does not replay the proofs. `python3 recheck.py --only-fresh` replays the proof
-of the theorems these three statements are derived from.
+does not replay the proofs. `lake comparator`, described in the README of this
+folder, does both.
 -/
 
 def theoremNames : List Name :=

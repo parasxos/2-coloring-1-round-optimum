@@ -1,4 +1,9 @@
-import SharpEdgeLayer
+module
+
+public import SharpEdgeLayer
+
+@[expose] public section
+
 
 /-! The area charged by the second ordered comparison is exactly
 the excess of the old trace over its projection on the initial part. -/

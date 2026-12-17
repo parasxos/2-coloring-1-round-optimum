@@ -1,4 +1,9 @@
-import TreeLiftMoment
+module
+
+public import TreeLiftMoment
+
+@[expose] public section
+
 open MeasureTheory Set Filter
 open scoped unitInterval Topology
 noncomputable section

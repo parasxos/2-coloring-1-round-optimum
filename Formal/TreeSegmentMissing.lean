@@ -1,4 +1,9 @@
-import TreeSegmentHH
+module
+
+public import TreeSegmentHH
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -21,7 +26,7 @@ lemma full_late (ha:Alternating f) (h:OneAtTies (1-(r:ℝ)) f) :
   rw [←probReal_univ (μ:=volume (α:=I))]
   apply measureReal_congr
   filter_upwards [hz,hh,volume.ae_ne (0:I)] with w hw he hn
-  refine propext (iff_of_true (hw.mpr ?_) (mem_univ _))
+  refine iff_of_true (hw.mpr ?_) (mem_univ _)
   change (inDeg f (w,x):ℝ)+outDeg f (x,z)≤_
   erw [after_zero_above ha ht 0,add_zero]
   exact he (fun h₀=>hq.not_ge ((lowerCut_le_upperTrace f (lt_of_le_of_ne w.2.1 hn.symm)).trans

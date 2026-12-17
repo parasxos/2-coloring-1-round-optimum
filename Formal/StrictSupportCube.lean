@@ -1,4 +1,9 @@
-import StrictSupportBorder
+module
+
+public import StrictSupportBorder
+
+@[expose] public section
+
 
 /-! W02. Strict border widths pin both low interfaces and make the entire central cube vanish. -/
 open Set MeasureTheory Filter

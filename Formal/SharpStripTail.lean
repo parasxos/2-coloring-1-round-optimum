@@ -1,4 +1,9 @@
-import SharpStripBill
+module
+
+public import SharpStripBill
+
+@[expose] public section
+
 
 /-! A07 (6). The large-column branch limits the K-support directly
 through its area. In the other branch we count full rows. -/

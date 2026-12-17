@@ -1,4 +1,9 @@
-import SharpLargeApproach
+module
+
+public import SharpLargeApproach
+
+@[expose] public section
+
 
 /-! A12 §6. A changed window records one effective coordinate.
 Overlapping changed windows can only use the same coordinate, which

@@ -1,5 +1,10 @@
-import StrictResetSplit
-import SharpStripHigh
+module
+
+public import StrictResetSplit
+public import SharpStripHigh
+
+@[expose] public section
+
 
 /-! A09. An inactive column forces all residual first coordinates in the terminal slab. -/
 open Set MeasureTheory Filter

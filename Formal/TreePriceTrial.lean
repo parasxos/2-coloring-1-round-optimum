@@ -1,6 +1,11 @@
-import TreeResetSupport
-import SharpMarginReset
-import TreeDiagonalTrial
+module
+
+public import TreeResetSupport
+public import SharpMarginReset
+public import TreeDiagonalTrial
+
+@[expose] public section
+
 
 /-! F05. The shifted low trial at every nonnegative insertion and
 price increment, including the specialization for the reset margin. -/

@@ -1,4 +1,9 @@
-import StrictCrossMargin
+module
+
+public import StrictCrossMargin
+
+@[expose] public section
+
 
 /-! R07. Extract a pure right block ending before q in reflected ranks. -/
 open Set MeasureTheory Filter

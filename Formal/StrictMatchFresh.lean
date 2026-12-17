@@ -1,4 +1,9 @@
-import StrictMatchSource
+module
+
+public import StrictMatchSource
+
+@[expose] public section
+
 
 /-! K07. The weighted prefix retains every guarded section of the original optimizer. -/
 open Set MeasureTheory Filter

@@ -1,5 +1,10 @@
-import TreeChildInside
-import StrictSupportEdges
+module
+
+public import TreeChildInside
+public import StrictSupportEdges
+
+@[expose] public section
+
 
 /-! W03. Full columns and rows are filled in the one-sided limits.
 The proof uses only the actual parent response at strict inequalities. -/

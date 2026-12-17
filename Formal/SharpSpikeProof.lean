@@ -1,5 +1,10 @@
-import SharpSpikeSound
-import SharpSpikeCert
+module
+
+public import SharpSpikeSound
+public import SharpSpikeCert
+
+@[expose] public section
+
 
 /-! A05. Every step preserves the same candidate real tuple,
 then a closed dyadic cover rejects all remaining cases. -/

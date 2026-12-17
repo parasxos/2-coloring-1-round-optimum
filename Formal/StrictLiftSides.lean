@@ -1,4 +1,9 @@
-import StrictLiftInner
+module
+
+public import StrictLiftInner
+
+@[expose] public section
+
 
 /-! W11–W18. Exact cost of an incident pair joining the residual to the band. -/
 open Set MeasureTheory Filter

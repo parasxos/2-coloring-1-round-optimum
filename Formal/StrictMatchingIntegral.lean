@@ -1,4 +1,9 @@
-import StrictMatchingShell
+module
+
+public import StrictMatchingShell
+
+@[expose] public section
+
 /-!
 Integrating the two bounds for the actual shell excess. The pointwise counts
 are a.e. hypotheses. They need no continuity or stationarity assumption.

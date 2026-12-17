@@ -1,4 +1,9 @@
-import SharpLargePins
+module
+
+public import SharpLargePins
+
+@[expose] public section
+
 
 /-! A12. The two degree tests for high pairs, in the unmodified optimizer. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import EndsCount
+module
+
+public import EndsCount
+
+@[expose] public section
+
 
 /-! P14. Integrate first over the three marked ranks. Each of the
 eight choices has the same product mass, including for a short class. -/
@@ -10,7 +15,7 @@ open Collapse Hessian
 variable {f : Rule} {s m : I}
 
 lemma mark_int (s : I) : (∫ x, mark s x) = 2*(s:ℝ) := by
-  rw [show mark s = fun x => (Iio s).indicator (1 : I→ℝ) x +
+  erw [show mark s = fun x => (Iio s).indicator (1 : I→ℝ) x +
       (Ioi (σ s)).indicator (1 : I→ℝ) x from rfl,integral_add
       ((integrable_const _).indicator measurableSet_Iio) ((integrable_const _).indicator measurableSet_Ioi),
     integral_indicator_one measurableSet_Iio,integral_indicator_one measurableSet_Ioi,massIio,

@@ -1,4 +1,9 @@
-import StrictLiftSign
+module
+
+public import StrictLiftSign
+
+@[expose] public section
+
 
 /-! W11–W18. Full initial flatness in both orientations and a positive undisplaced forward terminal. -/
 open Set MeasureTheory Filter

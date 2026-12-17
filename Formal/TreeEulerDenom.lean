@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! R11 and R12. A rational tangent gives a uniform quarter bound for
 the coefficient of the area of the low cell set. -/

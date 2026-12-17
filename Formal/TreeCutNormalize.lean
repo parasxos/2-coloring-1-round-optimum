@@ -1,4 +1,9 @@
-import TreeCutRange
+module
+
+public import TreeCutRange
+
+@[expose] public section
+
 
 /-! Scale by the positive distance v − w from the crossing, without
 dividing by either of the areas that can vanish. -/

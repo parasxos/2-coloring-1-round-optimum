@@ -1,4 +1,9 @@
-import StrictTopLaw
+module
+
+public import StrictTopLaw
+
+@[expose] public section
+
 /-!
 The unrestricted endpoint functional of endpoint-resume. Its necessity
 is established for every alternating minimum-mean optimizer, without a

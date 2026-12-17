@@ -1,6 +1,11 @@
-import TreeEndpoints
-import SharpTradeTrace
-import SharpEndpointTrim
+module
+
+public import TreeEndpoints
+public import SharpTradeTrace
+public import SharpEndpointTrim
+
+@[expose] public section
+
 
 /-! Endpoint data invariant under replacement of the terminal class. -/
 open Set MeasureTheory Filter

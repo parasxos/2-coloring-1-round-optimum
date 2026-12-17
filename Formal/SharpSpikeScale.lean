@@ -1,4 +1,9 @@
-import SharpSpikeProof
+module
+
+public import SharpSpikeProof
+
+@[expose] public section
+
 
 /-! A05. Pass from unscaled data to the real tuple tested by the cover.
 Only the gap and the distance to the binary rank are used as divisors. -/

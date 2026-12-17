@@ -1,4 +1,9 @@
-import StrictCurves
+module
+
+public import StrictCurves
+
+@[expose] public section
+
 /-!
 Z04. On the zero plateau each rotated threshold reaches the upper
 trace. The comparison with a free coordinate is strict outside the
@@ -49,7 +54,7 @@ lemma zero_comparison (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 f)
   have e : (inDeg f p:ℝ) = 1 := by
     change volume.real {i | f (i,p) = true} = 1
     have q : {i | f (i,p) = true} =ᵐ[volume] univ :=
-      one.mono fun _ he => propext (iff_of_true he (mem_univ _))
+      one.mono fun _ he => iff_of_true he (mem_univ _)
     rw [measureReal_congr q,probReal_univ]
   exact hr.not_ge (le_of_outDeg_zero ha (hq.1 e))
 

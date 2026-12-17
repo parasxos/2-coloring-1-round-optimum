@@ -1,6 +1,11 @@
-import Low
-import Limits
-import SharpChord
+module
+
+public import Low
+public import Limits
+public import SharpChord
+
+@[expose] public section
+
 
 open MeasureTheory Set Filter Topology
 open scoped unitInterval

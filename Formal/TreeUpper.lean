@@ -1,5 +1,10 @@
-import TreeTopCenter
-import SharpLayer
+module
+
+public import TreeTopCenter
+public import SharpLayer
+
+@[expose] public section
+
 
 /-!
 C06. Signed top insertion and the two-hinge identity. No vanishing

@@ -1,5 +1,10 @@
-import StrictHingeEuler
-import TreeChildFinal
+module
+
+public import StrictHingeEuler
+public import TreeChildFinal
+
+@[expose] public section
+
 
 /-! R13 and W06. A marked type on the residual. Lowercase primed
 decisions refer to the uncomplemented parent interface. -/

@@ -1,4 +1,9 @@
-import StrictReachAxis
+module
+
+public import StrictReachAxis
+
+@[expose] public section
+
 
 /-! W13. The ordered low comparison controls the price of all missing ranks. -/
 open Set MeasureTheory Filter

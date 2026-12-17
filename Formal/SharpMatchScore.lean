@@ -1,5 +1,10 @@
-import SharpMatchCuts
-import TreeStepData
+module
+
+public import SharpMatchCuts
+public import TreeStepData
+
+@[expose] public section
+
 /-! W17 and K02. The reward on the deleted interval has exactly the
 same excess polynomial as the one derived from the strip count. -/
 open Set MeasureTheory Filter

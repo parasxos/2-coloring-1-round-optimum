@@ -1,4 +1,9 @@
-import TreeSwapPatch
+module
+
+public import TreeSwapPatch
+
+@[expose] public section
+
 
 /-! R13 and W06. An ordinary rank in the residual differs from a
 last-strip clone only at the indicated patches. -/

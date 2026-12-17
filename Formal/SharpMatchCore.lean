@@ -1,4 +1,9 @@
-import SharpMatchSource
+module
+
+public import SharpMatchSource
+
+@[expose] public section
+
 
 /-! K07. The capped-corner hypothesis follows directly from the
 exchange inequality near zero and the separate width bound away from it. -/

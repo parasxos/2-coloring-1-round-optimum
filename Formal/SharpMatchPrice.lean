@@ -1,5 +1,10 @@
-import SharpMatchSmall
-import TreeStepFinal
+module
+
+public import SharpMatchSmall
+public import TreeStepFinal
+
+@[expose] public section
+
 
 /-! K05 and K09. The actual score over the upper interval is
 expressed in the coordinates of the unit-rank residual throughout. -/

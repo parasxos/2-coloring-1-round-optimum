@@ -1,4 +1,9 @@
-import StrictCornerStrip
+module
+
+public import StrictCornerStrip
+
+@[expose] public section
+
 
 /-! W09. Removing the last strip anchor from separated slots cancels all remaining one-rank charges. -/
 open Set MeasureTheory Filter

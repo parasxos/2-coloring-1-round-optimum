@@ -1,4 +1,9 @@
-import SharpWeightedWidths
+module
+
+public import SharpWeightedWidths
+
+@[expose] public section
+
 
 /-! W08. The separate bounds combine directly after weighting each
 supporting inequality by its own width. -/

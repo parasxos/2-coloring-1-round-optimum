@@ -1,5 +1,10 @@
-import TreeWeightedTransfer
-import TreeWeightedScale
+module
+
+public import TreeWeightedTransfer
+public import TreeWeightedScale
+
+@[expose] public section
+
 
 /-! W06. Identify the two hinges directly from the initial class.
 The initial class can be taken modulo null sets. -/
@@ -36,7 +41,7 @@ lemma hinge (hf : Measurable f) (hr : Pinned f c) :
     rw [← length]
     refine ENNReal.toReal_mono (measure_ne_top _ _) (measure_mono_ae ?_)
     filter_upwards [hp,volume.ae_ne c] with x hx hn h'
-    exact lt_of_le_of_ne (le_of_not_gt fun h₀ => h (hx h₀ h')) hn.symm
+    exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h₀ => h (hx h₀ h')) hn.symm
   rw [indicator_of_notMem h,mul_zero,max_eq_right (sub_nonpos.mpr hi)]
 
 def excess (f : Rule) (c : I) :=

@@ -1,5 +1,10 @@
-import SharpProjectionMissing
-import SharpProjectionTail
+module
+
+public import SharpProjectionMissing
+public import SharpProjectionTail
+
+@[expose] public section
+
 
 /-! P06. Assuming a gap on the first side, the inverse second trace
 cannot reach its endpoint below one. Nor can that trace exceed its

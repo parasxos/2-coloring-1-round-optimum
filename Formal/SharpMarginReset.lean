@@ -1,5 +1,10 @@
-import SharpMargin
-import TreeCollapseLoss
+module
+
+public import SharpMargin
+public import TreeCollapseLoss
+
+@[expose] public section
+
 
 /-! Insert the actual collapsed law and the supporting polynomial
 at every positive shifted price into the final margin calculation. -/

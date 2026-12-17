@@ -1,7 +1,12 @@
-import TreeTransportResponse
-import StrictWeightedSupport
-import TreeWeightedBridge
-import SharpSupportParent
+module
+
+public import TreeTransportResponse
+public import StrictWeightedSupport
+public import TreeWeightedBridge
+public import SharpSupportParent
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical

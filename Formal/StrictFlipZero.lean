@@ -1,4 +1,9 @@
-import StrictFlipEnvelope
+module
+
+public import StrictFlipEnvelope
+
+@[expose] public section
+
 /-!
 Z02. Exact degree identities on the zero loci, before taking traces.
 -/
@@ -56,7 +61,6 @@ theorem zero_degree (hf : Measurable f) (h : Minimal 0 f) :
         ((inDeg_meas hf).subtype_val.comp (measurable_id.prodMk measurable_const)) measurable_const
     have e : {l : I | f (l,p) = true} =ᵐ[volume] {l : I | (inDeg f (l,p.1):ℝ) = 1}ᶜ := by
       filter_upwards [hp] with l hl
-      apply propext
       rw [hd,add_zero] at hl
       exact hl.trans (lt_iff_le_and_ne.trans (and_iff_right (inDeg f (l,p.1)).2.2))
     change volume.real {l : I | f (l,p) = true} = 1 - inBand f 1 p.1
@@ -69,7 +73,6 @@ theorem zero_degree (hf : Measurable f) (h : Minimal 0 f) :
         ((outDeg_meas hf).subtype_val.comp (measurable_const.prodMk measurable_id)) measurable_const
     have e : {l : I | f (p.1,p.2,l) = true} =ᵐ[volume] {l : I | (outDeg f (p.2,l):ℝ) = 1}ᶜ := by
       filter_upwards [ha] with l hl
-      apply propext
       rw [hi,zero_add] at hl
       exact hl.trans (lt_iff_le_and_ne.trans (and_iff_right (outDeg f (p.2,l)).2.2))
     change volume.real {l : I | f (p.1,p.2,l) = true} = 1 - outBand f 1 p.2

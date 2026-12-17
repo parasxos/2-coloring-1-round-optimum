@@ -1,7 +1,12 @@
-import DeleteTrial
-import DeleteLaw
-import StrictChild
-import TreeCollapseLow
+module
+
+public import DeleteTrial
+public import DeleteLaw
+public import StrictChild
+public import TreeCollapseLow
+
+@[expose] public section
+
 
 /-! F11 via pair deletion. The positive price uses the actual inversion
 theorem before replacing trace integrals with the areas in the balance. -/
@@ -21,7 +26,6 @@ lemma Onset.separated_zero (a : Onset τ f) : P₂ f (lowerCut (flipOuter f)) = 
     filter_upwards [hl.quasiMeasurePreserving.ae (Collapse.outside_zero a),
       (Measure.quasiMeasurePreserving_fst (ν := (volume : Measure T))).ae (volume.ae_ne c),
       hr.quasiMeasurePreserving.ae (volume.ae_ne c)] with p hp hx hy
-    apply propext
     exact iff_of_false (fun h => hp (lt_of_le_of_ne h.2.1 hx) _
       (lt_of_le_of_ne h.2.2.2.2 hy) h.1.1 h.1.2) (notMem_empty _)
   rw [P₂,measureReal_congr he,measureReal_empty]

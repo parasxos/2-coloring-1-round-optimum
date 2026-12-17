@@ -1,4 +1,9 @@
-import SharpExterior
+module
+
+public import SharpExterior
+
+@[expose] public section
+
 
 /-! C05. The all-incoming ordered trial bounds the entire positive part
 of the limiting price calculation, without choosing a missing-cell boundary. -/

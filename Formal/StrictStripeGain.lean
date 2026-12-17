@@ -1,4 +1,9 @@
-import StrictStripeReset
+module
+
+public import StrictStripeReset
+
+@[expose] public section
+
 
 /-! A03. An entire two-dimensional signed charge is bounded by the
 cost of one reset. No independence of adjacent modified outputs is used. -/

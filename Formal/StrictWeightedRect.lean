@@ -1,4 +1,9 @@
-import StrictWeightedAction
+module
+
+public import StrictWeightedAction
+
+@[expose] public section
+
 
 /-! W07. Inclusion and exclusion of the first and second removed coordinates. -/
 open Set MeasureTheory Filter

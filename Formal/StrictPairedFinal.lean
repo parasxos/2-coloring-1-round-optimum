@@ -1,4 +1,9 @@
-import StrictPairedExcess
+module
+
+public import StrictPairedExcess
+
+@[expose] public section
+
 
 /-! A15. The exact deletion inequality (26) with no assumption about the retained rule being optimal. -/
 open Set MeasureTheory Filter

@@ -1,5 +1,10 @@
-import StrictCrossWing
-import TreeLargeComparison
+module
+
+public import StrictCrossWing
+public import TreeLargeComparison
+
+@[expose] public section
+
 
 /-! R07. Complemented residual changes equal full changes even after earlier resets. -/
 open Set MeasureTheory Filter

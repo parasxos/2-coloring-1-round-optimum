@@ -1,6 +1,11 @@
-import SharpEulerVerified
-import SharpEulerRaw
-import TreeEulerQuarter
+module
+
+public import SharpEulerVerified
+public import SharpEulerRaw
+public import TreeEulerQuarter
+
+@[expose] public section
+
 
 /-! R11 and R12. Move the denominator and the one-quadratic
 inequality back to the original cuts. -/

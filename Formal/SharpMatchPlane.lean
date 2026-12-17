@@ -1,4 +1,9 @@
-import SharpMatchBinary
+module
+
+public import SharpMatchBinary
+
+@[expose] public section
+
 
 /-! K04. Direct polynomial positivity on the entire localized range.
 A single expansion at K=.355 handles each endpoint in the strip variable.

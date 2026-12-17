@@ -1,5 +1,10 @@
-import SharpChildDividend
-import TreeWeightedSelected
+module
+
+public import SharpChildDividend
+public import TreeWeightedSelected
+
+@[expose] public section
+
 
 /-! W10. Integrate the two chords separately. Both are normalized
 by the same nonzero plateau area, independent of the orientation. -/

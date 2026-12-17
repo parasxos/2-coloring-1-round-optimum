@@ -1,5 +1,10 @@
-import StrictWeightedCaps
-import StrictWeightedPins
+module
+
+public import StrictWeightedCaps
+public import StrictWeightedPins
+
+@[expose] public section
+
 
 /-! W08. The absolute widths coincide with normalized tail lengths after multiplying by the interval length. -/
 open Set MeasureTheory Filter
@@ -16,7 +21,7 @@ variable (a : Endpoint f g e X s m) (b : FlatLow f (lowerCut (flipOuter f))) {n:
 lemma ι_area {S T:Set I} (hq:lowerCut g<σ l) (hs:MeasurableSet S) (hj:S⊆J g l)
     (ht:∀ᵐ z:I,ι g l z∈S ↔ z∈T) :
     volume.real S=Strip.L g l*volume.real T := by
-  have hw : ι g l ⁻¹' S=ᵐ[volume] T := ht.mono fun _ h => propext h
+  have hw : ι g l ⁻¹' S=ᵐ[volume] T := ht
   have he := (ι_pres hq).measureReal_preimage hs.nullMeasurableSet
   rw [OneFlat.restrict_mass hs,inter_eq_self_of_subset_left hj,measureReal_def,
     Measure.smul_apply,smul_eq_mul,ENNReal.toReal_mul,ENNReal.toReal_ofReal

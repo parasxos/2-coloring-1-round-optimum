@@ -1,4 +1,9 @@
-import SharpWeightedRange
+module
+
+public import SharpWeightedRange
+
+@[expose] public section
+
 
 /-! W08. Independent integrated-width tests, preserving the dependence
 on the first charge for their subsequent combination. -/

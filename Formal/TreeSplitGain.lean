@@ -1,5 +1,10 @@
-import TreeSplitDelta
-import TreeSplitInterp
+module
+
+public import TreeSplitDelta
+public import TreeSplitInterp
+
+@[expose] public section
+
 
 /-! A09. A split has gain proportional to the product of its two
 widths. If either rule is optimal then the gain cannot vanish. -/

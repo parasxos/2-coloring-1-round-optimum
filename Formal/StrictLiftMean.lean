@@ -1,4 +1,9 @@
-import StrictLiftMarkBox
+module
+
+public import StrictLiftMarkBox
+
+@[expose] public section
+
 
 /-! W11–W18. Weighted triple mass across both interfaces. -/
 open Set MeasureTheory Filter

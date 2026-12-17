@@ -1,4 +1,9 @@
-import TreeTail
+module
+
+public import TreeTail
+
+@[expose] public section
+
 
 /-! Exact real parameters and rational isolating intervals for the tree. -/
 
@@ -6,7 +11,7 @@ open Set
 namespace Colouring.Tree
 noncomputable section
 
-private theorem first_root : ∃ r : ℝ,
+theorem first_root : ∃ r : ℝ,
     r ∈ Icc 0.322185354626085592911470710 0.322185354626085592911470711 ∧
     r^3+3*r = 1 := by
   apply intermediate_value_Icc (f := fun r : ℝ => r^3 + 3*r) (by norm_num)
@@ -41,7 +46,7 @@ theorem coeff_bounds : coeff r ∈ Icc (-1.540940138804406399663229) (-1.5409401
 
 def cubic (v : ℝ) := (3*coeff r + 8)*v^3 - 9*v^2 + 6*v - 1
 
-private theorem second_root : ∃ u : ℝ,
+theorem second_root : ∃ u : ℝ,
     u ∈ Icc 0.2546266505614306973174 0.2546266505614306973175 ∧ cubic u = 0 := by
   apply intermediate_value_Icc (f := cubic) (by norm_num)
     (by unfold cubic; fun_prop)

@@ -1,4 +1,9 @@
-import StrictResetFull
+module
+
+public import StrictResetFull
+
+@[expose] public section
+
 
 /-! A09. Either the triangular floor holds already or a new layer admits an ordered reset. -/
 open Set MeasureTheory Filter

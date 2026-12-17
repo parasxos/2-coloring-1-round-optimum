@@ -1,4 +1,9 @@
-import StrictLiftDiscriminant
+module
+
+public import StrictLiftDiscriminant
+
+@[expose] public section
+
 
 /-! W11–W18. The full raw discriminant follows in both orientations. Null upper plateaus are impossible. -/
 open Set MeasureTheory Filter

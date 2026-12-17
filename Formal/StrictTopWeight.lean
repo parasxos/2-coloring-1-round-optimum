@@ -1,5 +1,10 @@
-import StrictTopDual
-import StrictBottomLaw
+module
+
+public import StrictTopDual
+public import StrictBottomLaw
+
+@[expose] public section
+
 
 /-! Z04. Upper inverse comparison and the bottom weights of the dual. -/
 open MeasureTheory Set Filter

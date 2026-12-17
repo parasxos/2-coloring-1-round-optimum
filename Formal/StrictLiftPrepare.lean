@@ -1,4 +1,9 @@
-import StrictLiftCeiling
+module
+
+public import StrictLiftCeiling
+
+@[expose] public section
+
 
 /-! W11–W18. An arbitrary signed combination of one initial, one common and one terminal law is admissible. -/
 open Set MeasureTheory Filter

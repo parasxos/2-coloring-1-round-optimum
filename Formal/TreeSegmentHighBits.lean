@@ -1,4 +1,9 @@
-import TreeSegmentReady
+module
+
+public import TreeSegmentReady
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -40,7 +45,7 @@ lemma outer_bits {M:I} (hf:Measurable f) (ha:Alternating f) (hs:OneAtTies (1-(r:
   have eq:(outDeg f (p.2.1,i):ℝ)=(outDeg f p.2:ℝ) := by
     apply measureReal_congr
     filter_upwards [hh,h₁] with x hx hy
-    exact propext ((hx (lt_of_le_of_lt (le_max_right _ _) hi)).trans (hy hm).symm)
+    exact (hx (lt_of_le_of_lt (le_max_right _ _) hi)).trans (hy hm).symm
   apply hv.mpr
   change (inDeg f (p.1,p.2.1):ℝ)+outDeg f p.2≤_
   rw [←eq];exact he'

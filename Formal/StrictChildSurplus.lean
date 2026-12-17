@@ -1,5 +1,10 @@
-import StrictChildBenefit
-import UnequalRows
+module
+
+public import StrictChildBenefit
+public import UnequalRows
+
+@[expose] public section
+
 
 /-! E04 and E05. The gain on the changed square counts only the
 high incoming degree since the low-high-low word is excluded. -/

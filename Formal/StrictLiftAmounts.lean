@@ -1,4 +1,9 @@
-import StrictLiftCovariance
+module
+
+public import StrictLiftCovariance
+
+@[expose] public section
+
 
 /-! W11–W18. Averages over the shared low region transform linearly, and trace areas quadratically. -/
 open Set MeasureTheory Filter

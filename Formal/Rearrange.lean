@@ -1,4 +1,9 @@
-import Compression
+module
+
+public import Compression
+
+@[expose] public section
+
 open MeasureTheory Set
 open scoped unitInterval
 noncomputable section

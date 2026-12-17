@@ -1,4 +1,9 @@
-import StrictLiftBottom
+module
+
+public import StrictLiftBottom
+
+@[expose] public section
+
 
 /-! W11–W18. The positive gain beyond the unweighted trial on a low ordered pair. -/
 open Set MeasureTheory Filter

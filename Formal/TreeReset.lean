@@ -1,4 +1,9 @@
-import TreeLowFormula
+module
+
+public import TreeLowFormula
+
+@[expose] public section
+
 
 /-!
 F04 and F05. Reset every ordered pair from the initial class into
@@ -58,7 +63,7 @@ lemma pre_reset (a : Onset τ f) (hs : (s:ℝ) = 1-τ) (α : ℝ) :
   rcases support_old hu with h|h
   · have he : p ∉ event f := fun e => hy.not_ge ((hf hi).symm.trans_le ((hp h).mp e).2.le)
     rw [bits,indicator_of_notMem he,old_out (lt_trans h (t_above a hs))]
-  have he : p ∈ event f := hr ⟨lt_of_le_of_ne h hx.symm,hi⟩
+  have he : p ∈ event f := hr ⟨lt_of_le_of_ne (α := I) h hx.symm,hi⟩
   rw [bits,indicator_of_mem he,Pi.one_apply,old_mem h]
 
 lemma reset_joint_ae (a : Onset τ f) (hs : (s:ℝ) = 1-τ) (α : ℝ) :

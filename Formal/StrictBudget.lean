@@ -1,5 +1,10 @@
-import StrictJoint
-import TreeNullCap
+module
+
+public import StrictJoint
+public import TreeNullCap
+
+@[expose] public section
+
 
 /-! E06 and P02. Normalize the budget by the attainable binary value,
 without assuming it to be the unrestricted optimum. -/

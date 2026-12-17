@@ -1,4 +1,9 @@
-import SharpProjectionTrial
+module
+
+public import SharpProjectionTrial
+
+@[expose] public section
+
 
 /-! P06. The final ordered trial can be applied at ordinary
 labels. A lower bound for its gain is uniform in the second label,

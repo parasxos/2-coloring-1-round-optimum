@@ -1,4 +1,9 @@
-import StrictCrossScore
+module
+
+public import StrictCrossScore
+
+@[expose] public section
+
 
 /-! R07. Only interior high centres and first inputs change in the reset. -/
 open Set MeasureTheory Filter

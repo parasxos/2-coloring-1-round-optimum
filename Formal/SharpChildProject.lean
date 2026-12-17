@@ -1,4 +1,9 @@
-import SharpChildScale
+module
+
+public import SharpChildScale
+
+@[expose] public section
+
 
 /-! W10. The full row and column lengths and their projected
 plateau lengths are kept separate until their equality is proved. -/

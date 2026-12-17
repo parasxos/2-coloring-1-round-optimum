@@ -1,4 +1,9 @@
-import StrictBottomCut
+module
+
+public import StrictBottomCut
+
+@[expose] public section
+
 /-!
 Z03. Apply the weak response of the flipped model at original ones.
 The opposite trace is bounded using a rank strictly above its cut.

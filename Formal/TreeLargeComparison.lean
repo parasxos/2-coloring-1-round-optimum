@@ -1,4 +1,9 @@
-import TreeLargeSides
+module
+
+public import TreeLargeSides
+
+@[expose] public section
+
 
 /-! A13. A local optimizer on the interval above the flat class at the
 complementary price. The two exterior contributions are exact. -/

@@ -1,5 +1,10 @@
-import StrictResetPatch
-import StrictKernelIntegrals
+module
+
+public import StrictResetPatch
+public import StrictKernelIntegrals
+
+@[expose] public section
+
 
 /-! A09. Original-rank hypotheses that permit an exact ordered
 replacement. None requires order of the modified parent. -/

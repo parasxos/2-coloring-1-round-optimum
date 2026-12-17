@@ -1,5 +1,10 @@
-import Envelope
-import TreeTransfer
+module
+
+public import Envelope
+public import TreeTransfer
+
+@[expose] public section
+
 
 /-!
 S07. A canonical split has a low block of mass 1-s that outputs zero

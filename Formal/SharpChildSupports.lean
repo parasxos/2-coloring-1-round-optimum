@@ -1,4 +1,9 @@
-import SharpChildLargePay
+module
+
+public import SharpChildLargePay
+
+@[expose] public section
+
 
 /-! W13. The short original arm. Lower tangents for the reciprocal
 square in deletion combine with supporting planes for the shell.

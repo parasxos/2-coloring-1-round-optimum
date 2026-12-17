@@ -1,4 +1,9 @@
-import StrictWeightedScore
+module
+
+public import StrictWeightedScore
+
+@[expose] public section
+
 
 /-! W07. On any removed exterior section, the adjacent product vanishes. -/
 open Set MeasureTheory Filter

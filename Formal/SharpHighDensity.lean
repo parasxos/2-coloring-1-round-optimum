@@ -1,6 +1,11 @@
-import SharpHighEvent
-import TreeCollapseLow
-import RawDensity
+module
+
+public import SharpHighEvent
+public import TreeCollapseLow
+public import RawDensity
+
+@[expose] public section
+
 
 /-! Move the ordinary ranks to the weighted old law. All full-degree
 assumptions are transported by absolute continuity. -/

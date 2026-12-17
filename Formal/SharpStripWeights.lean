@@ -1,4 +1,9 @@
-import SharpStripIncoming
+module
+
+public import SharpStripIncoming
+
+@[expose] public section
+
 
 /-! A07. Separate the remaining K excess into an uncharged tail, the
 bounded low omissions, and the term paid for by extending the prefix. -/

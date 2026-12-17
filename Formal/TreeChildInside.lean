@@ -1,4 +1,9 @@
-import TreeChildFreeLaw
+module
+
+public import TreeChildFreeLaw
+
+@[expose] public section
+
 
 /-! W03. Interior and interface actions after the first reflection. -/
 open Set MeasureTheory Filter

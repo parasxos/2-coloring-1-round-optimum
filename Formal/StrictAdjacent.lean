@@ -1,4 +1,9 @@
-import StrictDegrees
+module
+
+public import StrictDegrees
+
+@[expose] public section
+
 /-!
 Z02. The full tie set is isolated up to a null set. The shared pair
 would have both degrees zero.

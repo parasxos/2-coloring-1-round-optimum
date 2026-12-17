@@ -1,4 +1,9 @@
-import TreeKernelCommon
+module
+
+public import TreeKernelCommon
+
+@[expose] public section
+
 
 /-! Adjacent and central contractions of a low rank and a terminal rank. -/
 

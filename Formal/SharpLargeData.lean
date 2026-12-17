@@ -1,5 +1,10 @@
-import StrictOneFlatPins
-import StrictMatchingShell
+module
+
+public import StrictOneFlatPins
+public import StrictMatchingShell
+
+@[expose] public section
+
 
 /-! A12. Raw shell of the complemented rule above the smaller cut.
 All integrals in this file use original, unscaled ranks. -/

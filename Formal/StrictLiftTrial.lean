@@ -1,4 +1,9 @@
-import StrictLiftPrepared
+module
+
+public import StrictLiftPrepared
+
+@[expose] public section
+
 
 /-! W11–W18. At every signed time, identify the scaled child payoff and the moving polynomial. -/
 open Set MeasureTheory Filter

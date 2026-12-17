@@ -1,5 +1,10 @@
-import StrictAnchorLeft
-import StrictAnchorRight
+module
+
+public import StrictAnchorLeft
+public import StrictAnchorRight
+
+@[expose] public section
+
 
 /-! W00. Exact mixed kernel for every low rank. -/
 open Set MeasureTheory Filter

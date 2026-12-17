@@ -1,5 +1,10 @@
-import StrictOneFlatInitial
-import StrictResetFinal
+module
+
+public import StrictOneFlatInitial
+public import StrictResetFinal
+
+@[expose] public section
+
 
 /-! A14. An exact outgoing trial on a one-flat prefix with arbitrary tolerance on the income estimate. -/
 open Set MeasureTheory Filter

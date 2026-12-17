@@ -1,4 +1,9 @@
-import SharpProjectionOverflow
+module
+
+public import SharpProjectionOverflow
+
+@[expose] public section
+
 
 /-! P06. A scalar form of the all-outgoing variation. We charge
 the omitted portion of a final interval and bound the incoming

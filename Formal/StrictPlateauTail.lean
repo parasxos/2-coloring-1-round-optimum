@@ -1,6 +1,11 @@
-import StrictPlateauLayer
-import StrictPlateauCore
-import SharpTailControl
+module
+
+public import StrictPlateauLayer
+public import StrictPlateauCore
+public import SharpTailControl
+
+@[expose] public section
+
 
 /-! Z07. Estimate either outer interval using its corresponding overflow.
 This bound applies even before comparing the two directions of overflow. -/

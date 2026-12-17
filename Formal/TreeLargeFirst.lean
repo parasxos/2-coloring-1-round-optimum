@@ -1,4 +1,9 @@
-import TreeLargeHeight
+module
+
+public import TreeLargeHeight
+
+@[expose] public section
+
 
 /-! A13. The gain dominates the competing full-row value at the
 first strip. The area term in the integrated estimate is retained. -/

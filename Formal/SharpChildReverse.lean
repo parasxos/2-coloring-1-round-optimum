@@ -1,4 +1,9 @@
-import SharpChildWindow
+module
+
+public import SharpChildWindow
+
+@[expose] public section
+
 
 /-! W13. Two strict inequalities on the payment rule out a large
 reversal. The case where the displacement vanishes is included. -/

@@ -1,4 +1,9 @@
-import SharpStripTrace
+module
+
+public import SharpStripTrace
+
+@[expose] public section
+
 
 /-! A07. Full rows and columns are initial intervals of the actual
 central trace in original coordinates. Their lengths bound the two

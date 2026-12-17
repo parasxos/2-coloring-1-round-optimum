@@ -1,6 +1,11 @@
-import TreeContactProjection
-import DiagonalSquares
-import UnequalLaw
+module
+
+public import TreeContactProjection
+public import DiagonalSquares
+public import UnequalLaw
+
+@[expose] public section
+
 
 /-! Sufficient remaining hypotheses in the actual algorithm model.
 No binary or contact hypothesis is part of Exact. -/

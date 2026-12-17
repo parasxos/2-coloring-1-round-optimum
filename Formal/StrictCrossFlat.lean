@@ -1,6 +1,11 @@
-import StrictFlatLayer
-import StrictEqualRoot
-import StrictCrossFinal
+module
+
+public import StrictFlatLayer
+public import StrictEqualRoot
+public import StrictCrossFinal
+
+@[expose] public section
+
 
 /-! R07. With both low plateaux flat, the incoming bound 1−q holds all the way to the cut. -/
 open Set MeasureTheory Filter
@@ -43,7 +48,7 @@ lemma income : ∀ᵐ v:Pair, lowerCut g<v.1 → N h v.1 v.2 ≤ 1-q g := by
   rw [q,← length]
   refine len_ae (show inc h v.1 v.2 ≤ᵐ[volume] Ioi (lowerCut g) from ?_)
   filter_upwards [hv,volume.ae_ne (lowerCut g)] with x hx he hb
-  exact lt_of_le_of_ne (le_of_not_gt fun h => hx h hi hb) he.symm
+  exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h => hx h hi hb) he.symm
 
 lemma force : ∀ᵐ v:Pair, D h v.1 v.2<q g → ∀ᵐ x:I, lowerCut g<x → h (x,v)=true := by
   filter_upwards [c.force,measurePreserving_fst.quasiMeasurePreserving.ae (ae_rev (income a c ha))]

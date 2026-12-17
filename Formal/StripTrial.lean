@@ -1,9 +1,14 @@
-import SpikeReduction
-import StripBorder
-import StrictShellFinal
-import StrictResetFinal
-import SharpStripFinal
-import TreeSplitLast
+module
+
+public import SpikeReduction
+public import StripBorder
+public import StrictShellFinal
+public import StrictResetFinal
+public import SharpStripFinal
+public import TreeSplitLast
+
+@[expose] public section
+
 
 /-! A07 to A09. A single competing type gives the strict shell test.
 No optimality is assumed of a residual restriction. -/

@@ -1,4 +1,9 @@
-import StrictKernelSlots
+module
+
+public import StrictKernelSlots
+
+@[expose] public section
+
 
 /-! Exact polarized Hessian on arbitrary bounded measurable directions. -/
 

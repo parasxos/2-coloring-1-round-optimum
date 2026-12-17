@@ -1,5 +1,10 @@
-import StrictFlipResult
-import TreeContact
+module
+
+public import StrictFlipResult
+public import TreeContact
+
+@[expose] public section
+
 /-!
 Z03. Bottom inversion via the two degree relations on almost every pair.
 The lower interval may be empty. No positivity assumption on either cut

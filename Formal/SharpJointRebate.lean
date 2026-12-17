@@ -1,4 +1,9 @@
-import SharpJointForward
+module
+
+public import SharpJointForward
+
+@[expose] public section
+
 
 /-! W16, reversed orientation. Lower bound the central term at
 fixed q+t, then recover a multiple of the entire shell budget. -/

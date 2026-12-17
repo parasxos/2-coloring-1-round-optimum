@@ -1,4 +1,9 @@
-import StrictLiftQuad
+module
+
+public import StrictLiftQuad
+
+@[expose] public section
+
 
 /-! W11–W18. The three placements of a double hit in the mean. -/
 open Set MeasureTheory Filter

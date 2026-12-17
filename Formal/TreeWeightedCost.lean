@@ -1,4 +1,9 @@
-import TreeWeightedCentral
+module
+
+public import TreeWeightedCentral
+
+@[expose] public section
+
 
 /-! W15. Recover both exterior costs, including the signed discrepancy
 on the interval from q to L. -/

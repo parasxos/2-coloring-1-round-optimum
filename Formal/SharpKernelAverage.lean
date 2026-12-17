@@ -1,5 +1,10 @@
-import SharpKernelInitial
-import StrictLowRow
+module
+
+public import SharpKernelInitial
+public import StrictLowRow
+
+@[expose] public section
+
 
 /-! Pairwise inequalities after averaging on genuinely independent low ranks. -/
 

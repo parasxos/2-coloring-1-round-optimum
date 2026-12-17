@@ -1,4 +1,9 @@
-import SharpChildTiny
+module
+
+public import SharpChildTiny
+
+@[expose] public section
+
 
 /-! W13. The Euler inequality at the corner of the reversed region
 provides a strictly positive margin for the ordered test. -/

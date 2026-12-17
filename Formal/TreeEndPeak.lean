@@ -1,5 +1,10 @@
-import SharpEndpointTrim
-import TreeProjectionBudget
+module
+
+public import SharpEndpointTrim
+public import TreeProjectionBudget
+
+@[expose] public section
+
 
 /-! The wide terminal case is impossible. The tie cost first gives a
 concave quadratic in q. A rational tangent to the reciprocal deletion

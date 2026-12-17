@@ -1,4 +1,9 @@
-import StrictFlatActive
+module
+
+public import StrictFlatActive
+
+@[expose] public section
+
 
 /-! A14. Charge the omitted incoming set at its own price above the larger cut. -/
 open Set MeasureTheory Filter

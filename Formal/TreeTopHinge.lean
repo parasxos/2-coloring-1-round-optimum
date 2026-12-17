@@ -1,5 +1,10 @@
-import StrictFlipTrace
-import TreeArea
+module
+
+public import StrictFlipTrace
+public import TreeArea
+
+@[expose] public section
+
 
 /-!
 C06. On a zero outgoing section, the incoming degree is determined
@@ -61,7 +66,6 @@ theorem top_inverse (hf : Measurable f) (ha : Alternating f)
       measurable_const
   have hi : {z | f (z,p) = true} =ᵐ[volume] {z | (outDeg f (z,p.1):ℝ) = 0}ᶜ := by
     filter_upwards [hp] with z hz
-    apply propext
     change f (z,p) = true ↔ (outDeg f (z,p.1):ℝ) ≠ 0
     refine ⟨out_positive_of_bit ha (lt_of_le_of_ne (show p.2 ≤ (1:I) from p.2.2.2) hy),?_⟩
     intro hn

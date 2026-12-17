@@ -1,5 +1,10 @@
-import StrictHalfTests
-import TreeChildDirection
+module
+
+public import StrictHalfTests
+public import TreeChildDirection
+
+@[expose] public section
+
 
 /-! W03. Opposite order under a continuous family of shifts forces
 both traces constant. The extra term proportional to the squared

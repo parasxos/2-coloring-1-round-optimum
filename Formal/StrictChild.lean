@@ -1,4 +1,9 @@
-import RemovalScore
+module
+
+public import RemovalScore
+
+@[expose] public section
+
 
 /-! E01. The score of a binary trial with the actual retained child
 is bounded below by the unrestricted binary reference. The argument

@@ -1,4 +1,9 @@
-import StrictHingeSide
+module
+
+public import StrictHingeSide
+
+@[expose] public section
+
 
 /-! W05. Exact first and second interfaces, including the strict tie convention. -/
 open Set MeasureTheory Filter

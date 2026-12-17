@@ -1,4 +1,9 @@
-import BinaryRoot
+module
+
+public import BinaryRoot
+
+@[expose] public section
+
 
 /-!
 Sharp deletion and the F10 directional obstruction. The normalized

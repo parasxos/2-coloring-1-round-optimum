@@ -1,4 +1,9 @@
-import StrictResetEntry
+module
+
+public import StrictResetEntry
+
+@[expose] public section
+
 
 /-! A09. Monotone propagation from witnesses. We use only strict interior ranks. -/
 open Set MeasureTheory Filter

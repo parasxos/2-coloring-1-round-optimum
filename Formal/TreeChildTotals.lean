@@ -1,5 +1,10 @@
-import TreeChildMiddleBill
-import SharpSupportQuad
+module
+
+public import TreeChildMiddleBill
+public import SharpSupportQuad
+
+@[expose] public section
+
 
 /-! W03. The reflected Hessian inequality, in the coordinates of the
 original optimizer. All normalizing terms and both changes at the last

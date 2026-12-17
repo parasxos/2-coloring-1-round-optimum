@@ -1,4 +1,9 @@
-import TreeChildMiddle
+module
+
+public import TreeChildMiddle
+
+@[expose] public section
+
 
 /-! W03. The two middle positions including strip interactions. -/
 open Set MeasureTheory Filter

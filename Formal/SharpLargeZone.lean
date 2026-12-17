@@ -1,5 +1,10 @@
-import SharpLargeBridge
-import StrictFlatLayer
+module
+
+public import SharpLargeBridge
+public import StrictFlatLayer
+
+@[expose] public section
+
 
 /-! A12 §5. Identify full columns and the positive interval that
 will be assigned a common limiting rank. -/

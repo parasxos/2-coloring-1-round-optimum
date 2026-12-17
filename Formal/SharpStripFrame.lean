@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! A08. Uniform bounds before opening any shell. The endpoint mass
 test is applied at the original strip, irrespective of how many

@@ -1,4 +1,9 @@
-import StrictCornerLaw
+module
+
+public import StrictCornerLaw
+
+@[expose] public section
+
 
 /-! W09. The kernel discriminant with an arbitrary bounded test density near the initial class. -/
 open Set MeasureTheory Filter

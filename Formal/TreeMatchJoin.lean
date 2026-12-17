@@ -1,7 +1,12 @@
-import TreeMatchInduct
-import TreeMatchActive
-import StrictMatchWide
-import StrictMatchNarrow
+module
+
+public import TreeMatchInduct
+public import TreeMatchActive
+public import StrictMatchWide
+public import StrictMatchNarrow
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

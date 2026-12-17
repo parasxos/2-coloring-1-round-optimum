@@ -1,4 +1,9 @@
-import SharpLargeTests
+module
+
+public import SharpLargeTests
+
+@[expose] public section
+
 
 /-! A12 §5. A positive nonfull column forces every prior rank whose
 excess is smaller than the height. This yields the common area cap. -/

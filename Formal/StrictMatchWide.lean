@@ -1,5 +1,10 @@
-import StrictMatchInterval
-import SharpMatchRegion
+module
+
+public import StrictMatchInterval
+public import SharpMatchRegion
+
+@[expose] public section
+
 
 /-! K05. Integrate the capped excess at the actual price of the child. -/
 open Set MeasureTheory Filter

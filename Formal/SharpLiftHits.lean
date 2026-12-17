@@ -1,5 +1,10 @@
-import StrictLiftBase
-import SharpChildAdjustment
+module
+
+public import StrictLiftBase
+public import SharpChildAdjustment
+
+@[expose] public section
+
 
 /-! W12, W15 and W18. The two endpoint counts in the raw parent
 coordinates. The nonnegative correction for displacement is separate. -/

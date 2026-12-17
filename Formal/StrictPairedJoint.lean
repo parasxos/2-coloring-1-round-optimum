@@ -1,4 +1,9 @@
-import StrictPairedCount
+module
+
+public import StrictPairedCount
+
+@[expose] public section
+
 
 /-! A15. Adjacent products touching low ranks start with a high-low action. -/
 open Set MeasureTheory Filter

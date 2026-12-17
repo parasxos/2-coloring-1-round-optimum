@@ -1,4 +1,9 @@
-import SharpLargeRectangle
+module
+
+public import SharpLargeRectangle
+
+@[expose] public section
+
 
 /-! A12 §4. Full rows are incompatible with positive initial-shell
 gain. The response is used only on the original optimal rule. -/
@@ -82,7 +87,7 @@ lemma paid_rows (hp : rows g l < u g) (hv : u g < cols g l) (hr : 0 < rows g l) 
     unfold u
     linarith only [h₁]
   rw [setIntegral_const,smul_eq_mul] at hh
-  exact hh.trans ((setIntegral_mono_set (exc_int g).integrableOn
+  exact hh.trans ((setIntegral_mono_set (s := F g l) (exc_int g).integrableOn
     (Eventually.of_forall fun _ => measureReal_nonneg)
     (Eventually.of_forall fun _ h => h.1)).trans (price_total a l))
 

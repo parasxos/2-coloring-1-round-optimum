@@ -1,4 +1,9 @@
-import TreeSpikeTrial
+module
+
+public import TreeSpikeTrial
+
+@[expose] public section
+
 
 /-! The low square bound with the full row cost inside the diagonal
 term. The law comparison follows SharpKernelAverage with this added term. -/

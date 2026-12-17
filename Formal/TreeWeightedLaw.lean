@@ -1,4 +1,9 @@
-import TreeWeightedPremium
+module
+
+public import TreeWeightedPremium
+
+@[expose] public section
+
 
 /-! W06. Fixed-interface first variation. The centered payoff includes
 one unused rank in the mean, whose density has integral one. -/

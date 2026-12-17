@@ -1,5 +1,10 @@
-import LowTable
-import StrictKernelFields
+module
+
+public import LowTable
+public import StrictKernelFields
+
+@[expose] public section
+
 
 /-! P14. Each placement of the unmarked rank has two neighboring
 outputs. Count transitions from false to true. At every ordinary

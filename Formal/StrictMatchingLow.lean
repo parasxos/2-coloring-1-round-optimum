@@ -1,4 +1,9 @@
-import StrictMatchingFactor
+module
+
+public import StrictMatchingFactor
+
+@[expose] public section
+
 /-!
 The six low-p intervals and four upper bounds for the shell term on each.
 -/

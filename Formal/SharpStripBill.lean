@@ -1,4 +1,9 @@
-import SharpStripPair
+module
+
+public import SharpStripPair
+
+@[expose] public section
+
 
 /-! A07. Passing to the inner face in the actual optimizer gives
 two upper bounds on a charged K entry. The second applies as soon

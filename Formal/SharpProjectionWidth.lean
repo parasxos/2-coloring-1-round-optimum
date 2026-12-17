@@ -1,4 +1,9 @@
-import SharpProjectionScalar
+module
+
+public import SharpProjectionScalar
+
+@[expose] public section
+
 
 /-! P05. Width bound and its geometric consequences. -/
 

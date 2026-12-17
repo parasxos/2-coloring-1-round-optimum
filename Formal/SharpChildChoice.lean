@@ -1,5 +1,10 @@
-import SharpChildLarge
-import SharpChildBoth
+module
+
+public import SharpChildLarge
+public import SharpChildBoth
+
+@[expose] public section
+
 
 /-! W10. The shell inequality and transposed upper inequality together
 force one and only one projection to exceed its shifted cut. -/

@@ -1,5 +1,10 @@
-import Rare
-import ZeroMean
+module
+
+public import Rare
+public import ZeroMean
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

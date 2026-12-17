@@ -1,5 +1,10 @@
-import StrictOneFlatInitial
-import TreeLargeArea
+module
+
+public import StrictOneFlatInitial
+public import TreeLargeArea
+
+@[expose] public section
+
 
 /-! A13. Normalize the actual terminal representative by the remaining
 gap. The numerical input follows from the verified explicit tree. -/

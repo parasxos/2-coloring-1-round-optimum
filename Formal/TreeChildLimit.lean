@@ -1,4 +1,9 @@
-import TreeChildEnds
+module
+
+public import TreeChildEnds
+
+@[expose] public section
+
 
 /-! W03. The limits of the two trace lengths along regular ranks.
 The constant values are thus the actual full-column and full-row lengths. -/

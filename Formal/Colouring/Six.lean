@@ -1,5 +1,10 @@
-import Colouring.Fold
-import Colouring.Reward
+module
+
+public import Colouring.Fold
+public import Colouring.Reward
+
+@[expose] public section
+
 
 namespace Colouring
 set_option maxHeartbeats 1500000

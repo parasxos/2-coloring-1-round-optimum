@@ -1,4 +1,9 @@
-import TreeStepEndDiff
+module
+
+public import TreeStepEndDiff
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

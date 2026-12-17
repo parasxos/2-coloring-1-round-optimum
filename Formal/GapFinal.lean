@@ -1,5 +1,10 @@
-import GapTests
-import TreeHighDeficit
+module
+
+public import GapTests
+public import TreeHighDeficit
+
+@[expose] public section
+
 
 /-! A01 and A02 applied to the two actual optimizers simultaneously. -/
 open Set MeasureTheory Filter

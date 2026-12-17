@@ -1,6 +1,11 @@
-import RemovalScore
-import TreeOrdered
-import Peaks
+module
+
+public import RemovalScore
+public import TreeOrdered
+public import Peaks
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

@@ -1,4 +1,9 @@
-import SharpMatchNarrow
+module
+
+public import SharpMatchNarrow
+
+@[expose] public section
+
 
 /-! K10. For large inverse lengths the active-pair bound cuts off
 the neighborhood of the binary root. The supporting lines and

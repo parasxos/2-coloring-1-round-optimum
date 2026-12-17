@@ -1,4 +1,9 @@
-import SharpStripData
+module
+
+public import SharpStripData
+
+@[expose] public section
+
 
 /-! A07. Exact one-sided traces of the three positions. Monotonicity
 forces a nonzero exterior trace onto a full central column or row. -/

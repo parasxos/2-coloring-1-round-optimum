@@ -1,4 +1,9 @@
-import SharpEdgeTrial
+module
+
+public import SharpEdgeTrial
+
+@[expose] public section
+
 
 /-! A rectangular layer formula shared by the edge and plateau estimates. -/
 
@@ -50,7 +55,6 @@ theorem short_layer (ha : Alternating f) (b v : I) :
   rw [integral_indicator_one measurableSet_Ici,measureReal_def,Measure.restrict_apply measurableSet_Ici]
   have h₀ : Ici (upperTrace f z) ∩ Ioi b =ᵐ[volume] Ioi (max b (upperTrace f z)) := by
     filter_upwards [volume.ae_ne (upperTrace f z)] with x hx
-    apply propext
     simp only [mem_inter_iff,mem_Ici,mem_Ioi,max_lt_iff]
     exact ⟨fun h => ⟨h.2,lt_of_le_of_ne h.1 hx.symm⟩,fun h => ⟨h.2.le,h.1⟩⟩
   rw [measure_congr h₀,unitInterval.volume_Ioi,ENNReal.toReal_ofReal
@@ -61,7 +65,7 @@ theorem shortArea_eq (ha : Alternating f) (v : I) :
     shortArea f v = ∫ z in Iio v, 1-(upperTrace f z:ℝ) := by
   have h₀ : Ioi (0:I) =ᵐ[volume] univ := by
     filter_upwards [volume.ae_ne (0:I)] with x hx
-    exact propext (iff_of_true (show x ∈ Ioi (0:I) from lt_of_le_of_ne (show (0:I) ≤ x from x.2.1) hx.symm) (mem_univ _))
+    exact iff_of_true (show x ∈ Ioi (0:I) from lt_of_le_of_ne (α := I) x.2.1 hx.symm) (mem_univ _)
   have he := short_layer ha 0 v
   rw [setIntegral_congr_set h₀,setIntegral_univ] at he
   refine he.trans (setIntegral_congr_fun measurableSet_Iio fun z _ => ?_)

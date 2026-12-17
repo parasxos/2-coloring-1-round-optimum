@@ -1,4 +1,9 @@
-import SharpLiftOuter
+module
+
+public import SharpLiftOuter
+
+@[expose] public section
+
 
 /-! W12. Separate the two exterior ranks with the exact hinge formula. -/
 open Set MeasureTheory Filter

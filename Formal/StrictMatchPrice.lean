@@ -1,4 +1,9 @@
-import StrictMatchReach
+module
+
+public import StrictMatchReach
+
+@[expose] public section
+
 
 /-! K05. Layer cake for all weighted cuts, including the saturated upper interval. -/
 open Set MeasureTheory Filter
@@ -40,7 +45,6 @@ lemma exc_band (hx : lowerCut g<x) :
     exc g x = volume.real {z | z∈Strip.band g ∧ x<upperTrace g z} := by
   apply measureReal_congr
   filter_upwards [(a.pins.flat.mono fun _ h h' => (h h').1),volume.ae_ne (lowerCut (flipOuter g))] with z hz hn
-  apply propext
   refine ⟨fun h => ⟨⟨lt_of_le_of_ne (le_of_not_gt fun h' => ?_) hn.symm,h.1⟩,h.2⟩,
     fun h => ⟨h.1.2,h.2⟩⟩
   exact hx.not_ge (h.2.le.trans_eq (hz h'))

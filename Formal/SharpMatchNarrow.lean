@@ -1,4 +1,9 @@
-import SharpMatchLow
+module
+
+public import SharpMatchLow
+
+@[expose] public section
+
 
 /-! K10. Reduce the upper shell cost to polynomials, with the
 enlarged small-gap cubic kept through its full range. -/

@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! R09. Endpoint choice and orientation in the residual shell,
 followed by a direct rational certificate for the short-arm bound. -/

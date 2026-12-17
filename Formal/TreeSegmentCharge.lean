@@ -1,5 +1,10 @@
-import TreeSegmentActive
-import SharpChildClamp
+module
+
+public import TreeSegmentActive
+public import SharpChildClamp
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

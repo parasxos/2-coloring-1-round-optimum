@@ -1,4 +1,9 @@
-import GapJoint
+module
+
+public import GapJoint
+
+@[expose] public section
+
 
 /-! A01 and A05. A single intermediate comparison, including the zero
 crossing and the empty rectangle case. -/

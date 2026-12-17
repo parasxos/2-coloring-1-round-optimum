@@ -1,4 +1,9 @@
-import SharpMatchWing
+module
+
+public import SharpMatchWing
+
+@[expose] public section
+
 
 /-! K07. Extend the pure actions after the ordered comparison. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import TreeSwapTable
+module
+
+public import TreeSwapTable
+
+@[expose] public section
+
 
 /-! R13. Realize arbitrary valid test tables by disjoint measurable
 replacements of a single type. -/
@@ -22,7 +27,7 @@ def tc (g : Rule) (l w : I) (T:Plan) (A:Tables) : Stripe.Table :=
     ((J g l ×ˢ Strip.band g).piecewise (fun z => T.Y z.1)
     ((E₁ l w ×ˢ (J g l ∪ Strip.band g)).piecewise (fun _ => 1) A.C))
 
-private lemma splice {S : Set Pair} [DecidablePred (· ∈ S)] {L R : Stripe.Table}
+lemma splice {S : Set Pair} [DecidablePred (· ∈ S)] {L R : Stripe.Table}
     (hs : MeasurableSet S) (hl : Stripe.Bit L) (hr : Stripe.Bit R) :
     Stripe.Bit (S.piecewise L R) := by
   have he (v:Pair) : S.piecewise L R v=0 ∨ S.piecewise L R v=1 := by

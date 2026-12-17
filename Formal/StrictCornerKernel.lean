@@ -1,4 +1,9 @@
-import StrictCornerAcross
+module
+
+public import StrictCornerAcross
+
+@[expose] public section
+
 
 /-! W09. The full two-slot Hessian bound by direct subtraction of the last-strip action. -/
 open Set MeasureTheory Filter

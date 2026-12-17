@@ -1,4 +1,9 @@
-import StrictHalf
+module
+
+public import StrictHalf
+
+@[expose] public section
+
 open MeasureTheory Set Filter
 open scoped unitInterval
 noncomputable section

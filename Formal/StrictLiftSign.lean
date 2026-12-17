@@ -1,6 +1,11 @@
-import StrictLiftDirect
-import SharpMatchShort
-import SharpMatchCuts
+module
+
+public import StrictLiftDirect
+public import SharpMatchShort
+public import SharpMatchCuts
+
+@[expose] public section
+
 
 /-! W11–W18. At zero displacement the transported correction has the required sign in both orientations. -/
 open Set MeasureTheory Filter

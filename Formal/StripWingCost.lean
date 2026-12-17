@@ -1,4 +1,9 @@
-import StripOmit
+module
+
+public import StripOmit
+
+@[expose] public section
+
 
 /-! A07. Cost on a central column and its two external row sections. -/
 open Set MeasureTheory Filter

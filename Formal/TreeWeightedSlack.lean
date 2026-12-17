@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! W06. Parent scalar cancellation. All moments are in length units.
 The three derivative inputs refer to transported parent decisions.

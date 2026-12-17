@@ -1,6 +1,11 @@
-import StrictWideFinal
-import SharpSupportFinal
-import SharpSupportLow
+module
+
+public import StrictWideFinal
+public import SharpSupportFinal
+public import SharpSupportLow
+
+@[expose] public section
+
 
 /-! W04. The verified numerical support inequalities give the first phase without any hypotheses on the marks. -/
 open Set MeasureTheory Filter

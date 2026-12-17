@@ -1,5 +1,10 @@
-import StripMark
-import SharpStripCutoff
+module
+
+public import StripMark
+public import SharpStripCutoff
+
+@[expose] public section
+
 
 /-! A07. Exact changes of the one-mark score. Change the right,
 middle and left actions in this order to retain all shared terms. -/

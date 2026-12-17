@@ -1,8 +1,13 @@
-import TreeExactReduction
-import TreeMatchOptimal
-import StrictMatchNext
-import SharpMatchCore
-import SharpMatchClosure
+module
+
+public import TreeExactReduction
+public import TreeMatchOptimal
+public import StrictMatchNext
+public import SharpMatchCore
+public import SharpMatchClosure
+
+@[expose] public section
+
 
 /-! Exact unrestricted one-round two-colouring. The residual weighted
 comparison excludes the last possible counterexample. -/

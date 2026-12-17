@@ -1,4 +1,9 @@
-import TreeInsertion
+module
+
+public import TreeInsertion
+
+@[expose] public section
+
 
 /-!
 M04. The first and last ordinary types are one-sided limits. These formulas
@@ -22,7 +27,7 @@ def actions (f : Continuum.Rule) (x : I) : Actions :=
   ⟨fun a b => f (x,a,b),fun a b => f (a,x,b),fun a b => f (a,b,x)⟩
 
 private abbrev Y := Fin 3 → I
-private def avg (g : Y → Bool) : ℝ := ∫ y, if g y then (1:ℝ) else 0
+def avg (g : (Fin 3 → I) → Bool) : ℝ := ∫ y, if g y then (1:ℝ) else 0
 
 def actionScore (τ : ℝ) (f : Continuum.Rule) (p : Actions) : ℝ :=
   τ*(avg (fun y => p.L (y 1) (y 2)) + avg (fun y => p.C (y 1) (y 2)) +

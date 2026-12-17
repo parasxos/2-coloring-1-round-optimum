@@ -1,5 +1,10 @@
-import SharpChildSix
-import SharpChildDiscriminant
+module
+
+public import SharpChildSix
+public import SharpChildDiscriminant
+
+@[expose] public section
+
 
 /-! W12 and W18. The two axis equations and the positive terminal
 comparison share the same strict discriminant estimate. -/

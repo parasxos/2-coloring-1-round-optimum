@@ -1,5 +1,10 @@
-import StrictResetApply
-import StrictResetCap
+module
+
+public import StrictResetApply
+public import StrictResetCap
+
+@[expose] public section
+
 
 /-! A09. Fill the missing outgoing actions above a common price
 threshold and remove all incoming actions below the pure prefix.

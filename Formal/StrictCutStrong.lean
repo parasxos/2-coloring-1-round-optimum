@@ -1,5 +1,10 @@
-import StrictCutCompare
-import ActiveStrong
+module
+
+public import StrictCutCompare
+public import ActiveStrong
+
+@[expose] public section
+
 
 /-! E06 and P02. Sharp comparison on the final three cut rows.
 The two charges are upper bounds for separate terms. The common

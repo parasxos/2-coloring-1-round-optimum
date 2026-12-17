@@ -1,5 +1,10 @@
-import StrictWeightedBound
-import StrictWeightedIdentity
+module
+
+public import StrictWeightedBound
+public import StrictWeightedIdentity
+
+@[expose] public section
+
 
 /-! W07. The price equals the exact mass remaining after deletion. -/
 open Set MeasureTheory Filter

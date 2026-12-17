@@ -1,5 +1,10 @@
-import SharpLowWidth
-import TreeOrdered
+module
+
+public import SharpLowWidth
+public import TreeOrdered
+
+@[expose] public section
+
 
 /-! M06 discharges the two C05 tests at the original contact and its
 time reversal, including the high rectangle used by reflection. -/
@@ -17,7 +22,7 @@ theorem tail_of_ordered (hf : Measurable f) (ha : Alternating f)
     (ho : Optimal (2-2*τ) f) : ∀ᵐ p, TailTest τ f p :=
   ordered_response hf ho (fun _ => Ioi (lowerCut (flipOuter f)))
     (fun p => Ioi (upperTrace f p.2)) (measurableSet_Ioi.preimage measurable_snd)
-    (measurableSet_lt ((upperTrace_mono ha).measurable.comp measurable_fst.snd) measurable_snd)
+    (measurableSet_lt (α := I) ((upperTrace_mono ha).measurable.comp measurable_fst.snd) measurable_snd)
 
 theorem incoming_of_ordered (hf : Measurable f) (ho : Optimal (2-2*τ) f) :
     ∀ᵐ p, IncomingTest τ f p := by

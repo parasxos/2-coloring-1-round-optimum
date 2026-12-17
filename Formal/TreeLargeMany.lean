@@ -1,4 +1,9 @@
-import TreeLargeFirst
+module
+
+public import TreeLargeFirst
+
+@[expose] public section
+
 
 /-! A13. At every later prefix the width of the previous pair and
 the area credit force separation from a full-row configuration. -/

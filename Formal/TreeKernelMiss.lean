@@ -1,4 +1,9 @@
-import TreeKernelCommon
+module
+
+public import TreeKernelCommon
+
+@[expose] public section
+
 
 /-! The two nonadjacent exterior slots have a common missing part.
 Below the lower cut the missing part is the whole tail. Above it the

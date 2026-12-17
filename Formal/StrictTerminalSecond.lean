@@ -1,4 +1,9 @@
-import StrictTerminalRule
+module
+
+public import StrictTerminalRule
+
+@[expose] public section
+
 
 /-! P09. Second ordered limit. Almost everywhere, approaching a
 proper trace differs from a full trace. The closed projection on the

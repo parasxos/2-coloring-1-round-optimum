@@ -1,4 +1,9 @@
-import TreeLiftTrial
+module
+
+public import TreeLiftTrial
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

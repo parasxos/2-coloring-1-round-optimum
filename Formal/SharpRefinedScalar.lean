@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! The two cap reductions in alt-contact §2. The reduction in the
 second variable comes first, since the first reduction uses the

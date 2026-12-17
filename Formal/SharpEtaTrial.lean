@@ -1,4 +1,9 @@
-import SharpEtaBase
+module
+
+public import SharpEtaBase
+
+@[expose] public section
+
 
 /-! The all-incoming trial. On high centers monotonicity improves
 the margin on every omitted label. The free increment R avoids

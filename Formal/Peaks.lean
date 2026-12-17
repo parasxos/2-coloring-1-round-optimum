@@ -1,5 +1,10 @@
-import StrictResponse
-import SharpBorder
+module
+
+public import StrictResponse
+public import SharpBorder
+
+@[expose] public section
+
 
 /-! M08. The lower bound on both degrees is pointwise. Only the
 response implication is an almost-everywhere statement. -/

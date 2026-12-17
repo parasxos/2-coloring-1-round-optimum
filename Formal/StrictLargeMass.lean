@@ -1,4 +1,9 @@
-import StrictLargeCount
+module
+
+public import StrictLargeCount
+
+@[expose] public section
+
 
 /-! A12. The measure of the admissible pairs and the exact single and joint increments. -/
 open Set MeasureTheory Filter
@@ -37,7 +42,7 @@ lemma pair_mass (hr : edge g≤r) :
   have hm := pair_meas h.alt r
   have he : volume.real (pairSet g r) =
       (∫ x in Strip.band g, ((r:ℝ)-q g)-width g x) := by
-    rw [← integral_indicator_one hm,Measure.volume_eq_prod,
+    erw [← integral_indicator_one hm,Measure.volume_eq_prod,
       integral_prod _ ((integrable_const 1).indicator hm),← integral_indicator measurableSet_Ioo]
     apply integral_congr_ae
     filter_upwards [width_trace h.meas h.alt h.opt] with x hx
@@ -46,7 +51,7 @@ lemma pair_mass (hr : edge g≤r) :
           (Ioo (upperTrace g x) r).indicator (1:I→ℝ) := by
         funext y
         simp [indicator,pairSet,gate,h₁.1,h₁.2]
-      rw [h₂,integral_indicator_one measurableSet_Ioo,massIoo ((show upperTrace g x≤edge g from
+      erw [h₂,integral_indicator_one measurableSet_Ioo,massIoo ((show upperTrace g x≤edge g from
         h.cap x h₁.2).trans hr),indicator_of_mem h₁,hx h₁.2]
       ring
     rw [indicator_of_notMem h₁]

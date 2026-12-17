@@ -1,4 +1,9 @@
-import SharpCorners
+module
+
+public import SharpCorners
+
+@[expose] public section
+
 
 /-! Revised direction test, alt-delta §2. High corner estimate.
 Keep the two different denominators through the product bound. -/

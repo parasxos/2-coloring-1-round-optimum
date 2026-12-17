@@ -1,4 +1,9 @@
-import StrictLiftSlab
+module
+
+public import StrictLiftSlab
+
+@[expose] public section
+
 
 /-! W11–W18. Single-strip score increments telescope in weighted ranks. -/
 open Set MeasureTheory Filter

@@ -1,5 +1,10 @@
-import StrictShellSample
-import SharpStripLayer
+module
+
+public import StrictShellSample
+public import SharpStripLayer
+
+@[expose] public section
+
 
 /-! A07. The graph of the limiting cutoff has measure zero, even when the column weight has atoms. -/
 open Set MeasureTheory Filter

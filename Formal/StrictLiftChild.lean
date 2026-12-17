@@ -1,4 +1,9 @@
-import StrictLiftCharge
+module
+
+public import StrictLiftCharge
+
+@[expose] public section
+
 
 /-! W11–W18. Exact second derivative of an arbitrary signed residual reweighting. -/
 open Set MeasureTheory Filter

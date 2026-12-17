@@ -1,6 +1,11 @@
-import StrictAnchorZero
-import SharpWeightedFinal
-import SharpChildAdjustment
+module
+
+public import StrictAnchorZero
+public import SharpWeightedFinal
+public import SharpChildAdjustment
+
+@[expose] public section
+
 
 /-! W00. The raw cap has room for a loss of one sixteenth of the residual scale. -/
 open Set MeasureTheory Filter

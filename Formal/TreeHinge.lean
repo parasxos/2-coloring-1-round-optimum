@@ -1,4 +1,9 @@
-import TreeScale
+module
+
+public import TreeScale
+
+@[expose] public section
+
 
 /-!
 Test the incoming degree against an arbitrary measurable set of shared pairs.
@@ -58,7 +63,6 @@ lemma wedge_len (h : b ≤ s) :
     disjoint_left.2 fun x h k => lt_asymm (show x.2 < x.1 from h.2) k.2
   have he : wedge b s ∪ (Prod.swap ⁻¹' wedge b s) =ᵐ[volume] sq s \ sq b := by
     filter_upwards [nt] with x hx
-    apply propext
     simp only [wedge, sq, mem_union, mem_preimage, mem_prod, Prod.fst_swap,
       Prod.snd_swap, mem_inter_iff, mem_sdiff, mem_ofPred_eq]
     grind

@@ -1,4 +1,9 @@
-import TreePairFields
+module
+
+public import TreePairFields
+
+@[expose] public section
+
 
 /-!
 M06. Replace both sections when an ordered pair belongs to a test set.

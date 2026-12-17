@@ -1,6 +1,11 @@
-import StrictMatching
-import StrictMatchingScale
-import StrictMatchingIntegral
+module
+
+public import StrictMatching
+public import StrictMatchingScale
+public import StrictMatchingIntegral
+
+@[expose] public section
+
 /-!
 Assembly of K06 starting with the scalar matching and weighted-shell comparisons.
 The geometric construction of these comparisons and pointwise bounds on

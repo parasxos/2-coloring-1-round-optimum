@@ -1,5 +1,10 @@
-import TreeSpikeTriangle
-import TreeSpikeFinal
+module
+
+public import TreeSpikeTriangle
+public import TreeSpikeFinal
+
+@[expose] public section
+
 
 /-! A09. A triangular continuation in the reset rule gives the forbidden
 ordered comparison in the original monotone representative. -/
@@ -30,9 +35,9 @@ theorem sections :
   have ho : ∀ᵐ z, h (p.1,p.2,z) = g (p.1,p.2,z) := hp.mono fun _ he => he hx hx' hy
   refine ⟨ho,Subtype.ext (measureReal_congr ?_),Subtype.ext (measureReal_congr ?_)⟩
   · filter_upwards [hi'] with z hz
-    exact propext (congrArg (· = true) (hz hx hx' hy) |> iff_of_eq)
+    exact iff_of_eq (congrArg (· = true) (hz hx hx' hy))
   filter_upwards [ho] with z hz
-  exact propext (congrArg (· = true) hz |> iff_of_eq)
+  exact iff_of_eq (congrArg (· = true) hz)
 
 theorem upper (a : Endpoint f g e X s m) :
     ∀ᵐ p : I×I, p.1 < lowerCut g → Hessian.charge h p.1 p.2 ≤

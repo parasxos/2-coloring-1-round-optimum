@@ -1,4 +1,9 @@
-import SharpCubicRanges
+module
+
+public import SharpCubicRanges
+
+@[expose] public section
+
 
 /-! R11. Neither arm of the missing rectangle can be short.
 Monotonicity is checked by explicit difference identities. -/

@@ -1,4 +1,9 @@
-import LargeCut
+module
+
+public import LargeCut
+
+@[expose] public section
+
 
 /-! A12. The trial leaves the first argument on the band fixed, and
 its only variable positions are HHH, HHX and HXX. -/

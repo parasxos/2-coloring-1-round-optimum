@@ -1,5 +1,10 @@
-import TreeChildInside
-import TreeLargeBlocks
+module
+
+public import TreeChildInside
+public import TreeLargeBlocks
+
+@[expose] public section
+
 
 /-! W03. The unchanged shell in the converted optimizer. -/
 open Set MeasureTheory Filter

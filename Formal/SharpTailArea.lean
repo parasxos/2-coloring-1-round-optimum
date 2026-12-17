@@ -1,5 +1,10 @@
-import SharpCornerBound
-import SharpHinges
+module
+
+public import SharpCornerBound
+public import SharpHinges
+
+@[expose] public section
+
 
 /-! The shorter initial segment of the monotone width costs at most
 its fraction of the area of the common interval. This is the area

@@ -1,4 +1,9 @@
-import StrictStar
+module
+
+public import StrictStar
+
+@[expose] public section
+
 
 namespace Colouring.Strict
 open Finset Cancel

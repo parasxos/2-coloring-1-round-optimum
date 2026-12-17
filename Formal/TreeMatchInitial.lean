@@ -1,4 +1,9 @@
-import TreeMatchLowCost
+module
+
+public import TreeMatchLowCost
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

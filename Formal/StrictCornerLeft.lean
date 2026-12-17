@@ -1,5 +1,10 @@
-import StrictCornerAxis
-import StrictCornerJump
+module
+
+public import StrictCornerAxis
+public import StrictCornerJump
+
+@[expose] public section
+
 
 /-! W09. The normalized left trace has zero excess at the first instant past the initial class. -/
 open Set MeasureTheory Filter

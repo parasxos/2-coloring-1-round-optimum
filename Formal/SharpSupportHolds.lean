@@ -1,4 +1,9 @@
-import SharpSupportBeats
+module
+
+public import SharpSupportBeats
+
+@[expose] public section
+
 
 /-! W02. The real Euler bound and both normalizations of the
 column cost lie in their corresponding dyadic enclosures. -/

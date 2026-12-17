@@ -1,4 +1,9 @@
-import StrictLargeBase
+module
+
+public import StrictLargeBase
+
+@[expose] public section
+
 
 /-! A12. A uniform partition admits a next block at every internal boundary. -/
 open Set MeasureTheory Filter

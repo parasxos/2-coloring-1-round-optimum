@@ -1,4 +1,9 @@
-import StrictHingeArea
+module
+
+public import StrictHingeArea
+
+@[expose] public section
+
 
 /-! W05. The exact Euler contribution retains the full unnormalized band mass. -/
 open Set MeasureTheory Filter

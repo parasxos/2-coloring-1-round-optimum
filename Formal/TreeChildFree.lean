@@ -1,4 +1,9 @@
-import TreeChildSwapLaw
+module
+
+public import TreeChildSwapLaw
+
+@[expose] public section
+
 
 /-! W03. The gates at the two child cuts are valid on the entire
 parent. In particular the HHX edge above the last strip is retained. -/

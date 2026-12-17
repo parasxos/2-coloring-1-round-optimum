@@ -1,4 +1,9 @@
-import StrictStripeIntegral
+module
+
+public import StrictStripeIntegral
+
+@[expose] public section
+
 
 /-! A04. Rational lower bound on the ordered charge, and its strict
 incompatibility with the price of an active pair. -/

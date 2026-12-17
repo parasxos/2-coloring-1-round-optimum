@@ -1,5 +1,10 @@
-import ActiveWeight
-import ActivePrice
+module
+
+public import ActiveWeight
+public import ActivePrice
+
+@[expose] public section
+
 
 open MeasureTheory Set Filter
 open scoped unitInterval

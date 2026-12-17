@@ -1,4 +1,9 @@
-import TreeTopHinge
+module
+
+public import TreeTopHinge
+
+@[expose] public section
+
 
 /-!
 M04. Evaluate a three-action insertion by integrating out the unique
@@ -59,7 +64,7 @@ lemma left_cost {a : I → I → Bool} {A : Set Pair} {g : Rule}
   have mp : MeasurePreserving (fun p : Pair × I => (p.1.1,p.1.2,p.2)) volume volume :=
     volume_preserving_prodAssoc
   have hp := hm.preimage mp.measurable
-  rw [← mp.measureReal_preimage hm.nullMeasurableSet,← integral_indicator_one hp,
+  erw [← mp.measureReal_preimage hm.nullMeasurableSet,← integral_indicator_one hp,
     Measure.volume_eq_prod,integral_prod _ ((integrable_const 1).indicator hp)]
   apply integral_congr_ae
   filter_upwards with p
@@ -76,7 +81,7 @@ lemma right_cost {a : I → I → Bool} {A : Set Pair} {g : Rule}
       ∫ p, one A p * Tree.incoming (event g) p := by
   let G := event g ∩ (Prod.snd ⁻¹' A)
   have hm : MeasurableSet G := hg.inter (ha.preimage measurable_snd)
-  rw [cprod hm (by intro y; simp [he,G,event]),← integral_indicator_one hm,
+  erw [cprod hm (by intro y; simp [he,G,event]),← integral_indicator_one hm,
     Measure.volume_eq_prod,integral_prod_symm _ ((integrable_const 1).indicator hm)]
   apply integral_congr_ae
   filter_upwards with p

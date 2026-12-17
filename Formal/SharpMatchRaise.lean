@@ -1,5 +1,10 @@
-import SharpMatchLimit
-import StrictMatchTop
+module
+
+public import SharpMatchLimit
+public import StrictMatchTop
+
+@[expose] public section
+
 
 /-! K07. Extend the lowest strip and compare its score with the
 one-sided trace before any reset. -/

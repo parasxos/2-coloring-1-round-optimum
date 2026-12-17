@@ -1,4 +1,9 @@
-import StrictTieEndpoint
+module
+
+public import StrictTieEndpoint
+
+@[expose] public section
+
 
 /-!
 Z02. Simultaneous zero degrees are null, by the strict response alone.

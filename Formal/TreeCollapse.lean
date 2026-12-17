@@ -1,5 +1,10 @@
-import SharpOrdered
-import TreeRefinedCharge
+module
+
+public import SharpOrdered
+public import TreeRefinedCharge
+
+@[expose] public section
+
 
 /-!
 F03. Bounded signed densities and the two operations of integrating

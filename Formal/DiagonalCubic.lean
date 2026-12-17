@@ -1,5 +1,10 @@
-import DeleteContact
-import Target
+module
+
+public import DeleteContact
+public import Target
+
+@[expose] public section
+
 
 /-! Exact scalar finish from diagonal.md, 8decf16. Only one side
 of the complemented-child inequality is needed. -/

@@ -1,6 +1,11 @@
-import StrictShellSingle
-import TreeSplitData
-import SharpStripLayer
+module
+
+public import StrictShellSingle
+public import TreeSplitData
+public import SharpStripLayer
+
+@[expose] public section
+
 
 /-! A11. The small trace is flat right through its own cut in the terminal representative. -/
 open Set MeasureTheory Filter
@@ -64,7 +69,6 @@ lemma exc_band (hx : lowerCut g<x) :
     exc g x = volume.real {z | z∈Strip.band g ∧ x<upperTrace g z} := by
   apply measureReal_congr
   filter_upwards [(flat a b).flat,volume.ae_ne (lowerCut (flipOuter g))] with z hz hn
-  apply propext
   refine ⟨fun h => ⟨⟨lt_of_le_of_ne (le_of_not_gt fun h' => ?_) hn.symm,h.1⟩,h.2⟩,
     fun h => ⟨h.1.2,h.2⟩⟩
   exact hx.not_ge (h.2.le.trans_eq (hz h'))

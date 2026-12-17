@@ -1,5 +1,10 @@
-import SharpChildSquare
-import SharpStripLayer
+module
+
+public import SharpChildSquare
+public import SharpStripLayer
+
+@[expose] public section
+
 
 /-! W10. Bound the price of an omitted exterior pair by the chord
 on the interval of possible plateau row lengths. -/

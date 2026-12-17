@@ -1,4 +1,9 @@
-import DeleteEqual
+module
+
+public import DeleteEqual
+
+@[expose] public section
+
 
 /-! E04. Three ordered trials, including the square where the outgoing
 high section is fixed before the incoming section is optimized. -/

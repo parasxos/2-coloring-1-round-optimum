@@ -1,5 +1,10 @@
-import StrictP2
-import TreeCollapseLow
+module
+
+public import StrictP2
+public import TreeCollapseLow
+
+@[expose] public section
+
 
 /-!
 E04 and E06. The separated pair is impossible on the low side of
@@ -41,7 +46,6 @@ lemma P₂_zero_of (hf : Measurable f) (ha : Alternating f)
   have he : separated f w =ᵐ[volume] ∅ := by
     filter_upwards [separated_support hf ha hr w,mp.quasiMeasurePreserving.ae hl,
       mp.quasiMeasurePreserving.ae (volume.ae_ne w)] with p hp hu hn
-    apply propext
     refine iff_of_false ?_ (notMem_empty _)
     intro l
     have e : p.2.2.2 < w := lt_of_le_of_ne l.2.2.2.2 hn

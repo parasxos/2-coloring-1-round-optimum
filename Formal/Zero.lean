@@ -1,6 +1,11 @@
-import ZeroBands
-import Peaks
-import BinaryRoot
+module
+
+public import ZeroBands
+public import Peaks
+public import BinaryRoot
+
+@[expose] public section
+
 
 /-! A least mean optimum of the original unrestricted problem, oriented
 by the two bottom cuts. This rule and the first contact rule need not coincide. -/

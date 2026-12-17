@@ -1,4 +1,9 @@
-import SharpSpikeCoarse
+module
+
+public import SharpSpikeCoarse
+
+@[expose] public section
+
 
 /-! A05. Divide the crossing comparison by the square of the positive
 distance from t to the best binary rank. The coarse stage gives t>1/3,

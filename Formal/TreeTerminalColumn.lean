@@ -1,4 +1,9 @@
-import TreeTerminalActive
+module
+
+public import TreeTerminalActive
+
+@[expose] public section
+
 
 /-! Any active column below the terminal length contains a positive
 threshold below the shorter lower cut. Equality in the response
@@ -61,7 +66,7 @@ theorem active_column (a : Terminal f m) (hl : upperCut f < 1-t f) :
   have hn : (inDeg f (i,y):ℝ) = 1 := by
     change volume.real {x | f (x,i,y) = true} = 1
     have hu : {x | f (x,i,y) = true} =ᵐ[volume] univ :=
-      hh.mono fun _ he => propext (iff_of_true he (mem_univ _))
+      hh.mono fun _ he => iff_of_true he (mem_univ _)
     rw [measureReal_congr hu,probReal_univ]
   exact hy.2.not_ge (le_of_outDeg_zero a.sel.alt (hy₂.1 hn))
 

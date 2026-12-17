@@ -1,7 +1,12 @@
-import StrictFlatLayer
-import StrictLargeTotal
-import TreeSpikeFinish
-import ActivePair
+module
+
+public import StrictFlatLayer
+public import StrictLargeTotal
+public import TreeSpikeFinish
+public import ActivePair
+
+@[expose] public section
+
 
 /-! A14. An active pair has strict outgoing mass above the lower cut and the ordered price cap survives every reset. -/
 open Set MeasureTheory Filter

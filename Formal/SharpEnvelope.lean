@@ -1,4 +1,9 @@
-import SharpCorners
+module
+
+public import SharpCorners
+
+@[expose] public section
+
 
 /-! The two scalar upper estimates and bound on clipped minima used
 in the revised direction test, alt-delta §2. -/

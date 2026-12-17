@@ -1,4 +1,9 @@
-import StrictTerminal
+module
+
+public import StrictTerminal
+
+@[expose] public section
+
 
 /-!
 P09. A coupling of the two consecutive windows with two auxiliary

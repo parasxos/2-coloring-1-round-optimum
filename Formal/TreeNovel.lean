@@ -1,4 +1,9 @@
-import TreeInsertion
+module
+
+public import TreeInsertion
+
+@[expose] public section
+
 
 /-!
 M04. Insert an arbitrary new type, or law of types, without assuming
@@ -88,7 +93,7 @@ variable {G : Set (Window X)} {τ : ℝ} {f : Event}
 lemma term_prob (V : ℝ) (a b c d : Measure X) [IsProbabilityMeasure a]
     [IsProbabilityMeasure b] [IsProbabilityMeasure c] [IsProbabilityMeasure d] :
     term G τ V a b c d = τ*mean G b c d-adjacent G a b c d - V := by
-  rw [term]
+  dsimp only [term]
   rw [measureReal_prod_prod,probReal_univ,probReal_univ,one_mul,mul_one]
   rfl
 

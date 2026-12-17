@@ -1,4 +1,9 @@
-import StrictLiftFee
+module
+
+public import StrictLiftFee
+
+@[expose] public section
+
 
 /-! W11–W18. The exact selected pair area and row length under endpoint perturbations. -/
 open Set MeasureTheory Filter

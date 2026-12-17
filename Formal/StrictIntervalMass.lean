@@ -1,4 +1,9 @@
-import StrictIntervalLow
+module
+
+public import StrictIntervalLow
+
+@[expose] public section
+
 
 /-! R11. Sum the exact mass increments by a cubic primitive on equal strips. -/
 open Set MeasureTheory Filter
@@ -76,7 +81,6 @@ theorem interval_mass :
     Tree.M (piece g g (σ l)) = ivol (q g) (t g) (u g) (bCut f) (l:ℝ) := by
   have he : piece g h (σ l) =ᵐ[volume] piece g g (σ l) := by
     filter_upwards [c.blocks.residual] with v hv
-    apply propext
     by_cases hm : v∈hcube (tailSet g (σ l))
     · have hh : h v = g v := hv hm.1.2 hm.2.1.2 hm.2.2.2
       simp only [piece,event,mem_inter_iff,mem_compl_iff,mem_setOf_eq,hh]

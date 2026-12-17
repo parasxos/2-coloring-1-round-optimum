@@ -1,5 +1,10 @@
-import DeleteIntegrals
-import StrictP2
+module
+
+public import DeleteIntegrals
+public import StrictP2
+
+@[expose] public section
+
 
 /-! The two test sections immediately above the two upper traces have
 zero exterior cost. This comparison works also at positive price. -/
@@ -34,9 +39,9 @@ theorem payoff_free (hf : Measurable f) (ha : Alternating f) (ho : Optimal (2-2*
     ∀ᵐ p : I × I, τ^2 - margin (flipOuter f) τ p.1 * margin f τ p.2 ≤ Removal.payoff f τ p := by
   have hh := ordered_response hf ho
     (fun p => Ioi (upperTrace (flipOuter f) p.1)) (fun p => Ioi (upperTrace f p.2))
-    (measurableSet_lt ((upperTrace_mono (flipOuter_alt ha)).measurable.comp measurable_fst.fst)
+    (measurableSet_lt (α := I) ((upperTrace_mono (flipOuter_alt ha)).measurable.comp measurable_fst.fst)
       measurable_snd)
-    (measurableSet_lt ((upperTrace_mono ha).measurable.comp measurable_fst.snd) measurable_snd)
+    (measurableSet_lt (α := I) ((upperTrace_mono ha).measurable.comp measurable_fst.snd) measurable_snd)
   filter_upwards [hh] with p hp
   have hl : (∫ z in Ioi (upperTrace (flipOuter f) p.1), Tree.incoming (event f) (z,p.1)) = 0 :=
     free_section (flipOuter_alt ha) p.1

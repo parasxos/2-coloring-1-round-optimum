@@ -1,5 +1,10 @@
-import SharpEulerColumns
-import StrictEulerSlack
+module
+
+public import SharpEulerColumns
+public import StrictEulerSlack
+
+@[expose] public section
+
 
 /-! R10. A positive residual trace charge is incompatible with the
 incoming exterior action. At the top h ranks the bit is then forced. -/

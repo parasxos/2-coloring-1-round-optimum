@@ -1,4 +1,9 @@
-import StrictLiftAmounts
+module
+
+public import StrictLiftAmounts
+
+@[expose] public section
+
 
 /-! W11–W18. Match each actual terminal coefficient with the six-endpoint estimate in the original coordinates. -/
 open Set MeasureTheory Filter

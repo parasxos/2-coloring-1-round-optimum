@@ -1,4 +1,9 @@
-import SharpSpikeCheck
+module
+
+public import SharpSpikeCheck
+
+@[expose] public section
+
 
 /-! A05. All 222 leaves are reevaluated by the Lean kernel. -/
 

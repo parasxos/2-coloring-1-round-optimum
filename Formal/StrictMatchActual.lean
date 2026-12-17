@@ -1,5 +1,10 @@
-import StrictMatchTrace
-import LargeCharge
+module
+
+public import StrictMatchTrace
+public import LargeCharge
+
+@[expose] public section
+
 
 /-! K05. For a.e. shell height each literal face agrees in measure with its one-sided cut. -/
 open Set MeasureTheory Filter

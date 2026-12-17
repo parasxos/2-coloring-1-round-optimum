@@ -1,5 +1,10 @@
-import StrictWeightedRemove
-import TreeSwapBottom
+module
+
+public import StrictWeightedRemove
+public import TreeSwapBottom
+
+@[expose] public section
+
 
 /-! W07. Exact deletion of the residual initial class at the original parent score. -/
 open Set MeasureTheory Filter

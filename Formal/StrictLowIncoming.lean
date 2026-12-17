@@ -1,4 +1,9 @@
-import StrictLowPin
+module
+
+public import StrictLowPin
+
+@[expose] public section
+
 
 /-! Exact incoming action and charge for two low labels. The incoming
 action at the pair is already its limit as the second label goes to zero. -/

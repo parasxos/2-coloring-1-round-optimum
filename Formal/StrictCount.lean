@@ -1,5 +1,10 @@
-import Colouring.Finite
-import StrictFrame
+module
+
+public import Colouring.Finite
+public import StrictFrame
+
+@[expose] public section
+
 
 /-!
 The increasing and ambient counting arguments below are adapted from

@@ -1,5 +1,10 @@
-import SharpHessianLaw
-import StrictEqualArea
+module
+
+public import SharpHessianLaw
+public import StrictEqualArea
+
+@[expose] public section
+
 
 /-! P11. On a low interval whose two-rank kernel separates, every
 change of probability law is a null direction. Test that direction

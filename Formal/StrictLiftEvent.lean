@@ -1,4 +1,9 @@
-import StrictLiftLower
+module
+
+public import StrictLiftLower
+
+@[expose] public section
+
 
 /-! W11–W18. The retained events express both moments as integrals of the product density. -/
 open Set MeasureTheory Filter
@@ -46,15 +51,15 @@ lemma actual (hh:Measurable h) (g:Rule) (k:ℝ) :
     gain v (piece g h 1) k=value v (core g) (missing h) k := by
   have he : tailSet g 1=ᵐ[volume]core g := by
     filter_upwards [volume.ae_ne (1:I)] with x hx
-    exact propext ⟨And.left,fun h=>⟨h,lt_of_le_of_ne x.2.2 hx⟩⟩
+    exact ⟨And.left,fun h=>⟨h,lt_of_le_of_ne x.2.2 hx⟩⟩
   have he' : tailSet g 1 ×ˢ tailSet g 1=ᵐ[volume]core g ×ˢ core g := by
     filter_upwards [measurePreserving_fst.quasiMeasurePreserving.ae he,
       measurePreserving_snd.quasiMeasurePreserving.ae he] with p hx hy
-    exact propext (and_congr (iff_of_eq hx) (iff_of_eq hy))
+    exact and_congr hx hy
   have he'' : hcube (tailSet g 1)=ᵐ[volume] hcube (core g) := by
     filter_upwards [measurePreserving_fst.quasiMeasurePreserving.ae he,
       measurePreserving_snd.quasiMeasurePreserving.ae he'] with p hx hy
-    exact propext (and_congr (iff_of_eq hx) (iff_of_eq hy))
+    exact and_congr hx hy
   erw [gain,alone hh,both_hits hv hh,value,triple,triple,joint,joint,box,box,
     setIntegral_congr_set he'',setIntegral_congr_set he']
   congr 1

@@ -1,4 +1,9 @@
-import TreeCollapse
+module
+
+public import TreeCollapse
+
+@[expose] public section
+
 
 /-!
 F03. Remove the first-order term of a finite perturbation at the

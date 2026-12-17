@@ -1,5 +1,10 @@
-import StrictNullBudget
-import TreeCut
+module
+
+public import StrictNullBudget
+public import TreeCut
+
+@[expose] public section
+
 
 /-! E06 and P02. Shared endpoint, width and interior estimates. The
 upper contribution is charged to W in the improved interior bound. -/

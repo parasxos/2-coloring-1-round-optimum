@@ -1,4 +1,9 @@
-import StrictLiftTrial
+module
+
+public import StrictLiftTrial
+
+@[expose] public section
+
 
 /-! W11–W18. Every admissible bounded perturbation satisfies the transported quadratic test. -/
 open Set MeasureTheory Filter

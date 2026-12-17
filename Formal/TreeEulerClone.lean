@@ -1,5 +1,10 @@
-import TreeEulerData
-import TreeKernelCommon
+module
+
+public import TreeEulerData
+public import TreeKernelCommon
+
+@[expose] public section
+
 
 /-! R10. A marker in the intermediate band counts two exterior changes
 and the two occurrences of the shared pair in the directed objective. -/

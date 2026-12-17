@@ -1,4 +1,9 @@
-import TreeEulerTerms
+module
+
+public import TreeEulerTerms
+
+@[expose] public section
+
 
 /-! R10. A column pairs one residual rank with a single actual band
 rank. The column integral keeps the raw band measure. -/

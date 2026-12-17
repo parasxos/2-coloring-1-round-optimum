@@ -1,4 +1,9 @@
-import StrictEulerData
+module
+
+public import StrictEulerData
+
+@[expose] public section
+
 
 /-! R10. The ordered inequalities strictly separate the missing traces and cap both directional errors. -/
 open Set MeasureTheory Filter

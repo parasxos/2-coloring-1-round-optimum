@@ -1,4 +1,9 @@
-import StrictLargeBlock
+module
+
+public import StrictLargeBlock
+
+@[expose] public section
+
 
 /-! A12. The two disjoint actions on a pure block, with the original trace cutoff. -/
 open Set MeasureTheory Filter

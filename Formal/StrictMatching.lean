@@ -1,6 +1,11 @@
-import StrictMatchingLow
-import StrictMatchingHigh
-import StrictMatchingMiddle
+module
+
+public import StrictMatchingLow
+public import StrictMatchingHigh
+public import StrictMatchingMiddle
+
+@[expose] public section
+
 /-!
 Scalar exclusion for K06, alt-matching at 58fe40c.
 This uses the matching comparison only in the middle rectangle.

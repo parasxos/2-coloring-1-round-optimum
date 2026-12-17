@@ -1,4 +1,9 @@
-import TreeStrip
+module
+
+public import TreeStrip
+
+@[expose] public section
+
 
 /-!
 Affine transport for nested intervals. Both windows use the same coordinate

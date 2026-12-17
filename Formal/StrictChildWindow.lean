@@ -1,4 +1,9 @@
-import StrictChildBenefit
+module
+
+public import StrictChildBenefit
+
+@[expose] public section
+
 
 /-! E05. Change all three coordinates of the weighted triangle back
 from the normalized child to the original high interval. -/

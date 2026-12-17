@@ -1,4 +1,9 @@
-import SharpCubicBudget
+module
+
+public import SharpCubicBudget
+
+@[expose] public section
+
 
 /-! R11. Complete a square in the strip width. Both stages of
 localization use this same inequality. -/

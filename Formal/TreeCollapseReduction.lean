@@ -1,4 +1,9 @@
-import TreeCollapseRect
+module
+
+public import TreeCollapseRect
+
+@[expose] public section
+
 
 /-! F03. The exact collapse loss before using the ordered-pair test
 on the common square. The residual positive part cancels just one

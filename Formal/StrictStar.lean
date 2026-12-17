@@ -1,4 +1,9 @@
-import Colouring.Cancel
+module
+
+public import Colouring.Cancel
+
+@[expose] public section
+
 
 /-!
 A quantitative, purely finite stability lemma for cancellative 3-graphs.

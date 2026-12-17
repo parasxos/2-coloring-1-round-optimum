@@ -1,4 +1,9 @@
-import SharpWeightedUpper
+module
+
+public import SharpWeightedUpper
+
+@[expose] public section
+
 
 /-! W10. Two additional support planes for the original orientation.
 These imply the lower cut separation without any interval tests. -/

@@ -1,6 +1,11 @@
-import SharpMatchStep
-import SharpMatchScore
-import StrictLiftState
+module
+
+public import SharpMatchStep
+public import SharpMatchScore
+public import StrictLiftState
+
+@[expose] public section
+
 
 /-! W17 and K02 in central length units, directly on the retained score. -/
 open Set MeasureTheory Filter

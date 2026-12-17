@@ -1,4 +1,9 @@
-import StrictAnchorPoint
+module
+
+public import StrictAnchorPoint
+
+@[expose] public section
+
 
 /-! W00. One strict scalar inequality rules out both low widths. -/
 open Set MeasureTheory Filter

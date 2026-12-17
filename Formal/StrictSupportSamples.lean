@@ -1,4 +1,9 @@
-import StrictSupportEdges
+module
+
+public import StrictSupportEdges
+
+@[expose] public section
+
 
 /-! W02. Exterior rows and columns have sampled pairs with full adjacent arms. -/
 open Set MeasureTheory Filter
@@ -26,7 +31,7 @@ lemma low_N {P : Pair→Prop} (hp:∀ᵐ v:Pair,P v) :
       have hw : D _ v.2 z ≤ 1 - t g := hz' h
       linarith only [hn,hw,hz.2 he]
   filter_upwards [left_eq a c,ae_rev (hp.and (hd.and (pair_data a b c)))] with y hy hp h'
-  have hu : y∈FC g l := by_contra fun e => h'.2 (hy.symm ▸ (show y∈J g l \ FC g l from ⟨h'.1,e⟩))
+  have hu : y∈FC g l := by_contra fun e => h'.2 (hy.mpr ⟨h'.1,e⟩)
   obtain ⟨v,hv,ht,h₀⟩ := sample (child_gap a c.blocks).1 hp
   have hc := center_limit (fun n => (hv n).2) ht a.flat.meas a.flat.alt y
   have he : 1-q g-col (lowerCut g) (σ l) (centralTrace g l) y < t g := by
@@ -44,7 +49,7 @@ lemma low_D (d:Border g l) {P : Pair→Prop} (hp:∀ᵐ v:Pair,P v) :
       Ioi (lowerCut g)≤ᵐ[volume] inc h x i := by
   filter_upwards [right_eq a c,ae_fwd (hp.and ((CrossStrip.force a c.blocks c.pure).and
     (supported_out a b c d)))] with x hx hp h'
-  have hu : x∈F g l := by_contra fun e => h'.2 (hx.symm ▸ (show x∈J g l \ F g l from ⟨h'.1,e⟩))
+  have hu : x∈F g l := by_contra fun e => h'.2 (hx.mpr ⟨h'.1,e⟩)
   obtain ⟨v,hv,ht,h₀⟩ := sample (child_gap a c.blocks).1 hp
   have hc := out_limit a.flat.meas a.flat.alt (fun n => (hv n).2) ht x
   have he : 1-q g-row (lowerCut g) (σ l) (centralTrace g l) x < q g := by

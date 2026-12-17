@@ -1,4 +1,9 @@
-import SharpKernelTransfer
+module
+
+public import SharpKernelTransfer
+
+@[expose] public section
+
 
 /-! Initial scalar bounds and uniform row-cost estimates for the
 mixed-discriminant argument. -/

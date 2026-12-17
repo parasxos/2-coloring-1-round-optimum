@@ -1,4 +1,9 @@
-import SharpEulerSides
+module
+
+public import SharpEulerSides
+
+@[expose] public section
+
 
 /-! R10. A uniform high-column bound retaining the incoming trace
 charge and the term due to omitted interior choices. -/

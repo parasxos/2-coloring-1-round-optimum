@@ -1,4 +1,9 @@
-import SharpChildPlanes
+module
+
+public import SharpChildPlanes
+
+@[expose] public section
+
 
 /-! W10. Sort only the cuts, retaining the orientation of the band
 payment in the upper estimates. -/

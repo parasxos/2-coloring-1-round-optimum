@@ -1,5 +1,10 @@
-import StrictHalfTests
-import SharpReflect
+module
+
+public import StrictHalfTests
+public import SharpReflect
+
+@[expose] public section
+
 /-!
 C11 from the raw signed second variation. The two half tests yield
 pointwise constancy throughout the open interval by monotonicity.

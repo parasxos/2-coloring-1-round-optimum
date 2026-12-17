@@ -1,4 +1,9 @@
-import TreeWeightedCenter
+module
+
+public import TreeWeightedCenter
+
+@[expose] public section
+
 
 /-! W06. Normalized top insertion with the one-at-ties convention.
 This is the insertion of the residual bit alone. The parent interface

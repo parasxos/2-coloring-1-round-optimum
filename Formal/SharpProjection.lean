@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! P05 and P07. Algebraic replacements of both interval covers
 in alt-projections.md at f8daadb. x is the ratio t/q. -/

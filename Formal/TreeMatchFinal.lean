@@ -1,6 +1,11 @@
-import TreeMatchCentral
-import SharpMatchActual
-import StrictLiftFinal
+module
+
+public import TreeMatchCentral
+public import SharpMatchActual
+public import StrictLiftFinal
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

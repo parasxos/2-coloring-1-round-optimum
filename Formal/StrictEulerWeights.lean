@@ -1,4 +1,9 @@
-import StrictEulerClip
+module
+
+public import StrictEulerClip
+
+@[expose] public section
+
 
 /-! R10. Two integrated lower bounds on the signed charges at the first unvisited layer. -/
 open Set MeasureTheory Filter

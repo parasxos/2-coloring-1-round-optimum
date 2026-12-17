@@ -1,4 +1,9 @@
-import StrictMatchIntegral
+module
+
+public import StrictMatchIntegral
+
+@[expose] public section
+
 
 /-! K05 and K09. The capped estimate and the full cubic envelope on the remaining shells. -/
 open Set MeasureTheory Filter

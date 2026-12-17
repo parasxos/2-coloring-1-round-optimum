@@ -1,4 +1,9 @@
-import SharpEulerBox
+module
+
+public import SharpEulerBox
+
+@[expose] public section
+
 
 /-! W02 and W04. Each box specifies which of the four sufficient
 tests to evaluate. The two support stages have distinct exclusions.

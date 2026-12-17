@@ -1,4 +1,9 @@
-import TreeLargeWindow
+module
+
+public import TreeLargeWindow
+
+@[expose] public section
+
 
 /-! A13. Seven rational support regions for the remaining height.
 The first two use a quadratic with negative discriminant. The others

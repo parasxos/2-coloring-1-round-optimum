@@ -1,6 +1,11 @@
-import SharpEulerHigh
-import SharpEulerShift
-import TreeEulerFinal
+module
+
+public import SharpEulerHigh
+public import SharpEulerShift
+public import TreeEulerFinal
+
+@[expose] public section
+
 
 /-! R10 through R12. The Euler identity and the displacement
 estimate force a strict lower bound whenever a stopping prefix lies

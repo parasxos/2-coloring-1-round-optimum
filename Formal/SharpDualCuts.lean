@@ -1,4 +1,9 @@
-import SharpDualTrace
+module
+
+public import SharpDualTrace
+
+@[expose] public section
+
 
 /-! P06. The true cut lengths of the reflected complement. -/
 
@@ -42,7 +47,6 @@ lemma dualSwap_L (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 f) :
     upperCut (dualSwap f) = 1-(lowerCut f:ℝ) := by
   have e : σ ⁻¹' {x | upperTrace (dualSwap f) x < 1} =ᵐ[volume] Ioi (lowerCut f) := by
     filter_upwards [dualSwap_upper hf ha h,volume.ae_ne (lowerCut f)] with y hy hn
-    apply propext
     change upperTrace (dualSwap f) (σ y) < 1 ↔ lowerCut f < y
     rcases hn.lt_or_gt with h'|h'
     · have h₀ : inverseTrace f y = 0 := inverse_zero h'

@@ -1,5 +1,10 @@
-import TreeEulerLowPin
-import TreeEulerLowScalar
+module
+
+public import TreeEulerLowPin
+public import TreeEulerLowScalar
+
+@[expose] public section
+
 
 /-! R10. Upper estimate on low columns of the original representative.
 The cube cost is charged pointwise to the omissions of its band section. -/

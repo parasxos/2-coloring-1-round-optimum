@@ -1,6 +1,11 @@
-import SharpSupportScale
-import SharpSupportActual
-import SharpSupportCovered
+module
+
+public import SharpSupportScale
+public import SharpSupportActual
+public import SharpSupportCovered
+
+@[expose] public section
+
 
 /-! W02 and the transition to W04. Apply the checked support
 partition, using only the first Euler upper bound. -/

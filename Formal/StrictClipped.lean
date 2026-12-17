@@ -1,4 +1,9 @@
-import StrictCrossing
+module
+
+public import StrictCrossing
+
+@[expose] public section
+
 
 /-!
 E06. Clip the two widths at the central length. The integral removed

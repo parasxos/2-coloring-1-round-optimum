@@ -1,4 +1,9 @@
-import StripReady
+module
+
+public import StripReady
+
+@[expose] public section
+
 
 /-! A07. An omitted wing action pays for its contribution to the
 cutoff on every central row. -/

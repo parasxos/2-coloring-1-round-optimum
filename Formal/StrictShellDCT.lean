@@ -1,4 +1,9 @@
-import StrictShellPrice
+module
+
+public import StrictShellPrice
+
+@[expose] public section
+
 
 /-! A07. Bounded convergence of the signed marker payoffs on fixed open intervals. -/
 open Set MeasureTheory Filter

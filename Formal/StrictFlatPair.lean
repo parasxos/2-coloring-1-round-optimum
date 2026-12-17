@@ -1,5 +1,10 @@
-import StrictFlatDepth
-import StrictFlatUpper
+module
+
+public import StrictFlatDepth
+public import StrictFlatUpper
+
+@[expose] public section
+
 
 /-! A14. Endpoint inequality (27) for a surviving active pair. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import SharpCubicData
+module
+
+public import SharpCubicData
+
+@[expose] public section
+
 
 /-! R12. Two intervals suffice for the displacement estimate. The
 positive branch of the binary comparison handles the remaining range. -/

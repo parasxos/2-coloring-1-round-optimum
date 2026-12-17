@@ -1,4 +1,9 @@
-import TreeLargePoly
+module
+
+public import TreeLargePoly
+
+@[expose] public section
+
 
 /-! A13. The integrated inequality localizes the normalized size and
 excludes the constant branch of the shell maximum. -/

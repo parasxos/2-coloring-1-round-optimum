@@ -1,5 +1,10 @@
-import SharpTrialBox
-import TreeBox
+module
+
+public import SharpTrialBox
+public import TreeBox
+
+@[expose] public section
+
 
 /-! The finite checker. A leaf specifies an optional gap numerator
 over 1000, the positive trial multiplier and the number of absorption

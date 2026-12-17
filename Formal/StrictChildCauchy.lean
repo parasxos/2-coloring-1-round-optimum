@@ -1,4 +1,9 @@
-import StrictChildPrice
+module
+
+public import StrictChildPrice
+
+@[expose] public section
+
 
 /-! E05. Integrate the shell charge without a measurable selection
 of witnesses for the missing rows. This works also at zero loss. -/

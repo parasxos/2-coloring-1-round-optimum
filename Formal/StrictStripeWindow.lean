@@ -1,4 +1,9 @@
-import StrictStripeCentral
+module
+
+public import StrictStripeCentral
+
+@[expose] public section
+
 
 /-! A03. The final triangle in the ordinary coordinates. Every missed
 point pays either the marked price or a central omission. -/

@@ -1,6 +1,11 @@
-import SharpMarked
-import TreeForced
-import SharpCap
+module
+
+public import SharpMarked
+public import TreeForced
+public import SharpCap
+
+@[expose] public section
+
 
 /-!
 C05 and C09. For a typical y above the cut, choose a regular i
@@ -91,7 +96,7 @@ private theorem test_upper (hf : Measurable f) (ha : Alternating f)
   have h2 : Tree.incoming (event f) (i,y) = 1 := by
     have e : {z | (z,i,y) ∈ event f} =ᵐ[volume] univ := by
       filter_upwards [h1] with z hz
-      exact propext (iff_of_true hz (mem_univ _))
+      exact iff_of_true hz (mem_univ _)
     exact (measureReal_congr e).trans probReal_univ
   have h3 : Tree.outgoing (event f) (i,y) = 0 := after_zero_above ha hy 0
   have h4 : (∫ z, bits f (z,i,y)*Tree.incoming (event f) (z,i)) =

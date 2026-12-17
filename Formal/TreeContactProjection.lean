@@ -1,4 +1,9 @@
-import TreeContactFields
+module
+
+public import TreeContactFields
+
+@[expose] public section
+
 
 /-! F08 input. A failure at an actual optimizer produces the scalar
 counterexample checked by the closed cover. In particular all

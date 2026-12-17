@@ -1,4 +1,9 @@
-import StrictCornerLocal
+module
+
+public import StrictCornerLocal
+
+@[expose] public section
+
 
 /-! W09. Continuity from above of both residual upper traces at the common initial endpoint. -/
 open Set MeasureTheory Filter

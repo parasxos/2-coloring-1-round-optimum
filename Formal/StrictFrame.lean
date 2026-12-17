@@ -1,5 +1,10 @@
-import StrictOrder
-import Colouring.Reward
+module
+
+public import StrictOrder
+public import Colouring.Reward
+
+@[expose] public section
+
 
 namespace Colouring.Strict
 open Finset Cancel

@@ -1,6 +1,11 @@
-import TreeSegmentGuard
-import TreeSegmentPlay
-import TreeSegmentLimits
+module
+
+public import TreeSegmentGuard
+public import TreeSegmentPlay
+public import TreeSegmentLimits
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -28,8 +33,8 @@ private lemma neg_value (r:I) (k:Rule) (hk:Measurable k) :
     (show MeasurePreserving (Prod.snd : Tree.Quad→T) volume volume from
       measurePreserving_snd).measureReal_preimage (event_meas hk).nullMeasurableSet
   change -((1-(r:ℝ))*Tree.M (event k)-volume.real A)=_
-  rw [neg_sub,←hm,←integral_indicator_one ha,←integral_indicator_one hb,←integral_const_mul,
-    ←integral_sub ((integrable_const _).indicator ha) (((integrable_const _).indicator hb).const_mul _)]
+  erw [neg_sub,←hm,←integral_indicator_one ha,←integral_indicator_one hb,←integral_const_mul,
+    ←integral_sub ((integrable_const 1).indicator ha) (((integrable_const 1).indicator hb).const_mul _)]
   apply integral_congr_ae
   filter_upwards with v
   by_cases hx:k (v.1,v.2.1,v.2.2.1)=true <;> by_cases hy:k v.2=true <;>

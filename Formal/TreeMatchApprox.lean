@@ -1,5 +1,10 @@
-import StrictMatchOffer
-import SharpMatchBare
+module
+
+public import StrictMatchOffer
+public import SharpMatchBare
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

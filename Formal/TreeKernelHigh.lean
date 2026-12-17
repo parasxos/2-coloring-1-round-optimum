@@ -1,5 +1,10 @@
-import TreeKernelLow
-import TreeEndTransfer
+module
+
+public import TreeKernelLow
+public import TreeEndTransfer
+
+@[expose] public section
+
 
 /-! Marginal integrals and adjacent charges for two terminal vertices. -/
 
@@ -29,7 +34,7 @@ lemma trace_total (ha : Alternating f) :
   change _ = (∫ i in Iio L, traceCharge f i) + _
   have hh : Iio L =ᵐ[volume] Iic L := by
     filter_upwards [volume.ae_ne L] with x hx
-    exact propext (lt_iff_le_not_ge.trans ⟨And.left,fun h => ⟨h,fun h' => hx (le_antisymm h h')⟩⟩)
+    exact lt_iff_le_not_ge.trans ⟨And.left,fun h => ⟨h,fun h' => hx (le_antisymm h h')⟩⟩
   rw [Measure.restrict_congr_set hh,← compl_Iic,integral_add_compl measurableSet_Iic (traceCharge_int ha)]
 
 lemma HighAt.integral (hy : HighAt f y) (hf : Measurable f) :

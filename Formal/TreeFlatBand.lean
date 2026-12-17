@@ -1,4 +1,9 @@
-import SharpLargeRows
+module
+
+public import SharpLargeRows
+
+@[expose] public section
+
 
 /-! A14. Full rows of the central trace persist through the extra band.
 Charging that band at the remaining row length permits the same argument

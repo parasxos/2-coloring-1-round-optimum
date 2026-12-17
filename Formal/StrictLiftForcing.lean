@@ -1,6 +1,11 @@
-import StrictLiftShort
-import SharpLiftVirtual
-import StrictAnchorFinal
+module
+
+public import StrictLiftShort
+public import SharpLiftVirtual
+public import StrictAnchorFinal
+
+@[expose] public section
+
 
 /-! W11–W18. The full two-sided price bound, including the original incoming cost after reversal. -/
 open Set MeasureTheory Filter

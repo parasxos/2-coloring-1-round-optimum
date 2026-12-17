@@ -1,6 +1,11 @@
-import TreeStepData
-import TreeGiftTrial
-import StrictReachLength
+module
+
+public import TreeStepData
+public import TreeGiftTrial
+public import StrictReachLength
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

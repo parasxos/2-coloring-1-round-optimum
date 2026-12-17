@@ -1,4 +1,9 @@
-import SharpKernelSquare
+module
+
+public import SharpKernelSquare
+
+@[expose] public section
+
 
 /-! A01. An area bound from completing the upper square.
 Here w is the midpoint, not the subsequent crossing. -/

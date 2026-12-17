@@ -1,4 +1,9 @@
-import GapCompare
+module
+
+public import GapCompare
+
+@[expose] public section
+
 
 /-! Common upper estimate before taking the two small-gap boxes or
 eliminating the spike branch. -/

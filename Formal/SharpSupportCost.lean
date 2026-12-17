@@ -1,4 +1,9 @@
-import SharpSupportPrice
+module
+
+public import SharpSupportPrice
+
+@[expose] public section
+
 
 /-! W02. Both charges are paid out of the same error budget. -/
 noncomputable section

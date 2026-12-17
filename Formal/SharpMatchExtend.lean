@@ -1,4 +1,9 @@
-import SharpMatchIntro
+module
+
+public import SharpMatchIntro
+
+@[expose] public section
+
 
 /-! K04. Pick an exact finite strip count. The smaller-parent
 branch is impossible using the stronger K01 localization. -/

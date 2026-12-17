@@ -1,5 +1,10 @@
-import TreeCollapseRows
-import SingleClass
+module
+
+public import TreeCollapseRows
+public import SingleClass
+
+@[expose] public section
+
 
 /-! F03. Geometry of collisions and triples when both exterior ranks
 are below the smaller cut. The initial class uses a density, avoiding

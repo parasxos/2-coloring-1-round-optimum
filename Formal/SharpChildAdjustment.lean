@@ -1,5 +1,10 @@
-import SharpChildFlat
-import SharpChildAxes
+module
+
+public import SharpChildFlat
+public import SharpChildAxes
+
+@[expose] public section
+
 
 /-! W12 and W18. The Euler inequality pays for the strip spacing
 adjustment in the actual quadratic coefficient. -/

@@ -1,10 +1,15 @@
-import SharpEulerSound
-import SharpEulerCert0
-import SharpEulerCert1
-import SharpEulerCert2
-import SharpEulerCert3
-import SharpEulerCert4
-import SharpEulerCert5
+module
+
+public import SharpEulerSound
+public import SharpEulerCert0
+public import SharpEulerCert1
+public import SharpEulerCert2
+public import SharpEulerCert3
+public import SharpEulerCert4
+public import SharpEulerCert5
+
+@[expose] public section
+
 
 /-! R11 and R12. Apply all six real-domain covers. -/
 namespace Colouring.Continuum.Residual.Euler

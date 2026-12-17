@@ -1,4 +1,9 @@
-import StrictLiftPrimal
+module
+
+public import StrictLiftPrimal
+
+@[expose] public section
+
 
 /-! W11–W18. Recover the diagonal gift exactly and price its contribution by the chord inequality. -/
 open Set MeasureTheory Filter

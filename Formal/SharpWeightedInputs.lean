@@ -1,6 +1,11 @@
-import SharpWeightedRevenue
-import SharpSupportParent
-import StrictWeightedBudget
+module
+
+public import SharpWeightedRevenue
+public import SharpSupportParent
+public import StrictWeightedBudget
+
+@[expose] public section
+
 
 /-! W08. Normalize both arms and both deficits by the same parent
 length. The two inequalities from the new-rank and deletion trials

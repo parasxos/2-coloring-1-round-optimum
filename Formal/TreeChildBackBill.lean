@@ -1,4 +1,9 @@
-import TreeChildFrontBill
+module
+
+public import TreeChildFrontBill
+
+@[expose] public section
+
 
 /-! W03. The final marked slot on the residual and on the earlier
 strip. The two sides of the strip boundary must both be counted. -/

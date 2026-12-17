@@ -1,7 +1,12 @@
-import TreeBottom
-import SharpInversion
-import SharpSign
-import ContactData
+module
+
+public import TreeBottom
+public import SharpInversion
+public import SharpSign
+public import ContactData
+
+@[expose] public section
+
 
 /-!
 C04. The exterior masses are areas over the lower cuts. The part of

@@ -1,4 +1,9 @@
-import StrictOneFlatPins
+module
+
+public import StrictOneFlatPins
+
+@[expose] public section
+
 
 /-! A11. Exact factors of the two curves on each side of the larger cut. -/
 open Set MeasureTheory Filter
@@ -48,7 +53,6 @@ lemma inverse (hb : bRank f<x) (he : x<edge g) : ZPlateau.B g x = t g := by
   apply measureReal_congr
   filter_upwards [(flat a b).flat',Base.dual a,volume.ae_ne (lowerCut (flipOuter g))]
     with y hy hy' hn
-  apply propext
   rcases lt_or_gt_of_ne hn with h|h
   · exact iff_of_true ((hy h).trans_le h₂.le) h
   exact iff_of_false (fun hv => h₁.not_ge ((hy' h).1.trans hv)) h.not_gt

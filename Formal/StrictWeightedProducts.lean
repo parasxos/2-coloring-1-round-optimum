@@ -1,4 +1,9 @@
-import StrictWeightedMap
+module
+
+public import StrictWeightedMap
+
+@[expose] public section
+
 
 /-! W07. Preserve the two and three rank sampling laws with exact Jacobians. -/
 open Set MeasureTheory Filter

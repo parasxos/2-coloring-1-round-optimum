@@ -1,5 +1,10 @@
-import ZeroCuts
-import ZeroSign
+module
+
+public import ZeroCuts
+public import ZeroSign
+
+@[expose] public section
+
 
 /-! Z01 for a compressed minimizer. The open-side hypotheses remove
 dependence on the endpoint convention of the original decoder. -/

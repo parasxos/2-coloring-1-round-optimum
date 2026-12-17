@@ -1,4 +1,9 @@
-import StrictFlatPair
+module
+
+public import StrictFlatPair
+
+@[expose] public section
+
 
 /-! A15. Classify all triples in the symmetrically restricted parent rule. -/
 open Set MeasureTheory Filter
@@ -45,7 +50,6 @@ theorem triple_count : event g ∩ hcube (S g l) =ᵐ[volume] hits g l := by
     my.quasiMeasurePreserving.ae c.flat,my.quasiMeasurePreserving.ae he,
     my.quasiMeasurePreserving.ae (volume.ae_ne (lowerCut g))]
     with v hp hf hz hv hu hn
-  apply propext
   constructor
   · rintro ⟨hb,hx,hy,hw⟩
     change g v=true at hb

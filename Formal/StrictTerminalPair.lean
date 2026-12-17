@@ -1,4 +1,9 @@
-import StrictTerminalSections
+module
+
+public import StrictTerminalSections
+
+@[expose] public section
+
 
 /-!
 P09. Two auxiliary ranks suffice for exact preservation of the

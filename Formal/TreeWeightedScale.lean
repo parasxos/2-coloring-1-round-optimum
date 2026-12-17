@@ -1,4 +1,9 @@
-import TreeWeightedValid
+module
+
+public import TreeWeightedValid
+
+@[expose] public section
+
 
 /-! W15. Convert from the uniform probability coordinates to the
 length units of the parent comparison. -/

@@ -1,5 +1,10 @@
-import SharpMatchDecision
-import SharpMatchCore
+module
+
+public import SharpMatchDecision
+public import SharpMatchCore
+
+@[expose] public section
+
 
 /-! K09. The price of the known strips is bounded separately,
 so only the uncovered height enters the cubic charge. -/

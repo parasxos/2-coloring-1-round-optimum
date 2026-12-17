@@ -1,4 +1,9 @@
-import SharpSupportLift
+module
+
+public import SharpSupportLift
+
+@[expose] public section
+
 
 /-! W03. Constancy on both faces from the full density test. -/
 open Set MeasureTheory Filter

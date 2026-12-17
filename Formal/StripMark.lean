@@ -1,6 +1,11 @@
-import SharpStripShell
-import StrictStripeGain
-import TreeStripInduction
+module
+
+public import SharpStripShell
+public import StrictStripeGain
+public import TreeStripInduction
+
+@[expose] public section
+
 
 /-! A07. Shell comparisons before passing to the residual limit.
 Coordinates are in original ranks. -/

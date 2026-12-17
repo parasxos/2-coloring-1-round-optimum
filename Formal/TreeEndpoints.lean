@@ -1,7 +1,12 @@
-import TreeActive
-import TreeTrade
-import Initial
-import TreeHessian
+module
+
+public import TreeActive
+public import TreeTrade
+public import Initial
+public import TreeHessian
+
+@[expose] public section
+
 
 /-! Two representatives of the same extremal score, with the same four cuts
 and the same upper traces almost everywhere. The terminal representative

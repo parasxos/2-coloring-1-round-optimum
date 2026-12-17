@@ -1,4 +1,9 @@
-import SharpMatchPlane
+module
+
+public import SharpMatchPlane
+
+@[expose] public section
+
 
 /-! K04. Combine the two endpoints by the exact weighted square,
 with a separate small-correction estimate for a single short strip. -/

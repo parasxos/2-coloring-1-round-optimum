@@ -1,4 +1,9 @@
-import StrictLiftPrices
+module
+
+public import StrictLiftPrices
+
+@[expose] public section
+
 
 /-! W11–W18. Arbitrary signed combinations of the three endpoint probability densities. -/
 open Set MeasureTheory Filter

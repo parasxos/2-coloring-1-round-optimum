@@ -1,4 +1,9 @@
-import SharpChildReversedBound
+module
+
+public import SharpChildReversedBound
+
+@[expose] public section
+
 
 /-! W13. The upper payment bound after reversing the orientation
 comes from the original supporting planes, without exchanging A and B

@@ -1,5 +1,10 @@
-import StrictSupportCash
-import SharpSupportPrelude
+module
+
+public import StrictSupportCash
+public import SharpSupportPrelude
+
+@[expose] public section
+
 
 /-! W07. The joint budget at exact spacing. -/
 open Set MeasureTheory Filter

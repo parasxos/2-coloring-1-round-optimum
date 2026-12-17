@@ -1,5 +1,10 @@
-import StrictKernelFinal
-import TreeEndpoints
+module
+
+public import StrictKernelFinal
+public import TreeEndpoints
+
+@[expose] public section
+
 
 /-! Reflection gives a direct pairing of the four blocks of an end variation. -/
 open Set MeasureTheory Filter

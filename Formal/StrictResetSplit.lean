@@ -1,4 +1,9 @@
-import StrictResetHit
+module
+
+public import StrictResetHit
+
+@[expose] public section
+
 
 /-! A09. Split at the infimum of positive columns, then apply (10) across the remaining rectangle. -/
 open Set MeasureTheory Filter

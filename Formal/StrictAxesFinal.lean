@@ -1,4 +1,9 @@
-import StrictAxesLimit
+module
+
+public import StrictAxesLimit
+
+@[expose] public section
+
 
 /-! W11. Equality of the two axes by successive limits of ordered comparisons. -/
 open Set MeasureTheory Filter

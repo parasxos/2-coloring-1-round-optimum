@@ -1,5 +1,10 @@
-import SharpLargeLocal
-import SharpStripFactor
+module
+
+public import SharpLargeLocal
+public import SharpStripFactor
+
+@[expose] public section
+
 
 /-! A12. Integrating the three positions gives a corner estimate for
 every residual length. There is no stationarity assumption on its restriction. -/

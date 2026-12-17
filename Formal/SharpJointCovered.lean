@@ -1,28 +1,33 @@
-import SharpJointCert000
-import SharpJointCert001
-import SharpJointCert002
-import SharpJointCert003
-import SharpJointCert004
-import SharpJointCert005
-import SharpJointCert006
-import SharpJointCert007
-import SharpJointCert008
-import SharpJointCert009
-import SharpJointCert010
-import SharpJointCert011
-import SharpJointCert012
-import SharpJointCert013
-import SharpJointCert014
-import SharpJointCert015
-import SharpJointCert016
-import SharpJointCert017
-import SharpJointCert018
-import SharpJointCert019
-import SharpJointCert020
-import SharpJointCert021
-import SharpJointCert022
-import SharpJointCert023
-import SharpJointCert024
+module
+
+public import SharpJointCert000
+public import SharpJointCert001
+public import SharpJointCert002
+public import SharpJointCert003
+public import SharpJointCert004
+public import SharpJointCert005
+public import SharpJointCert006
+public import SharpJointCert007
+public import SharpJointCert008
+public import SharpJointCert009
+public import SharpJointCert010
+public import SharpJointCert011
+public import SharpJointCert012
+public import SharpJointCert013
+public import SharpJointCert014
+public import SharpJointCert015
+public import SharpJointCert016
+public import SharpJointCert017
+public import SharpJointCert018
+public import SharpJointCert019
+public import SharpJointCert020
+public import SharpJointCert021
+public import SharpJointCert022
+public import SharpJointCert023
+public import SharpJointCert024
+
+@[expose] public section
+
 
 /-! W16. Closed cover of all compatible parent parameters. -/
 namespace Colouring.Continuum.Residual.Localize.Joint

@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! W07 Euler (3) with the area term retained. The bound is used only
 in the original orientation. -/

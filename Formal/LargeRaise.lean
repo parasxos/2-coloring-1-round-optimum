@@ -1,6 +1,11 @@
-import LargeDiff
-import StrictLargeTotal
-import TreeLargeComparison
+module
+
+public import LargeDiff
+public import StrictLargeTotal
+public import TreeLargeComparison
+
+@[expose] public section
+
 
 /-! A12. Enlarging the final block gives a lower bound for the
 integrated excess on every interval ending at the residual boundary. -/
@@ -21,7 +26,6 @@ include c
 lemma trial_unchanged (hd : d ≤ σ l) (r : I) : score g (trial g h d r) d = score g g d := by
   have he : piece g (trial g h d r) d =ᵐ[volume] piece g g d := by
     filter_upwards [c.residual] with v hv
-    apply propext
     by_cases hm : v ∈ cell g d
     · have hh : h v = g v :=
         hv (hm.1.2.trans_le hd) (hm.2.1.2.trans_le hd) (hm.2.2.2.trans_le hd)

@@ -1,4 +1,9 @@
-import TreeLowCounts
+module
+
+public import TreeLowCounts
+
+@[expose] public section
+
 
 /-! F04. Marginal and joint moments after inserting any nonnegative
 amount of initial mass, in the unnormalized measure. -/

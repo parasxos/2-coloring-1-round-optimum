@@ -1,4 +1,9 @@
-import TreeMatchApprox
+module
+
+public import TreeMatchApprox
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -27,8 +32,6 @@ lemma common :
   filter_upwards [hi] with x hx hx'
   refine measureReal_congr (show {z:I|h (z,x,i)=true} =ᵐ[volume] _ from ?_)
   filter_upwards [hx,volume.ae_ne (lowerCut g)] with z hz hn
-  change (h (z,x,i)=true)=(lowerCut g<z ∨ x<upperTrace g z)
-  apply propext
   rcases lt_or_gt_of_ne hn with h₀|h₀
   · rw [hz.2.1 (.inl (fun h=>h₀.not_gt h.1)),hz.2.2 h₀ ((t.gap a).trans hi'.1)]
     exact ⟨Or.inr,fun h=>h.resolve_left h₀.not_gt⟩
@@ -40,7 +43,7 @@ lemma charge_outside : ∀ᵐ v:Pair,lowerCut (flipOuter g)<v.2 → D h v.1 v.2 
   rw [ZPlateau.t,q,←ResetData.length]
   apply len_ae
   filter_upwards [hu,volume.ae_ne (endT g)] with z hz hn he
-  exact lt_of_le_of_ne (le_of_not_gt fun h => ht.not_gt
+  exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h => ht.not_gt
     ((hz.2 h).mp ((hz.1 (.inr h)).symm.trans he)).1) hn.symm
 
 lemma costs : ∀ᵐ j:I, j∈Ioo (lowerCut g) (σ β) →

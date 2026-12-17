@@ -1,5 +1,10 @@
-import StrictResetIn
-import StrictResetOrdered
+module
+
+public import StrictResetIn
+public import StrictResetOrdered
+
+@[expose] public section
+
 
 /-! A09. Local conditions in original ranks. The width 0.008 is a
 common strict upper bound on the two one-sided trace excesses. -/

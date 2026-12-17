@@ -1,5 +1,10 @@
-import SharpKernelLimit
-import TreeKernelQuad
+module
+
+public import SharpKernelLimit
+public import TreeKernelQuad
+
+@[expose] public section
+
 
 /-! A06. The full common interval and the comparison required on the two
 unchanged incident sections of a spike pair. -/

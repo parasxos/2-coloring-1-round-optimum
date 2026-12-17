@@ -1,5 +1,10 @@
-import SharpKernelAverage
-import TreeEndTransfer
+module
+
+public import SharpKernelAverage
+public import TreeEndTransfer
+
+@[expose] public section
+
 
 /-! P15. Two-sided changes in the low law against the two endpoint
 laws. The unknown first moments cancel between the two charges. -/

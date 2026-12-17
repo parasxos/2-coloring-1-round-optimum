@@ -1,5 +1,10 @@
-import SharpEulerDefect
-import TreeEulerResponse
+module
+
+public import SharpEulerDefect
+public import TreeEulerResponse
+
+@[expose] public section
+
 
 /-! R10. A missing original bit forces the residual incoming mass
 at the preceding pair to reach the height. -/

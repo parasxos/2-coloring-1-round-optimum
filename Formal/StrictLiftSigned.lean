@@ -1,5 +1,10 @@
-import StrictLiftProfit
-import SharpMatchCaps
+module
+
+public import StrictLiftProfit
+public import SharpMatchCaps
+
+@[expose] public section
+
 
 /-! W11–W18. The transported quadratic keeps the original interface even when evaluated after reversal. -/
 open Set MeasureTheory Filter

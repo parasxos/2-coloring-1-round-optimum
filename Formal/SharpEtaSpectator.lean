@@ -1,5 +1,10 @@
-import SharpEta
-import TreeCollapseLow
+module
+
+public import SharpEta
+public import TreeCollapseLow
+
+@[expose] public section
+
 
 /-! On the extra strip, the ordered comparison forces spectator
 action for every low input outside the short exceptional set. -/

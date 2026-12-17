@@ -1,5 +1,10 @@
-import StrictKernelIntegrals
-import TreeNovel
+module
+
+public import StrictKernelIntegrals
+public import TreeNovel
+
+@[expose] public section
+
 
 /-! A03. An arbitrary triple of measurable decision tables for a
 single new type satisfies the joint, first-order optimality inequality. -/

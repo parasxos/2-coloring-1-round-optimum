@@ -1,4 +1,9 @@
-import SharpEulerData
+module
+
+public import SharpEulerData
+
+@[expose] public section
+
 
 /-! W02 and W04. Quantities in units of the central length. The
 first group of strict tests precedes the reflection. The second

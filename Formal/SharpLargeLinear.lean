@@ -1,4 +1,9 @@
-import SharpLargeAverage
+module
+
+public import SharpLargeAverage
+
+@[expose] public section
+
 
 /-! A12 §6. The affine slot identities on two overlapping triples
 give the pointwise limit of the sum of changes to the payoff. -/

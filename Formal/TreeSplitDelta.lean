@@ -1,4 +1,9 @@
-import TreeSplitSections
+module
+
+public import TreeSplitSections
+
+@[expose] public section
+
 
 /-! A09. The exact signed change in the weighted three-variable
 integrand factors into two products, one for each changed section. -/

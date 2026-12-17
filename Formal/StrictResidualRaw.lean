@@ -1,4 +1,9 @@
-import StrictResidualIntegral
+module
+
+public import StrictResidualIntegral
+
+@[expose] public section
+
 
 /-! R09. The capped estimate forces a positive right numerator and both cut inequalities. -/
 open Set MeasureTheory Filter

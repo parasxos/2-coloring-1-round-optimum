@@ -1,4 +1,9 @@
-import StrictCornerPrice
+module
+
+public import StrictCornerPrice
+
+@[expose] public section
+
 
 /-! W09. A uniform positive outgoing section and a forbidden incoming price force continuity at the initial cut. -/
 open Set MeasureTheory Filter
@@ -46,8 +51,8 @@ lemma stem_right (ha:Alternating f) (hp:Pinned f r)
   rw [← ResetData.length]
   apply measureReal_congr
   filter_upwards [volume.ae_ne r] with y hy
-  refine propext ⟨fun h => ?_,fun h => ?_⟩
-  · exact lt_of_le_of_ne (le_of_not_gt fun h' => hb.not_ge
+  refine ⟨fun h => ?_,fun h => ?_⟩
+  · exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h' => hb.not_ge
       (((threshold_of_bit ha h).trans (threshold_le_upperTrace f y hz')).trans
         (stem_le ha hp h'))) hy.symm
   obtain ⟨w,h₀,h₁,h₂⟩ := choose_rank (lt_min hu (show r<y from h)) hc

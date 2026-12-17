@@ -1,4 +1,9 @@
-import SharpLiftExpansion
+module
+
+public import SharpLiftExpansion
+
+@[expose] public section
+
 
 /-! W12, W15 and W18. The class with both signs uses the old
 spacing and the combined direction varies it by two fifths. -/

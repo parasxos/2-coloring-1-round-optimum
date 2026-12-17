@@ -1,4 +1,9 @@
-import StrictCubic
+module
+
+public import StrictCubic
+
+@[expose] public section
+
 
 /-!
 E06. Low rectangle bound including the support of the cubic term.

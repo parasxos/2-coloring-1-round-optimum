@@ -1,6 +1,11 @@
-import TreeLiftStation
-import TreeTransportFinal
-import SharpChildFinal
+module
+
+public import TreeLiftStation
+public import TreeTransportFinal
+public import SharpChildFinal
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

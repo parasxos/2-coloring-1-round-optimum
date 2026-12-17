@@ -1,4 +1,9 @@
-import LargePartition
+module
+
+public import LargePartition
+
+@[expose] public section
+
 
 /-! A12. Recursion over the location of the largest of three or four independent ranks. -/
 open Set MeasureTheory Filter

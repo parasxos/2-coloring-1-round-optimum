@@ -1,4 +1,9 @@
-import StrictTieKernel
+module
+
+public import StrictTieKernel
+
+@[expose] public section
+
 
 /-!
 M05. Rectangular tests on an isolated set of ties have vanishing integral.

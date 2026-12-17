@@ -1,6 +1,11 @@
-import SharpDualCuts
-import SharpDualStrict
-import SharpProjectionGeometry
+module
+
+public import SharpDualCuts
+public import SharpDualStrict
+public import SharpProjectionGeometry
+
+@[expose] public section
+
 
 /-! P06. A positive row of the old rule is also positive after the
 tie flip. On the dual this would force a projection gap. Matched

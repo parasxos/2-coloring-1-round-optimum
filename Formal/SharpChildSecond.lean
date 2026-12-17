@@ -1,4 +1,9 @@
-import SharpChildOfferStep
+module
+
+public import SharpChildOfferStep
+
+@[expose] public section
+
 
 /-! W13. The upper endpoint estimate holds at almost every
 column beyond the projection, before taking its right limit. -/

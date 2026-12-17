@@ -1,6 +1,11 @@
-import SharpJointData
-import SharpJointSound
-import SharpJointCovered
+module
+
+public import SharpJointData
+public import SharpJointSound
+public import SharpJointCovered
+
+@[expose] public section
+
 
 /-! W16. Conversion of scalar losses to the two fees of the cover. -/
 noncomputable section

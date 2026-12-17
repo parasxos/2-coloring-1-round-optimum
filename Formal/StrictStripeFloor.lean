@@ -1,4 +1,9 @@
-import StrictStripeCentral
+module
+
+public import StrictStripeCentral
+
+@[expose] public section
+
 
 /-! A03. Use a fixed tangent to the central shell charge.
 Clipping the price at one tenth gives uniform rational constants. -/

@@ -1,5 +1,10 @@
-import StrictWeightedRule
-import TreeSwapRegions
+module
+
+public import StrictWeightedRule
+public import TreeSwapRegions
+
+@[expose] public section
+
 
 /-! W07. Full sections of the normalized residual correspond exactly to the parent hinge sets. -/
 open Set MeasureTheory Filter

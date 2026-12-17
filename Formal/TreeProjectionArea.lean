@@ -1,6 +1,11 @@
-import TreeProjectionData
-import TreeProjectionRatio
-import TreeReverse
+module
+
+public import TreeProjectionData
+public import TreeProjectionRatio
+public import TreeReverse
+
+@[expose] public section
+
 
 /-! The terminal edge and its inverse are measured in the original
 projection coordinates. In particular X need not be attained at e. -/

@@ -1,4 +1,9 @@
-import StrictLowKernel
+module
+
+public import StrictLowKernel
+
+@[expose] public section
+
 
 /-! P11. Transfer the one-sided test from the terminal representative
 back to the selected rule. No existence of a lower class is assumed. -/
@@ -18,7 +23,7 @@ lemma area_congr_trace (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 f
   rw [hl]
   apply setIntegral_congr_ae measurableSet_Iio
   filter_upwards [width_trace hf ha h,width_trace hg hb h',hr] with i hi hi' he
-  intro l
+  intro (l : i < lowerCut f)
   rw [hi l,hi' (l.trans_eq hl.symm),he,q,q,hl]
 
 namespace ProjectionEstimates

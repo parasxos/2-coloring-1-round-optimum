@@ -1,4 +1,9 @@
-import SharpPairs
+module
+
+public import SharpPairs
+
+@[expose] public section
+
 
 /-!
 C10. A low-rank involution and the measure-preserving substitution on a
@@ -72,7 +77,6 @@ theorem reflectLow_pres (s : I) : MeasurePreserving (reflectLow s) volume volume
   · let z : I := ⟨(s:ℝ)-y,sub_nonneg.mpr h.le,(sub_le_self _ y.2.1).trans s.2.2⟩
     have he : (reflectLow s ⁻¹' Iic y) =ᵐ[volume] Icc z s := by
       filter_upwards [Measure.ae_ne volume (0:I),Measure.ae_ne volume s] with x hx hx'
-      apply propext
       rcases lt_or_gt_of_ne hx' with hxs|hsx
       · have hp : (0:I) < x := lt_of_le_of_ne x.2.1 hx.symm
         change (reflectLow s x:ℝ) ≤ y ↔ (s:ℝ)-y ≤ x ∧ x ≤ s

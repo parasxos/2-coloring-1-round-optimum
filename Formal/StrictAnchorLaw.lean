@@ -1,4 +1,9 @@
-import StrictAnchorBounded
+module
+
+public import StrictAnchorBounded
+
+@[expose] public section
+
 
 /-! W00. Integrate the general low comparison and exact mixed payoff over arbitrary laws. -/
 open Set MeasureTheory Filter

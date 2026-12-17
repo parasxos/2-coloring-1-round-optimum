@@ -1,4 +1,9 @@
-import StrictWeightedScore
+module
+
+public import StrictWeightedScore
+
+@[expose] public section
+
 
 /-! W07. Distribute all position marks before using the vanishing exterior terms. -/
 open Set MeasureTheory Filter

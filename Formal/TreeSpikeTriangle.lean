@@ -1,6 +1,11 @@
-import TreeSpikeReset
-import TreeSpikePin
-import StrictStripeIntegral
+module
+
+public import TreeSpikeReset
+public import TreeSpikePin
+public import StrictStripeIntegral
+
+@[expose] public section
+
 
 /-! A09. Integrate the triangular floor in the reset rule, without
 requiring monotonicity of that rule on any of the changed sections. -/

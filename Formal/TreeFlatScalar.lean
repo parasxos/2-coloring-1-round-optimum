@@ -1,4 +1,9 @@
-import TreeFlatExtra
+module
+
+public import TreeFlatExtra
+
+@[expose] public section
+
 
 /-! A16. The active pair inequality bounds the midpoint as an affine
 function of both the gap and the actual width. This keeps the two

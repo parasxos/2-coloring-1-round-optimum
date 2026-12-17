@@ -1,4 +1,9 @@
-import TreeCollapseMixed
+module
+
+public import TreeCollapseMixed
+
+@[expose] public section
+
 
 /-! F03. Evaluate an ordered pair with a genuine initial rank in
 its second coordinate. The formulas include the charge for all

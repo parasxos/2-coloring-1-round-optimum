@@ -1,4 +1,9 @@
-import StrictResetCap
+module
+
+public import StrictResetCap
+
+@[expose] public section
+
 
 /-! A09. Support restrictions in the original coordinates and unchanged
 values on the residual cube. -/

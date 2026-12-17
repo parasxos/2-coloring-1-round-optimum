@@ -1,6 +1,11 @@
-import SharpStripData
-import StrictStripeCost
-import Peaks
+module
+
+public import SharpStripData
+public import StrictStripeCost
+public import Peaks
+
+@[expose] public section
+
 
 /-! A07. A high first input and an intermediate centre have strictly
 positive gain at every high last input, up to the null response set. -/

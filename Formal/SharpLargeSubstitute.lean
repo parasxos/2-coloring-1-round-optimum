@@ -1,4 +1,9 @@
-import SharpLargeOutside
+module
+
+public import SharpLargeOutside
+
+@[expose] public section
+
 
 /-! A12 §6. Limit identities for the actual measurable trial. -/
 open Set MeasureTheory Filter

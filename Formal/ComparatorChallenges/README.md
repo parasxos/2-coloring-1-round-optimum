@@ -1,8 +1,9 @@
 # Standalone statement of the result
 
 `ExactOptimum.lean` states the result in three theorems and proves none of
-them. It imports only `Flin.lean`, which holds the model of Flin et al., and
-Mathlib. It can be read without the rest of the project.
+them. It imports only Mathlib. The model of Flin et al. (`ClassicalAlgorithm`,
+`p`, `pStar`) is copied into it unchanged, so it can be read without the rest
+of the project.
 
 - `Colouring.Challenge.exact_optimum`: for every pair (r, u) with r > 0,
   r³ + 3r = 1, 0.2546266 < u < 0.2546267 and
@@ -15,49 +16,45 @@ Mathlib. It can be read without the rest of the project.
 same names, from `Colouring.unrestricted_optimum`, `Colouring.parameters` and
 `Colouring.Tree.tree_optimal`.
 
-## Comparing the statements
-
-From `Formal/`, after `lake exe cache get`:
-
-```sh
-python3 ComparatorChallenges/check.py --jobs 4
-```
-
-The script compiles both files and everything they import in a fresh folder,
-then runs `compare.lean`. That program loads the two modules separately and
-checks three things for each theorem. The statement is the same in both. The
-project definitions that occur in the statement are the same in both. The
-proof uses no axiom other than `propext`, `Quot.sound` and
-`Classical.choice`. A successful run ends with `PASS`.
-
-This comparison has no sandbox and does not replay the proofs in the kernel.
-`recheck.py` replays the theorems that the three proofs are derived from.
-
 ## Comparator
 
-`ExactOptimum.json` is a configuration for
-[Comparator](https://github.com/leanprover/comparator). Comparator builds the
-two modules in a sandbox, exports the three theorems, checks that the proved
-statements are the challenge statements, that only the permitted axioms are
-used, and replays the proofs in the Lean kernel.
+`ExactOptimum.json` is a configuration for Comparator, which ships with Lean
+as `lake comparator`. Comparator builds the two modules, exports the three
+theorems with everything they depend on, checks that the proved statements
+are the challenge statements and that only the permitted axioms are used, and
+replays the proofs in the Lean kernel. With `--paranoid` it also replays them
+in the other checkers that ship with Lean: lean4lean, nanoda, con-leche and
+con-ron.
 
-It passed on 16 December 2026 in a Linux container built from the
-`Dockerfile` in this folder, which holds Lean 4.34.1, Comparator and
-lean4export at v4.34.0, and landrun. The run ended with
-`Your solution is okay!` after about half an hour on 12 cores, most of it the
-build.
-A summary of its output is in `evidence/`. The Mathlib build used in that run
-came from `lake exe cache get`.
-
-To repeat it on Linux, with `comparator`, `landrun` and `lean4export` on
-`PATH`, run from `Formal/`:
+From `Formal/`, on Linux with `bubblewrap` installed:
 
 ```sh
 lake exe cache get
-lake env comparator ComparatorChallenges/ExactOptimum.json
+lake comparator --config ComparatorChallenges/ExactOptimum.json --paranoid
 ```
 
-Every module of the proof is listed as a Lake target in `lakefile.toml` for
-this purpose. The sandbox cannot read folders that Docker shares from macOS,
-so inside a container the project has to be copied to the container's own
-file system or to a volume first.
+It passed on 17 December 2026 with Lean 4.37.0 on macOS. Comparator's sandbox
+is not available there, so that run used `--inadvisably-no-sandbox`. Every
+kernel accepted the solution and the run ended with `Your solution is okay!`
+after 47 minutes on 12 cores. The lines of its output that are not build
+output are in `evidence/comparator-2026-12-17.log`.
+
+An earlier version of these sources, for Lean 4.34.1, passed the separate
+Comparator tool at v4.34.0 inside its sandbox on Linux on 16 December 2026.
+A summary of that run is in `evidence/comparator-2026-12-16.log`.
+
+## Comparing the statements without Comparator
+
+`compare.lean` loads the two modules separately and checks three things for
+each theorem. The statement is the same in both. The project definitions that
+occur in the statement are the same in both. The proof uses no axiom other
+than `propext`, `Quot.sound` and `Classical.choice`.
+
+From `Formal/`, after `lake build Proof`:
+
+```sh
+lake env lean --run ComparatorChallenges/compare.lean
+```
+
+A successful run ends with `PASS`. This comparison has no sandbox and does
+not replay the proofs in the kernel.

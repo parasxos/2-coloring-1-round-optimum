@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! P14. Rational supporting lines for the two scalar constraints.
 These replace the interval cover in joint_rigidity_endpoint.py. -/

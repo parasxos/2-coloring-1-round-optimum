@@ -1,5 +1,10 @@
-import LowPair
-import StrictTerminalAverage
+module
+
+public import LowPair
+public import StrictTerminalAverage
+
+@[expose] public section
+
 
 /-! P12. The pair law of the unmodified rule is the average of
 the laws after concentrating the initial ranks at a single label. -/

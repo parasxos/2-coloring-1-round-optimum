@@ -1,4 +1,9 @@
-import SharpChildReversePay
+module
+
+public import SharpChildReversePay
+
+@[expose] public section
+
 
 /-! W13. The upper supporting plane for the shell budget bounds
 the price of the second width at the larger cuts. -/

@@ -1,4 +1,9 @@
-import StrictTerminalMargin
+module
+
+public import StrictTerminalMargin
+
+@[expose] public section
+
 
 /-! P09. The change in the two top traces is nonnegative. Strict
 positivity of its coefficients makes the traces invariant. -/

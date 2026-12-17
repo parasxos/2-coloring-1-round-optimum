@@ -1,4 +1,9 @@
-import TreeExact
+module
+
+public import TreeExact
+
+@[expose] public section
+
 
 /-! Explicit witness in the original algorithm type. -/
 
@@ -7,7 +12,7 @@ open scoped unitInterval
 noncomputable section
 namespace Colouring.Tree
 
-private def paint : Bool → Fin 2 := fun c => if c then 1 else 0
+def paint : Bool → Fin 2 := fun c => if c then 1 else 0
 private lemma paint_injective : Function.Injective paint := by decide
 
 /-- Apply the tree rule to the three visible labels, using the two

@@ -1,4 +1,9 @@
-import SharpEtaTrial
+module
+
+public import SharpEtaTrial
+
+@[expose] public section
+
 
 /-! Alt-contact (2). The bound on a positive outgoing section follows
 by evaluating the all-incoming comparison twice. The second evaluation

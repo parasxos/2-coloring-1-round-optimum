@@ -1,5 +1,10 @@
-import SharpKernelLow
-import Initial
+module
+
+public import SharpKernelLow
+public import Initial
+
+@[expose] public section
+
 
 /-! Initial endpoint and arbitrary low rank. For the discriminant
 only the upper bound on this mixed contraction is needed. -/
@@ -24,7 +29,7 @@ lemma initial_deg (a : FlatLow f s)
   intro l r
   have he₀ : {z | f (z,p.1,p.2) = true} =ᵐ[volume] {z | lowerTrace (flipOuter f) z ≤ p.1}ᶜ := by
     filter_upwards [hp] with z hz
-    exact propext ((hz r).trans not_le.symm)
+    exact (hz r).trans not_le.symm
   have hm := measurableSet_le (lowerTrace_mono a.flip.alt).measurable (measurable_const (a:=p.1))
   change volume.real {z | f (z,p.1,p.2) = true} = _
   rw [measureReal_congr he₀,measureReal_compl hm,probReal_univ,

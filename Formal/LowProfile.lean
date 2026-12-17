@@ -1,6 +1,11 @@
-import Initial
-import StrictEqualRoot
-import StrictTerminalPair
+module
+
+public import Initial
+public import StrictEqualRoot
+public import StrictTerminalPair
+
+@[expose] public section
+
 
 /-! P12. Exact sections with at least two low inputs. The hypotheses
 are symmetric between the two outer slots and do not require a terminal class. -/

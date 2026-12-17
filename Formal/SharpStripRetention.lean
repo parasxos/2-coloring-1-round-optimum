@@ -1,4 +1,9 @@
-import SharpStripFactor
+module
+
+public import SharpStripFactor
+
+@[expose] public section
+
 
 /-! A07. Retention of the old cutoff allowance, with both upper
 bounds obtained from exactly the same measured K contribution. -/

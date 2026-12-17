@@ -1,4 +1,9 @@
-import StrictLiftCore
+module
+
+public import StrictLiftCore
+
+@[expose] public section
+
 
 /-! W11–W18. The gate contributes one product of four raw masses. -/
 open Set MeasureTheory Filter

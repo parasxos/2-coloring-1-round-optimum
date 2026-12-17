@@ -1,6 +1,11 @@
-import MiddlePositive
-import TreeReverse
-import StrictNormalTail
+module
+
+public import MiddlePositive
+public import TreeReverse
+public import StrictNormalTail
+
+@[expose] public section
+
 
 /-! P01. Interpolating the two split points gives one interior
 split with equal charges. This avoids any limiting conventions at

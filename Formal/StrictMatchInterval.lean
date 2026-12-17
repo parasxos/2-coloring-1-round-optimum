@@ -1,5 +1,10 @@
-import StrictMatchActual
-import TreeMatchLimit
+module
+
+public import StrictMatchActual
+public import TreeMatchLimit
+
+@[expose] public section
+
 
 /-! K05. Price on a truncated cube via the actual shell, a polynomial primitive and the matched restriction. -/
 open Set MeasureTheory Filter

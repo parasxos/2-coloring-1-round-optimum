@@ -1,4 +1,9 @@
-import TreeLiftPrices
+module
+
+public import TreeLiftPrices
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

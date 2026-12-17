@@ -1,6 +1,11 @@
-import StrictMatchFresh
-import StrictMatchReach
-import StrictLargeSlab
+module
+
+public import StrictMatchFresh
+public import StrictMatchReach
+public import StrictLargeSlab
+
+@[expose] public section
+
 
 /-! K09. The complementary cube increment at weighted price, using
 the same disjoint products as in the one-flat shell count. -/
@@ -19,7 +24,7 @@ lemma pair_mass (hr : cEdge g r≤w) :
   have hm := pair_meas h.alt w
   have he : volume.real (pairSet g w) =
       (∫ x in Strip.band g, ((w:ℝ)-q g)-WeightedLayer.rise g x) := by
-    rw [← integral_indicator_one hm,Measure.volume_eq_prod,
+    erw [← integral_indicator_one hm,Measure.volume_eq_prod,
       integral_prod _ ((integrable_const 1).indicator hm),← integral_indicator measurableSet_Ioo]
     apply integral_congr_ae
     filter_upwards with x
@@ -28,7 +33,7 @@ lemma pair_mass (hr : cEdge g r≤w) :
           (Ioo (upperTrace g x) w).indicator (1:I→ℝ) := by
         funext y
         simp [indicator,pairSet,gate,h₁.1,h₁.2]
-      rw [h₂,integral_indicator_one measurableSet_Ioo,massIoo ((show upperTrace g x≤cEdge g r from
+      erw [h₂,integral_indicator_one measurableSet_Ioo,massIoo ((show upperTrace g x≤cEdge g r from
         (a.bound h₁.2).le).trans hr),indicator_of_mem h₁,WeightedLayer.rise]
       ring
     rw [indicator_of_notMem h₁]

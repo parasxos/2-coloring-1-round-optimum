@@ -1,4 +1,9 @@
-import LargeSplit
+module
+
+public import LargeSplit
+
+@[expose] public section
+
 
 /-! A12. Exact integration of all four collision terms, without any
 optimality assumption on the intermediate restrictions. -/

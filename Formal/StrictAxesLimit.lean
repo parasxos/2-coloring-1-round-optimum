@@ -1,4 +1,9 @@
-import StrictAxesPrice
+module
+
+public import StrictAxesPrice
+
+@[expose] public section
+
 
 /-! W11. Positive incoming prices dominate the ordered payoff up to the outgoing length. -/
 open Set MeasureTheory Filter

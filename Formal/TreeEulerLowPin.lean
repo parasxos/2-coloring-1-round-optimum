@@ -1,4 +1,9 @@
-import TreeEulerCube
+module
+
+public import TreeEulerCube
+
+@[expose] public section
+
 
 /-! R10. A low column receives every central omission and, above the
 low centre interval, at least the whole initial height plus the gap. -/

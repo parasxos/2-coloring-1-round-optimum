@@ -1,4 +1,9 @@
-import StrictWideTrial
+module
+
+public import StrictWideTrial
+
+@[expose] public section
+
 
 /-! W04. A single linear charge incorporates both old and newly selected band marks. -/
 open Set MeasureTheory Filter

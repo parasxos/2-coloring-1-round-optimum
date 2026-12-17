@@ -1,4 +1,9 @@
-import TreeWeightedStationarity
+module
+
+public import TreeWeightedStationarity
+
+@[expose] public section
+
 
 /-! W06. Noncentered low transfer. The unweighted residual gain
 has three placements for the mean and four for the product. -/

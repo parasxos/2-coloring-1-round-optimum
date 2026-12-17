@@ -1,4 +1,9 @@
-import StrictAnchorFinal
+module
+
+public import StrictAnchorFinal
+
+@[expose] public section
+
 
 /-! W11–W18. Raw weighted moments on arbitrary measurable subsets of the parent. -/
 open Set MeasureTheory Filter

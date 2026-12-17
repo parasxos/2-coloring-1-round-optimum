@@ -1,5 +1,10 @@
-import SharpCertified
-import TreeCoverSound
+module
+
+public import SharpCertified
+public import TreeCoverSound
+
+@[expose] public section
+
 
 /-! No real tuple can satisfy all the inequalities of a failed
 contact. The geometric transfer from actual optimizers is independent

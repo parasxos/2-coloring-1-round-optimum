@@ -1,5 +1,10 @@
-import SharpHighCount
-import SharpHighDensity
+module
+
+public import SharpHighCount
+public import SharpHighDensity
+
+@[expose] public section
+
 
 /-! The high-type insertion of alt-contact §1 at an arbitrary
 positive price. The old law may already contain the additional

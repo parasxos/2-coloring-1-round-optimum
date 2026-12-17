@@ -1,6 +1,11 @@
-import DiagonalCubic
-import DeleteReduction
-import SharpMargin
+module
+
+public import DiagonalCubic
+public import DeleteReduction
+public import SharpMargin
+
+@[expose] public section
+
 
 /-! Conditional bridge from the outputs of the two remaining classifications
 to the exact optimum. The contact calculation also covers equal cuts. -/

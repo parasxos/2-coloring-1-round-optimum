@@ -1,4 +1,9 @@
-import TreeSplitData
+module
+
+public import TreeSplitData
+
+@[expose] public section
+
 
 /-! A09. On the changed pairs the two neighbouring prices see only
 the upper interval and the unchanged exterior traces. -/

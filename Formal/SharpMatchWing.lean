@@ -1,4 +1,9 @@
-import StrictMatchLayer
+module
+
+public import StrictMatchLayer
+
+@[expose] public section
+
 
 /-! K07. Evaluate the original decision table on the open interval
 below the current prefix. The weighted charge is strictly separated
@@ -95,7 +100,7 @@ lemma low_out : ∀ᵐ u:Pair,lowerCut (flipOuter g)<u.2 → D g u.1 u.2 ≤ 1-Z
   rw [ZPlateau.t,q,←ResetData.length]
   apply len_ae
   filter_upwards [hu,volume.ae_ne (endT g)] with z hz hn he
-  exact lt_of_le_of_ne (le_of_not_gt fun h => ht.not_gt ((hz h).mp he).1) hn.symm
+  exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h => ht.not_gt ((hz h).mp he).1) hn.symm
 
 theorem cross :
     ∀ᵐ v:T, v.1 ∈ Ioo (σ β) (σ l) → lowerCut (flipOuter g) < v.2.1 →

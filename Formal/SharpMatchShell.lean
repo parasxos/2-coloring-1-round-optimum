@@ -1,4 +1,9 @@
-import SharpMatchPrice
+module
+
+public import SharpMatchPrice
+
+@[expose] public section
+
 
 /-! K05 and K09. Subtract the complementary price, primitive and
 terminal cube bound with the same low decision table in both cases. -/
@@ -21,11 +26,11 @@ lemma price_at_open (f:Rule) (w:I) (τ:ℝ) :
     priceAt f (Ioi w) τ = priceAt f (Ioo w 1) τ := by
   have he : Ioi w =ᵐ[volume] Ioo w 1 := by
     filter_upwards [volume.ae_ne (1:I)] with x hx
-    exact propext ⟨fun h=>⟨h,lt_of_le_of_ne x.2.2 hx⟩,fun h=>h.1⟩
+    exact ⟨fun h=>⟨h,lt_of_le_of_ne x.2.2 hx⟩,fun h=>h.1⟩
   have hp : Ioi w ×ˢ Ioi w =ᵐ[volume] Ioo w 1 ×ˢ Ioo w 1 := by
     filter_upwards [measurePreserving_fst.quasiMeasurePreserving.ae he,
       measurePreserving_snd.quasiMeasurePreserving.ae he] with p hx hy
-    exact congrArg₂ And hx hy
+    exact and_congr hx hy
   rw [priceAt,priceAt,Measure.restrict_congr_set hp]
   exact integral_congr_ae (Eventually.of_forall fun p=>by
     simp only [box,Mark.prev,Mark.nextW,Measure.restrict_congr_set he])

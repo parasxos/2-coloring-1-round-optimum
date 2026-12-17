@@ -1,4 +1,9 @@
-import StrictCornerMixed
+module
+
+public import StrictCornerMixed
+
+@[expose] public section
+
 
 /-! W09. Subtracting one clone in the final strip cancels both ambient degree charges. -/
 open Set MeasureTheory Filter
@@ -26,8 +31,8 @@ theorem right_levy :
   have he : (Ioi (small g))=ᵐ[volume] high g ∪ Strip.band g := by
     filter_upwards [volume.ae_ne (lowerCut g)] with z hz
     rcases lt_or_gt_of_ne hz with hz|hz
-    · exact propext ⟨fun h => .inr ⟨h,hz⟩,fun h => h.elim (fun h => (hz.not_gt h).elim) And.left⟩
-    exact propext (iff_of_true (a.term.sel.orient.trans_lt hz) (.inl hz))
+    · exact ⟨fun h => .inr ⟨h,hz⟩,fun h => h.elim (fun h => (hz.not_gt h).elim) And.left⟩
+    exact iff_of_true (a.term.sel.orient.trans_lt hz) (.inl hz)
   rw [setIntegral_congr_set he,setIntegral_union
     (show Disjoint (high g) (Strip.band g) from disjoint_left.mpr fun _ h h' => h'.2.not_gt h) measurableSet_Ioo
       (d_int c.blocks.meas _).integrableOn (d_int c.blocks.meas _).integrableOn]
@@ -57,15 +62,15 @@ theorem adjacent_last :
   have kl : K h v.1 i=pay h v.1 i (high g) (Ioi (σ l)) := by
     apply pay_congr c
     · filter_upwards [h₂] with z hz
-      exact propext (Swap.bitEq.symm.trans (hz.R (.inl hx.1.1)))
+      exact Swap.bitEq.symm.trans (hz.R (.inl hx.1.1))
     filter_upwards [h₁] with z hz
-    exact propext (Swap.bitEq.symm.trans (hz.row (.inl hx.1.1)))
+    exact Swap.bitEq.symm.trans (hz.row (.inl hx.1.1))
   have kr : K h i v.2=pay h i v.2 (Ioi w) (Ioi (small g)) := by
     apply pay_congr c
     · filter_upwards [h₄] with z hz
-      exact propext (Swap.bitEq.symm.trans (hz.col (.inl hy.1.1)))
+      exact Swap.bitEq.symm.trans (hz.col (.inl hy.1.1))
     filter_upwards [h₃] with z hz
-    exact propext (Swap.bitEq.symm.trans (hz.L (.inl hy.1.1)))
+    exact Swap.bitEq.symm.trans (hz.L (.inl hy.1.1))
   rw [kl,kr,pay,pay,ht hy.2,length,length,length,unitInterval.coe_symm_eq,sub_sub_cancel,
     length,commonK]
   unfold A B levyL d₁ d₂ t small q

@@ -1,4 +1,9 @@
-import SharpSpikeCheck
+module
+
+public import SharpSpikeCheck
+
+@[expose] public section
+
 
 /-! Interpretation of the real expressions in the A05 checker. -/
 

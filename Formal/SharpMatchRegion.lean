@@ -1,4 +1,9 @@
-import SharpMatchGap
+module
+
+public import SharpMatchGap
+
+@[expose] public section
+
 
 /-! K06. Exclude a large relative gap in the current representative,
 before changing any shell. -/

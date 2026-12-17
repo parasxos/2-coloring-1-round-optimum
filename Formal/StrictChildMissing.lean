@@ -1,4 +1,9 @@
-import StrictChildShell
+module
+
+public import StrictChildShell
+
+@[expose] public section
+
 
 /-!
 E05. Simultaneous charge for a set of defective rows and for the

@@ -1,4 +1,9 @@
-import EndsPlacement
+module
+
+public import EndsPlacement
+
+@[expose] public section
+
 
 /-! P14. Delete equal endpoint masses. The linear part vanishes by
 optimality and the exact sum over three marks supplies the cubic

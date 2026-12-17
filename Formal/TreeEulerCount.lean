@@ -1,5 +1,10 @@
-import TreeEulerTerms
-import TreeEulerStrips
+module
+
+public import TreeEulerTerms
+public import TreeEulerStrips
+
+@[expose] public section
+
 
 /-! R10. Cancellation of the prefix and all intermediate-band masses.
 The argument uses the parent clone equation and the true prefix table. -/

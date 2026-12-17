@@ -1,5 +1,10 @@
-import TreeStripReset
-import SharpStripHigh
+module
+
+public import TreeStripReset
+public import SharpStripHigh
+
+@[expose] public section
+
 
 /-! A09. On the wing above a new column the two degree lower bounds
 exclude activity. The corresponding cap forces every cross value. -/

@@ -1,7 +1,12 @@
-import TreeSegmentHigh
-import StrictTerminalRule
-import SharpMiddleProduct
-import TreeCharge
+module
+
+public import TreeSegmentHigh
+public import StrictTerminalRule
+public import SharpMiddleProduct
+public import TreeCharge
+
+@[expose] public section
+
 
 /-! W13. At every column whose upper trace is shortened by the
 terminal replacement, the coefficient of the change in excess is

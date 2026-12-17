@@ -1,4 +1,9 @@
-import TreeUpper
+module
+
+public import TreeUpper
+
+@[expose] public section
+
 
 /-!
 C13. The upper endpoint value is a convenient separating value between

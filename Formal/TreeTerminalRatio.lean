@@ -1,4 +1,9 @@
-import TreeProjectionEdge
+module
+
+public import TreeProjectionEdge
+
+@[expose] public section
+
 
 /-! P10. The corrected relation at a short terminal interval is an
 inequality with error t(b−ℓ)(t−ℓ). Splitting at t=1/9 avoids a

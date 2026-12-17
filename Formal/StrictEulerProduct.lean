@@ -1,4 +1,9 @@
-import StrictEulerRanges
+module
+
+public import StrictEulerRanges
+
+@[expose] public section
+
 
 /-! R10. A product estimate for the signed errors, with the overlap charged only once. -/
 open Set MeasureTheory Filter

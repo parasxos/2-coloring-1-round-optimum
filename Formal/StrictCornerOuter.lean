@@ -1,4 +1,9 @@
-import StrictCornerOffer
+module
+
+public import StrictCornerOffer
+
+@[expose] public section
+
 
 /-! W09. Vanishing exterior product after subtracting the last pure strip. -/
 open Set MeasureTheory Filter

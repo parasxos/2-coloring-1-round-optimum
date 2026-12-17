@@ -1,5 +1,10 @@
-import SharpDyadicMul
-import SharpBad
+module
+
+public import SharpDyadicMul
+public import SharpBad
+
+@[expose] public section
+
 
 /-! Initial interval pruning for the two finite trials. All rejection
 conditions use comparison tests on dyadic intervals with validity bits. -/

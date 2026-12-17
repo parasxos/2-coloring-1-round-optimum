@@ -1,4 +1,9 @@
-import Envelope
+module
+
+public import Envelope
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

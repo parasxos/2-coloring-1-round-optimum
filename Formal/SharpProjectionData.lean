@@ -1,5 +1,10 @@
-import SharpProjectionGap
-import StrictPlateauMissing
+module
+
+public import SharpProjectionGap
+public import StrictPlateauMissing
+
+@[expose] public section
+
 
 /-! Geometric and scalar inputs to the terminal-class construction. -/
 

@@ -1,6 +1,11 @@
-import StrictKernelFinal
-import TreeTerminalActive
-import StrictEqualRoot
+module
+
+public import StrictKernelFinal
+public import TreeTerminalActive
+public import StrictEqualRoot
+
+@[expose] public section
+
 
 /-! P11. On a one-sided flat interval S the second occurrence of
 a low rank in an adjacent pair cannot change the incoming section.
@@ -93,7 +98,6 @@ lemma fill :
   change volume.real {y | f (p.1,p.2,y) = true} = 1
   have hv : {y | f (p.1,p.2,y) = true} =ᵐ[volume] univ := by
     filter_upwards [ht,hr,volume.ae_ne (0:I)] with y hy hy' hn'
-    apply propext
     refine iff_of_true (hy'.mpr ?_) (mem_univ _)
     change N f p.1 p.2 + D f p.2 y < 1
     have hu := hc hl y (lt_of_le_of_ne y.2.1 hn'.symm)

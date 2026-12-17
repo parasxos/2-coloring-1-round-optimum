@@ -1,4 +1,9 @@
-import StrictMatchPrice
+module
+
+public import StrictMatchPrice
+
+@[expose] public section
+
 
 /-! K05. Endpoint charges at the three positions on the intermediate band. -/
 open Set MeasureTheory Filter

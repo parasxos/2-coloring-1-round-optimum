@@ -1,6 +1,11 @@
-import SharpMatchIntro
-import TreeStepFinal
-import StrictLiftShort
+module
+
+public import SharpMatchIntro
+public import TreeStepFinal
+public import StrictLiftShort
+
+@[expose] public section
+
 
 /-! W17. The positive terminal class must be strictly shorter
 than the first residual cut above its initial interval. -/

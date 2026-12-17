@@ -1,4 +1,9 @@
-import SharpTailControl
+module
+
+public import SharpTailControl
+
+@[expose] public section
+
 
 /-! C13. Reduce the upper correction to two actual middle charges.
 Both orientations use the same cuts and the same middle length. -/

@@ -1,4 +1,9 @@
-import SharpProjectionWidth
+module
+
+public import SharpProjectionWidth
+
+@[expose] public section
+
 
 /-! P05 and P06. The clipped width inequality supplies an actual
 rank strictly to the right of b below the inverse edge. -/

@@ -1,4 +1,9 @@
-import SharpProjectionCharge
+module
+
+public import SharpProjectionCharge
+
+@[expose] public section
+
 
 /-! P03–P08. The positive unequal orientation suffices for the
 geometric and quantitative projection conclusions. The upper endpoint

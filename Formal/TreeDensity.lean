@@ -1,5 +1,10 @@
-import Moments
-import StrictTransport
+module
+
+public import Moments
+public import StrictTransport
+
+@[expose] public section
+
 
 /-!
 M04/M07. Homogeneous objective on four independent slots. In the first

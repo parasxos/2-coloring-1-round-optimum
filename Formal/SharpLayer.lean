@@ -1,4 +1,9 @@
-import TreeTopHinge
+module
+
+public import TreeTopHinge
+
+@[expose] public section
+
 
 /-! C06. A product layer formula for two monotone inverse traces.
 The two possible interval conventions give the same measure even at

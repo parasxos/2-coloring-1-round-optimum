@@ -1,5 +1,10 @@
-import SharpMatchPrice
-import StrictReachFinal
+module
+
+public import SharpMatchPrice
+public import StrictReachFinal
+
+@[expose] public section
+
 
 /-! K05. Endpoint pins and strict response on the upper interval. -/
 open Set MeasureTheory Filter

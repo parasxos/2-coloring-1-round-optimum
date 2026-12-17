@@ -1,6 +1,11 @@
-import TreeFlatHeight
-import TreeFlatIntegral
-import LargeBoundary
+module
+
+public import TreeFlatHeight
+public import TreeFlatIntegral
+public import LargeBoundary
+
+@[expose] public section
+
 
 /-! A14. Exclude every positive full-row measure up to the shorter cutoff. -/
 open Set MeasureTheory Filter

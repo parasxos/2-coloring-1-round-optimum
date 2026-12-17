@@ -1,4 +1,9 @@
-import TreeJump
+module
+
+public import TreeJump
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval
@@ -65,7 +70,6 @@ lemma strip_M (hab : a ≤ b) : volume.real (strip a b) = ((b:ℝ)^3 - (a:ℝ)^3
     filter_upwards [no_ties, nt, nt'] with x hx hy hz
     change (cyc x).2.1 ≠ (cyc x).2.2 at hy
     change (cyc (cyc x)).2.1 ≠ (cyc (cyc x)).2.2 at hz
-    apply propext
     simp only [A, B, C, mem_union, mem_preimage, cyc, strip, mem_inter_iff, mem_ofPred_eq,
       mem_sdiff, cube, mem_prod] at hy hz ⊢
     grind

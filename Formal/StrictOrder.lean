@@ -1,4 +1,9 @@
-import StrictDense
+module
+
+public import StrictDense
+
+@[expose] public section
+
 
 /-!
 Recover an approximate circular order of three classes from forbidden exchanges.

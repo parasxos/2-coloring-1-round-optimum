@@ -1,4 +1,9 @@
-import SharpStripRetention
+module
+
+public import SharpStripRetention
+
+@[expose] public section
+
 
 /-! A07. Full rows covering the central length are impossible. The
 first derivative pays for all large omissions. Use the complete

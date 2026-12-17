@@ -1,4 +1,9 @@
-import SharpEdgeRank
+module
+
+public import SharpEdgeRank
+
+@[expose] public section
+
 
 /-! P08. Direct integration on the two original curves. The omitted
 part on the initial interval is charged via shortArea, so the

@@ -1,4 +1,9 @@
-import SharpJointRebate
+module
+
+public import SharpJointRebate
+
+@[expose] public section
+
 
 /-! W16, reversed orientation. Two linear width costs, plus the
 product of the two width integrals. The estimates use the corrected

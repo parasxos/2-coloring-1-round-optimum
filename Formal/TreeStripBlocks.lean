@@ -1,4 +1,9 @@
-import StripPrefix
+module
+
+public import StripPrefix
+
+@[expose] public section
+
 
 /-! A09. Adding one strip to a finite partition. -/
 

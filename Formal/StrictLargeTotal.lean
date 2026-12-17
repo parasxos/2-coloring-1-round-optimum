@@ -1,4 +1,9 @@
-import StrictLargeSlab
+module
+
+public import StrictLargeSlab
+
+@[expose] public section
+
 
 /-! A12. Total charge of every block in any uniform prefix, without an integer grid hypothesis. -/
 open Set MeasureTheory Filter
@@ -16,7 +21,6 @@ include c
 lemma unchanged : score g h (σ l) = score g g (σ l) := by
   have he : piece g h (σ l) =ᵐ[volume] piece g g (σ l) := by
     filter_upwards [c.residual] with v hv
-    apply propext
     by_cases hm : v∈hcube (tailSet g (σ l))
     · have hh : h v = g v := hv hm.1.2 hm.2.1.2 hm.2.2.2
       simp only [piece,event,mem_inter_iff,mem_compl_iff,mem_setOf_eq,hh]

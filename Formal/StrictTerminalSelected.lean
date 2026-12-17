@@ -1,4 +1,9 @@
-import StrictTerminalSecond
+module
+
+public import StrictTerminalSecond
+
+@[expose] public section
+
 
 /-! P09. Selection and exact terminal identities at the limiting rule. -/
 

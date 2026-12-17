@@ -1,6 +1,11 @@
-import SharpChildCombined
-import SharpChildEndpoint
-import StrictCornerFinal
+module
+
+public import SharpChildCombined
+public import SharpChildEndpoint
+public import StrictCornerFinal
+
+@[expose] public section
+
 
 /-! W10 and W13. The two orientations retain the original width
 payments and expose the corresponding numerical terminal test. -/

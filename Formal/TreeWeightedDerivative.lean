@@ -1,5 +1,10 @@
-import TreeCollapseSlots
-import TreeVariation
+module
+
+public import TreeCollapseSlots
+public import TreeVariation
+
+@[expose] public section
+
 
 /-! W06. A product rule for finitely many bounded signed density
 factors. The same test function may occur at several ranks. -/

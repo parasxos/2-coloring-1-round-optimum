@@ -1,4 +1,9 @@
-import StrictShellCutoff
+module
+
+public import StrictShellCutoff
+
+@[expose] public section
+
 
 /-! A07. Resolve the limiting omissions into the paid and free parts of the low band. -/
 open Set MeasureTheory Filter

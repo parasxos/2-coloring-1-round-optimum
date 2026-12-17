@@ -1,4 +1,9 @@
-import DeleteCount
+module
+
+public import DeleteCount
+
+@[expose] public section
+
 
 /-! No change of the joint seed law is needed in this comparison. -/
 

@@ -1,4 +1,9 @@
-import SharpLargeStep
+module
+
+public import SharpLargeStep
+
+@[expose] public section
+
 
 /-! A12 §6. The countable set of substituted ranks may share
 one full-measure set of input triples. -/

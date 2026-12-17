@@ -1,5 +1,10 @@
-import SharpSupportBlocks
-import TreeWeightedSlack
+module
+
+public import SharpSupportBlocks
+public import TreeWeightedSlack
+
+@[expose] public section
+
 
 /-! W06. The retained mass identity in child units. -/
 open Set MeasureTheory Filter

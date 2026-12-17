@@ -1,4 +1,9 @@
-import TreeVariation
+module
+
+public import TreeVariation
+
+@[expose] public section
+
 
 /-!
 M04. Average over the other three ranks with the inserted rank fixed in
@@ -10,7 +15,7 @@ open scoped unitInterval Topology
 noncomputable section
 namespace Colouring.Tree
 
-private abbrev splitAt (i : Fin 4) :=
+abbrev splitAt (i : Fin 4) :=
   (MeasurableEquiv.piFinSuccAbove (fun _ : Fin 4 => I) i).symm
 
 private lemma split_pres (i : Fin 4) : MeasurePreserving (splitAt i) volume volume :=

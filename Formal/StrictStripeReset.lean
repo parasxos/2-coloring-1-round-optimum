@@ -1,4 +1,9 @@
-import StrictStripeFields
+module
+
+public import StrictStripeFields
+
+@[expose] public section
+
 
 /-! A03. Reset all pairs at one mark with predecessor below the
 chosen cut. The remaining free decisions can be optimized afterwards. -/

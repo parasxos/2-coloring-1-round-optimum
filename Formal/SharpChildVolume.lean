@@ -1,4 +1,9 @@
-import SharpChildSlope
+module
+
+public import SharpChildSlope
+
+@[expose] public section
+
 
 /-! W13. The short-arm substitution retains the second-width cost.
 Half of the arm is a common second substitution for both tests. -/

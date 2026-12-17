@@ -1,4 +1,9 @@
-import TreeFlatBase
+module
+
+public import TreeFlatBase
+
+@[expose] public section
+
 
 /-! A16. Keep the true strip width in the last two lines of the
 deletion inequality. A single square is the only negative term after

@@ -1,4 +1,9 @@
-import SharpDualEdge
+module
+
+public import SharpDualEdge
+
+@[expose] public section
+
 
 /-! P07. The positive endpoint tail forces a lower bound for
 the width mass above b. -/
@@ -16,7 +21,6 @@ lemma initial_split {g : I → ℝ} (hg : Integrable g volume) {x y : I} (hx : x
     (∫ i in Iio y, g i) = (∫ i in Iio x, g i) + ∫ i in Ioo x y, g i := by
   have he : Iio y =ᵐ[volume] Iio x ∪ Ioo x y := by
     filter_upwards [volume.ae_ne x] with z hz
-    apply propext
     exact ⟨fun h => hz.lt_or_gt.imp id (fun e => ⟨e,h⟩),
       fun h => h.elim (fun l => lt_of_lt_of_le l hx) (fun u => u.2)⟩
   have hd : Disjoint (Iio x) (Ioo x y) := disjoint_left.mpr fun _ l r => r.1.not_gt l

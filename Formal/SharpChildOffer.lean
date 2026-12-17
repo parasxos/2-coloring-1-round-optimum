@@ -1,5 +1,10 @@
-import SharpChildCombined
-import TreeWeightedPairData
+module
+
+public import SharpChildCombined
+public import TreeWeightedPairData
+
+@[expose] public section
+
 
 /-! W13. Keep the exterior price of the actual outgoing interval.
 Filling only its complement costs at most the low width integral. -/

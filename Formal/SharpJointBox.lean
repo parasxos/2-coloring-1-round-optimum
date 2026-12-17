@@ -1,4 +1,9 @@
-import SharpCoverage
+module
+
+public import SharpCoverage
+
+@[expose] public section
+
 
 /-! W16. Original orientation. The top correction uses the amended
 displacement estimate R3. We can drop the separate nonnegative

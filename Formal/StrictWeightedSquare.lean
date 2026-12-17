@@ -1,4 +1,9 @@
-import StrictWeightedAction
+module
+
+public import StrictWeightedAction
+
+@[expose] public section
+
 
 /-! W07. The double intersection contributes a constant correction. -/
 open Set MeasureTheory Filter

@@ -1,5 +1,10 @@
-import StrictHingeEuler
-import SharpSupportWide
+module
+
+public import StrictHingeEuler
+public import SharpSupportWide
+
+@[expose] public section
+
 
 /-! W05. Assembly of the full initial interval and the exact directed interface. -/
 open Set MeasureTheory Filter

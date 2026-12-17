@@ -1,4 +1,9 @@
-import StrictEulerBill
+module
+
+public import StrictEulerBill
+
+@[expose] public section
+
 
 /-! R10. Integrate the actual exterior charges of the parent at the first unvisited layer. -/
 open Set MeasureTheory Filter

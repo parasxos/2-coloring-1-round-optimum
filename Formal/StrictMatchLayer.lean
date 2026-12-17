@@ -1,5 +1,10 @@
-import StrictMatchTop
-import TreeStripExtension
+module
+
+public import StrictMatchTop
+public import TreeStripExtension
+
+@[expose] public section
+
 
 /-! K07. Describing the enlarged prefix prior to the width comparison. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import StrictReachPrice
+module
+
+public import StrictReachPrice
+
+@[expose] public section
+
 
 /-! W13. Every active outgoing interval from the low side exceeds the projection depth. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import TreeLargeMany
+module
+
+public import TreeLargeMany
+
+@[expose] public section
+
 
 /-! A13. The full-row obstruction uses the smaller factor β in the
 final estimate, so only S > h(D-h) is needed. -/

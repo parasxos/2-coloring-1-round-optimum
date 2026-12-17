@@ -1,6 +1,11 @@
-import SharpWeightedUpper
-import StrictWeightedRemove
-import StrictWeightedScore
+module
+
+public import SharpWeightedUpper
+public import StrictWeightedRemove
+public import StrictWeightedScore
+
+@[expose] public section
+
 
 /-! W07 to W08. The reward on the deleted interval has exactly the
 same excess polynomial as the one derived from the strip count. -/

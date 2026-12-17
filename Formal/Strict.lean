@@ -1,6 +1,11 @@
-import StrictPair
-import StrictCount
-import Bridge
+module
+
+public import StrictPair
+public import StrictCount
+public import Bridge
+
+@[expose] public section
+
 
 /-!
 A strict unrestricted lower bound. We compare k pairs of shells in a table

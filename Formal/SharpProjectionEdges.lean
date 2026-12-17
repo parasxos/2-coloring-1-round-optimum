@@ -1,4 +1,9 @@
-import SharpProjectionSign
+module
+
+public import SharpProjectionSign
+
+@[expose] public section
+
 
 /-! P04. Both projection lengths are kept separate. The trace
 length upperCut may be smaller than the first plateau rank plateauCut. -/

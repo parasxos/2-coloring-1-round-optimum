@@ -1,4 +1,9 @@
-import SharpChildProject
+module
+
+public import SharpChildProject
+
+@[expose] public section
+
 
 /-! W10 and W13. The upper correction and the shell comparison
 control the displacement even if the two cuts occur in reverse order. -/

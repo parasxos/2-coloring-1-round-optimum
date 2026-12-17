@@ -1,6 +1,11 @@
-import StrictLowRow
-import SharpHessian
-import TreeKernelMix
+module
+
+public import StrictLowRow
+public import SharpHessian
+public import TreeKernelMix
+
+@[expose] public section
+
 
 /-! No endpoint limit is needed in the low square. The actual
 two-position kernel depends on the first marked rank only. -/

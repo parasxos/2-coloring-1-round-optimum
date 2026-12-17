@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 /- Excerpts from Distributed2Coloring/{Definitions,MainResults}.lean
 Copyright (c) 2026 Jukka Suomela. MIT license, see LICENSE-Suomela. -/
 namespace Distributed2Coloring

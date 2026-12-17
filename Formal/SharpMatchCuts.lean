@@ -1,4 +1,9 @@
-import SharpMatchFlat
+module
+
+public import SharpMatchFlat
+
+@[expose] public section
+
 
 /-! K01. Recover the order of the actual cuts and the full zero interval
 from the flat interval common to both orientations. -/

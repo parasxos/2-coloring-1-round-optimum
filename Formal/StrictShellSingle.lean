@@ -1,5 +1,10 @@
-import StrictShellReady
-import TreeSplitTail
+module
+
+public import StrictShellReady
+public import TreeSplitTail
+
+@[expose] public section
+
 
 /-! A07. The joined marker sees the full price of each unchanged low outgoing segment. -/
 open Set MeasureTheory Filter

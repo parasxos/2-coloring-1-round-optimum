@@ -1,4 +1,9 @@
-import TreeChildExterior
+module
+
+public import TreeChildExterior
+
+@[expose] public section
+
 
 /-! W02 and W03. The two missing borders price all incoming and
 outgoing sections, without taking a limit at a boundary point. -/

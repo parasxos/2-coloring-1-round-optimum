@@ -1,5 +1,10 @@
-import SharpReflect
-import TreeVariation
+module
+
+public import SharpReflect
+public import TreeVariation
+
+@[expose] public section
+
 
 /-!
 C10. Coupling of two overlapping windows for the reflected rule.
@@ -144,7 +149,6 @@ theorem marked_both (a : Onset τ f) (hs : (s:ℝ) = 1-τ)
     p1.quasiMeasurePreserving.tendsto_ae.eventually (Measure.ae_ne volume t),
     p3.quasiMeasurePreserving.tendsto_ae.eventually (Measure.ae_ne volume q)]
     with p h1 h2 h1' h2' hx hj
-  apply propext
   exact and_congr
     (couple_first (i := p.2.1) (j := p.2.2.1) ht hq rfl rfl hx h1 h1')
     (couple_second (x := p.1) (i := p.2.1) (t := t) (y := p.2.2.2) hq rfl hj h2 h2')
@@ -164,7 +168,7 @@ theorem reflected_product_zero (a : Onset τ f) (hs : (s:ℝ) = 1-τ)
     (left_projection.comp mp).quasiMeasurePreserving.tendsto_ae.eventually
       (last_product_zero a.alt a.response)] with p he h1 h2
   intro hi h
-  have hh : markQuad s t q p ∈ both (event f) := Eq.mp he h
+  have hh : markQuad s t q p ∈ both (event f) := he.mp h
   rcases hi with h|h
   · have h' : (reflectLow s p.1:ℝ) < 1-τ := by
       rw [← hs]

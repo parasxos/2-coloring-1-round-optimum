@@ -1,5 +1,10 @@
-import TreeEulerLow
-import SharpEulerColumns
+module
+
+public import TreeEulerLow
+public import SharpEulerColumns
+
+@[expose] public section
+
 
 /-! R10. The integral of the cube correction is paid entirely on the
 low arm. The average defect on the other arm appears with one sign. -/

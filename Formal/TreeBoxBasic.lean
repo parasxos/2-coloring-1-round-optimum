@@ -1,4 +1,9 @@
-import TreeBox
+module
+
+public import TreeBox
+
+@[expose] public section
+
 
 namespace Colouring.Sharp
 

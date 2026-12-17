@@ -1,4 +1,9 @@
-import SharpStep
+module
+
+public import SharpStep
+
+@[expose] public section
+
 
 /-! The final price shift and reset in alt-delta §4. The reset
 inequality is a named predicate so that the finite-variation input

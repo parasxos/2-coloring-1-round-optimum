@@ -1,4 +1,9 @@
-import SharpLiftHits
+module
+
+public import SharpLiftHits
+
+@[expose] public section
+
 
 /-! W12, W15 and W18. The strip widths change in proportion to
 the new strip length. The remaining terms are polynomial in the

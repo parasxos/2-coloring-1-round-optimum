@@ -1,4 +1,9 @@
-import SharpJointUnits
+module
+
+public import SharpJointUnits
+
+@[expose] public section
+
 
 /-! W15T, W16O and W16R. Apply the corrected displacement theorem to
 the original residual representative, before any deletion or reset. -/

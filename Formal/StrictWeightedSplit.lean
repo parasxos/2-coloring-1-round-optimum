@@ -1,5 +1,10 @@
-import StrictWeightedRaw
-import SharpSupportBlocks
+module
+
+public import StrictWeightedRaw
+public import SharpSupportBlocks
+
+@[expose] public section
+
 
 /-! W07. Split each pair by the two residual subintervals. -/
 open Set MeasureTheory Filter
@@ -21,7 +26,7 @@ lemma set_parts (hv:Bounded V) (hs:MeasurableSet T₁) (ht:MeasurableSet T₂)
   have he' : (S ×ˢ S)=ᵐ[volume] ((T₁∪T₂) ×ˢ (T₁∪T₂)) := by
     filter_upwards [measurePreserving_fst.quasiMeasurePreserving.ae he,
       measurePreserving_snd.quasiMeasurePreserving.ae he] with v hx hy
-    exact propext (and_congr (iff_of_eq hx) (iff_of_eq hy))
+    exact and_congr hx hy
   have hi (A:Set I) : Disjoint (A ×ˢ T₁) (A ×ˢ T₂) :=
     disjoint_left.mpr fun _ h h' => disjoint_left.mp hd h.2 h'.2
   have hj : Disjoint (T₁ ×ˢ (T₁∪T₂)) (T₂ ×ˢ (T₁∪T₂)) :=
@@ -47,7 +52,7 @@ include a c
 lemma breadth_split :
     breadth g l=ᵐ[volume] J g l ∪ Strip.band g := by
   filter_upwards [volume.ae_ne (lowerCut g)] with x hx
-  refine propext ⟨fun h => ?_,fun h => h.elim
+  refine ⟨fun h => ?_,fun h => h.elim
     (fun h => ⟨a.term.sel.orient.trans_lt h.1,h.2⟩) (fun h => ⟨h.1,h.2.trans (child_gap a c.blocks).1⟩)⟩
   rcases lt_or_gt_of_ne hx with hl|hl
   · exact .inr ⟨h.1,hl⟩

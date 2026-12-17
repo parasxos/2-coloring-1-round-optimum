@@ -1,7 +1,12 @@
-import SharpSpikeFinal
-import StrictStripeFinal
-import TreeSpikeFinal
-import EndpointReduction
+module
+
+public import SharpSpikeFinal
+public import StrictStripeFinal
+public import TreeSpikeFinal
+public import EndpointReduction
+
+@[expose] public section
+
 
 /-! A04 through A06. The two possible branches after the endpoint
 reduction, including all restrictions required for the uniform strip test. -/

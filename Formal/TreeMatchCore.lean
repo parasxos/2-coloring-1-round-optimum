@@ -1,5 +1,10 @@
-import TreeMatchLimit
-import SharpMatchIncrement
+module
+
+public import TreeMatchLimit
+public import SharpMatchIncrement
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

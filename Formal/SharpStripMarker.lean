@@ -1,5 +1,10 @@
-import StripReady
-import SharpStripWeights
+module
+
+public import StripReady
+public import SharpStripWeights
+
+@[expose] public section
+
 
 /-! A07. Charge the marker's intermediate action at the same time
 as the right action. The cutoff is integrated on its actual support. -/

@@ -1,6 +1,11 @@
-import LowTable
-import StrictTerminalFinal
-import TreeActive
+module
+
+public import LowTable
+public import StrictTerminalFinal
+public import TreeActive
+
+@[expose] public section
+
 
 /-! P12. Retain the original upper traces through the terminal
 replacement and use the simultaneous flat interval on that rule. -/

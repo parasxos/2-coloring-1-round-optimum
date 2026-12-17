@@ -1,5 +1,10 @@
-import TreeEulerResponse
-import StrictEulerSlack
+module
+
+public import TreeEulerResponse
+public import StrictEulerSlack
+
+@[expose] public section
+
 
 /-! W03. A false bit at an exterior residual rank in the initial interval
 forces the neighboring window to be true. The larger interface interval

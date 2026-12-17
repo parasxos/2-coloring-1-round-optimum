@@ -1,4 +1,9 @@
-import SharpSupportLow
+module
+
+public import SharpSupportLow
+
+@[expose] public section
+
 
 /-! W04. A second shortProbe of length h pays the original trace
 charge, including when a band section is positive. -/

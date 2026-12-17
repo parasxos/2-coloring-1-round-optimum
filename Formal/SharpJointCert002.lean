@@ -1,4 +1,9 @@
-import SharpJointBox
+module
+
+public import SharpJointBox
+
+@[expose] public section
+
 
 /-! W16. The kernel checks 19 leaves in this closed box. -/
 namespace Colouring.Continuum.Residual.Localize.Joint

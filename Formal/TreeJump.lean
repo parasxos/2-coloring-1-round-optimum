@@ -1,4 +1,9 @@
-import TreeMass
+module
+
+public import TreeMass
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

@@ -1,4 +1,9 @@
-import LimitShell
+module
+
+public import LimitShell
+
+@[expose] public section
+
 
 open MeasureTheory Set Filter Topology
 open scoped unitInterval

@@ -1,4 +1,9 @@
-import SharpChildSide
+module
+
+public import SharpChildSide
+
+@[expose] public section
+
 
 /-! W10. Multiply the shell comparison retaining the two charges
 separately. The transposed upper test pays for part of the linear term. -/

@@ -1,5 +1,10 @@
-import StrictEulerData
-import TreeEulerColumn
+module
+
+public import StrictEulerData
+public import TreeEulerColumn
+
+@[expose] public section
+
 
 /-! R10. A trace for the high column charge. The residual incoming
 mass must reach the height whenever the residual bit is missing.

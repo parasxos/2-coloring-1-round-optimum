@@ -1,4 +1,9 @@
-import StrictEqualArea
+module
+
+public import StrictEqualArea
+
+@[expose] public section
+
 
 /-! E02. The full overflow is bounded by the product of the two areas.
 An atom at the clipping threshold has no effect on the estimate. -/

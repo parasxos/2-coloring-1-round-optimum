@@ -1,4 +1,9 @@
-import SharpStripLoss
+module
+
+public import SharpStripLoss
+
+@[expose] public section
+
 
 /-! A07. Apply the first exterior chord before discarding the
 distinction between row and column lengths. -/

@@ -1,4 +1,9 @@
-import StrictCrossFlat
+module
+
+public import StrictCrossFlat
+
+@[expose] public section
+
 
 /-! R07. A gap from the first price q survives without a lower bound on the height t−l. -/
 open Set MeasureTheory Filter

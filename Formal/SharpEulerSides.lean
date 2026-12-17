@@ -1,4 +1,9 @@
-import SharpEulerFaces
+module
+
+public import SharpEulerFaces
+
+@[expose] public section
+
 
 /-! R10. A high column with no outgoing band mass retains the
 integrated defect. A positive band mass instead uses response. -/

@@ -1,4 +1,9 @@
-import SharpWeightedDelete
+module
+
+public import SharpWeightedDelete
+
+@[expose] public section
+
 
 /-! W08. Two supporting inequalities. The parameter μ accounts for an
 additional linear charge on the width opposite the chosen arm. -/

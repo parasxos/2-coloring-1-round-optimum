@@ -1,6 +1,11 @@
-import StrictLiftBonus
-import TreeSegmentMixed
-import TreeSegmentHH
+module
+
+public import StrictLiftBonus
+public import TreeSegmentMixed
+public import TreeSegmentHH
+
+@[expose] public section
+
 
 /-! W11–W18. Exact terminal actions before and after the projection pins. -/
 open Set MeasureTheory Filter

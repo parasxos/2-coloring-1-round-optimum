@@ -1,4 +1,9 @@
-import StrictWeightedCells
+module
+
+public import StrictWeightedCells
+
+@[expose] public section
+
 
 /-! W07. The exact aggregate charge of the four possible pairs. -/
 open Set MeasureTheory Filter

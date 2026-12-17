@@ -1,4 +1,9 @@
-import StrictLiftPartition
+module
+
+public import StrictLiftPartition
+
+@[expose] public section
+
 
 /-! W11–W18. The low class pays an exact polynomial for every density. -/
 open Set MeasureTheory Filter

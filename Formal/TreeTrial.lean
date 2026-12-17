@@ -1,4 +1,9 @@
-import TreeHinge
+module
+
+public import TreeHinge
+
+@[expose] public section
+
 
 /-!
 Four-block transfer of reports/joint-ref-first.md §S7. Put H at the bottom
@@ -12,20 +17,20 @@ open scoped unitInterval
 noncomputable section
 namespace Colouring.Tree
 
-private def group₂ {α : Type} (x : I × I × α) : (I × I) × α := ((x.1,x.2.1),x.2.2)
+def group₂ {α : Type} (x : I × I × α) : (I × I) × α := ((x.1,x.2.1),x.2.2)
 private lemma group₂_pres {α : Type} [MeasureSpace α] [SFinite (volume : Measure α)] :
     MeasurePreserving (group₂ (α := α)) volume volume :=
   MeasurePreserving.symm MeasurableEquiv.prodAssoc volume_preserving_prodAssoc
 
-private def group₃ (x : Quad) : Triple × I := (left x,x.2.2.2)
+def group₃ (x : Quad) : Triple × I := (left x,x.2.2.2)
 private lemma group₃_pres : MeasurePreserving group₃ volume volume := by
   have a : MeasurePreserving (fun x : Quad => (x.2.2.2,left x)) volume volume := rot_pres
   have b : MeasurePreserving (Prod.swap : I × Triple → Triple × I) volume volume :=
     Measure.measurePreserving_swap
   exact b.comp a
 
-private def p₂ {α : Type} (A : Pairs) (S : Set α) := group₂ ⁻¹' (A ×ˢ S)
-private def p₃ (F : Event) (S : Set I) := group₃ ⁻¹' (F ×ˢ S)
+def p₂ {α : Type} (A : Pairs) (S : Set α) := group₂ ⁻¹' (A ×ˢ S)
+def p₃ (F : Event) (S : Set I) := group₃ ⁻¹' (F ×ˢ S)
 
 private lemma p₂_meas {α : Type} [MeasureSpace α] [SFinite (volume : Measure α)]
     {A : Pairs} {S : Set α} (ha : MeasurableSet A) (hs : MeasurableSet S) :
@@ -116,7 +121,7 @@ lemma both_eq : both T.rule =
   have h₃ : ∀ x, x ∈ T.H → x ∈ T.Y := fun _ h => T.hY h
   simp only [both, rule, p₂, p₃, group₂, group₃, selected, left, mem_prod, mem_inter_iff,
     mem_preimage, mem_union, X, Q, L, mem_sdiff, mem_compl_iff, mem_univ]
-  grind
+  by_cases hz : z ∈ T.H <;> grind
 
 lemma count_J : J T.rule =
     T.y*(1-(T.y:ℝ))*(1-(T.s:ℝ))*T.s + (T.s:ℝ)^2*((T.y:ℝ)-T.s)^2 +

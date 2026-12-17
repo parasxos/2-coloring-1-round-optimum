@@ -1,6 +1,11 @@
-import StrictCutJoin
-import StrictReverseBudget
-import TreeCutFinal
+module
+
+public import StrictCutJoin
+public import StrictReverseBudget
+public import TreeCutFinal
+
+@[expose] public section
+
 
 /-!
 E07 and P02. Exclude both common cut budgets. In particular every

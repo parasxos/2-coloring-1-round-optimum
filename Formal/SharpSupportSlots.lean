@@ -1,4 +1,9 @@
-import SharpSupportDirections
+module
+
+public import SharpSupportDirections
+
+@[expose] public section
+
 
 /-! W03. Integrating a centered direction in each exterior slot. -/
 open Set MeasureTheory Filter

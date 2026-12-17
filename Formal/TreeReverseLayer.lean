@@ -1,5 +1,10 @@
-import StrictBudget
-import StrictPlateau
+module
+
+public import StrictBudget
+public import StrictPlateau
+
+@[expose] public section
+
 
 /-! P01. Restricting the inverse area to the central interval clips
 the original width at the central length. The initial interval can

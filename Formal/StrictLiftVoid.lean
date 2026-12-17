@@ -1,4 +1,9 @@
-import StrictLiftLow
+module
+
+public import StrictLiftLow
+
+@[expose] public section
+
 
 /-! W11–W18. The one-rank errors tend to zero on every sequence approaching the top. -/
 open Set MeasureTheory Filter

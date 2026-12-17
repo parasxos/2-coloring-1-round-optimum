@@ -1,4 +1,9 @@
-import SharpSupportSlots
+module
+
+public import SharpSupportSlots
+
+@[expose] public section
+
 
 /-! W03. The exact quadratic coefficient for any bounded centered
 direction at an optimal parent. -/

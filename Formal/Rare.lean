@@ -1,4 +1,9 @@
-import TreeNovel
+module
+
+public import TreeNovel
+
+@[expose] public section
+
 
 /-! A rank of zero ordinary measure is marked. It acts only at
 the center. The first-order trial has no adjacent ones involving it. -/

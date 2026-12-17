@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! P16. Two supporting planes for the reciprocal product replace
 the interval tests in joint_low_hessian.py. Their contact coordinates

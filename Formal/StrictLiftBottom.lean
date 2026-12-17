@@ -1,4 +1,9 @@
-import StrictLiftState
+module
+
+public import StrictLiftState
+
+@[expose] public section
+
 
 /-! W11–W18. An initial endpoint kills both separated and exterior terms in a low ordered pair. -/
 open Set MeasureTheory Filter

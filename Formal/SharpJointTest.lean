@@ -1,5 +1,10 @@
-import SharpJointTrial
-import SharpLiftHits
+module
+
+public import SharpJointTrial
+public import SharpLiftHits
+
+@[expose] public section
+
 
 /-! W16. The two positive mixed coefficients are stated on the
 normalized child. The parent comparison is in the original coordinates. -/

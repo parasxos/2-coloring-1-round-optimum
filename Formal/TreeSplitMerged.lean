@@ -1,4 +1,9 @@
-import TreeSplitRejoin
+module
+
+public import TreeSplitRejoin
+
+@[expose] public section
+
 
 /-! A09. The merged rule has all the local identities of one block.
 Consequently the original cut between the two optimal strips was at

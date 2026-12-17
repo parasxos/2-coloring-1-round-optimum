@@ -1,4 +1,9 @@
-import SharpChildShift
+module
+
+public import SharpChildShift
+
+@[expose] public section
+
 
 /-! W10 and W13. The upper test is monotone in the substitution.
 For the second test, the slope of a chord decreases with either

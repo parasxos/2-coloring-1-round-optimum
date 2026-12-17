@@ -1,6 +1,11 @@
-import SharpStripMass
-import SharpStripHigh
-import TreeTerminalTie
+module
+
+public import SharpStripMass
+public import SharpStripHigh
+public import TreeTerminalTie
+
+@[expose] public section
+
 
 /-! A07. At an unchanged high pair, the excess of the incoming
 degree above the entire high interval is paid by the upper trace.

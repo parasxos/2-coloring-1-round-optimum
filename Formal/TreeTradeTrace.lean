@@ -1,4 +1,9 @@
-import TreeTerminalEdge
+module
+
+public import TreeTerminalEdge
+
+@[expose] public section
+
 
 open MeasureTheory
 open scoped unitInterval

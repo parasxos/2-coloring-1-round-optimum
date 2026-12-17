@@ -1,4 +1,9 @@
-import StrictStripeExcess
+module
+
+public import StrictStripeExcess
+
+@[expose] public section
+
 
 /-! A03. Use the actual initial interval for the low comparison.
 The outgoing comparison set is selected by a measurable price test. -/

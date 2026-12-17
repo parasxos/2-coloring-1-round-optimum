@@ -1,5 +1,10 @@
-import StrictLiftPrepare
-import TreeGiftPlain
+module
+
+public import StrictLiftPrepare
+public import TreeGiftPlain
+
+@[expose] public section
+
 
 /-! W11–W18. Integrate the two placements with one endpoint in the initial interval. -/
 open Set MeasureTheory Filter

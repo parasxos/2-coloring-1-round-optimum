@@ -1,4 +1,9 @@
-import TreeEulerColumn
+module
+
+public import TreeEulerColumn
+
+@[expose] public section
+
 
 /-! R10. A positive band section pays the incoming interface at the
 actual parent price. -/

@@ -1,4 +1,9 @@
-import TreeChildBackBill
+module
+
+public import TreeChildBackBill
+
+@[expose] public section
+
 
 /-! W03. The two middle positions pay the two independent trace
 lengths. Off the residual the degree table is deterministic. -/
@@ -62,7 +67,6 @@ lemma middle_strip :
   rw [show (l:ℝ)=1-(σ l:ℝ) by simp,← ResetData.length]
   apply measureReal_congr
   filter_upwards [hv,zone g l] with z hz ht
-  apply propext
   rcases ht with h|h|h|h
   · exact iff_of_false (hz.last (a.sel.orient.trans_lt (a.order.trans hy.1)) h)
       (h.trans_le (a.sel.orient.trans a.order.le)).not_gt
@@ -86,7 +90,6 @@ lemma middle_cross :
     rw [← ResetData.length]
     apply measureReal_congr
     filter_upwards [hv,volume.ae_ne (lowerCut g),volume.ae_ne w] with z hz hq hw
-    apply propext
     rcases lt_or_gt_of_ne hq with h|h
     · exact iff_of_false (hz.stop h (a.order.trans hx.1))
         (h.trans (a.order.trans a.last)).not_gt
@@ -98,7 +101,6 @@ lemma middle_cross :
   rw [show t g=(small g:ℝ) from rfl,← ResetData.length]
   apply measureReal_congr
   filter_upwards [hi,volume.ae_ne (small g)] with z hz ht
-  apply propext
   rcases lt_or_gt_of_ne ht with h|h
   · exact iff_of_false (hz.last (a.sel.orient.trans_lt hy.1) h) h.not_gt
   exact iff_of_true (hz.early hx.1 hy h) h

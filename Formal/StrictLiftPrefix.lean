@@ -1,4 +1,9 @@
-import StrictLiftPrimitive
+module
+
+public import StrictLiftPrimitive
+
+@[expose] public section
+
 
 /-! W11–W18. The full strip contribution at arbitrary signed density constant on the prefix. -/
 open Set MeasureTheory Filter
@@ -57,7 +62,7 @@ theorem prefix_total (U:ℝ) :
   have hm : mass v (tailSet g 1)=mass v (core g) := by
     apply setIntegral_congr_set
     filter_upwards [volume.ae_ne (1:I)] with x hx
-    exact propext ⟨And.left,fun h=>⟨h,lt_of_le_of_ne x.2.2 hx⟩⟩
+    exact ⟨And.left,fun h=>⟨h,lt_of_le_of_ne x.2.2 hx⟩⟩
   dsimp only at hu
   rw [actual hv c.blocks.meas,hm,hx,gain,alone c.blocks.meas,both_hits hv c.blocks.meas] at hu
   unfold z

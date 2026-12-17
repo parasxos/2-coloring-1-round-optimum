@@ -1,5 +1,10 @@
-import ZeroTrial
-import ZeroOverflow
+module
+
+public import ZeroTrial
+public import ZeroOverflow
+
+@[expose] public section
+
 
 open MeasureTheory Set Filter
 open scoped unitInterval
@@ -66,7 +71,6 @@ lemma test_size (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 f)
     (measurableSet_lt measurable_const (upperTrace_mono ha).measurable.subtype_val)
   have he : test f =ᵐ[volume] (Ioi q ∪ W) := by
     filter_upwards [weight_bounds hf ha h,volume.ae_ne q] with i hi hn
-    apply propext
     change wL f i < t ↔ q < i ∨ (i < q ∧ 1-t < (upperTrace f i:ℝ))
     rcases lt_or_gt_of_ne hn with hl|hu
     · rw [hi.2 hl,or_iff_right hl.not_gt,and_iff_right hl]

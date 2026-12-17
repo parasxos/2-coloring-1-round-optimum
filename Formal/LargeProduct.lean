@@ -1,4 +1,9 @@
-import LargeTotals
+module
+
+public import LargeTotals
+
+@[expose] public section
+
 
 /-! A12. Factor the two adjacent and the two exterior product positions
 in the slice of the collision integral. -/

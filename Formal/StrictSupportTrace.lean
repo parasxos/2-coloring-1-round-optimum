@@ -1,4 +1,9 @@
-import StrictSupportContact
+module
+
+public import StrictSupportContact
+
+@[expose] public section
+
 
 /-! W02. Integrate the occupied part of each arm to derive the support obstructions. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import Colouring.Quad
+module
+
+public import Colouring.Quad
+
+@[expose] public section
+
 
 namespace Colouring
 noncomputable section

@@ -1,4 +1,9 @@
-import SharpLargeFinal
+module
+
+public import SharpLargeFinal
+
+@[expose] public section
+
 
 /-! A12. Initial-shell arithmetic on the two full projections. -/
 open Set MeasureTheory Filter

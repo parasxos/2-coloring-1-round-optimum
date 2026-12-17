@@ -1,5 +1,10 @@
-import TreeChildShell
-import SharpSupportDirections
+module
+
+public import TreeChildShell
+public import SharpSupportDirections
+
+@[expose] public section
+
 
 /-! W03. The variable density and its two disjoint supports. -/
 open Set MeasureTheory Filter
@@ -45,7 +50,8 @@ lemma Shift.onE : (∫ x in E₁ l w,F x)= -m := by
     by_cases h : F x=0
     · simp [Set.indicator,h]
     exact (indicator_of_mem (show x∈H g l r ∪ E₁ l w from b.supp x h) _).symm
-  rw [setIntegral_union (disjoint_left.mpr fun _ h h' => h'.1.not_gt h.1.2)
+  rw [setIntegral_union (s := H g l r) (t := E₁ l w)
+    (disjoint_left.mpr fun _ h h' => h'.1.not_gt h.1.2)
     measurableSet_Ioo b.bd.int.integrableOn b.bd.int.integrableOn,b.total,b.mean] at he
   linarith only [he]
 

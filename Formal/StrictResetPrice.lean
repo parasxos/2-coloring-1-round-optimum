@@ -1,4 +1,9 @@
-import StrictResetPay
+module
+
+public import StrictResetPay
+
+@[expose] public section
+
 
 /-! A09. Exact comparison against a nearly full column of the
 reflected residual. A small excess incoming mass costs at most itself. -/

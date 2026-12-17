@@ -1,6 +1,11 @@
-import TreeKernelOuter
-import TreeKernelFold
-import Matched
+module
+
+public import TreeKernelOuter
+public import TreeKernelFold
+public import Matched
+
+@[expose] public section
+
 
 /-! Exact quadratic contraction of simultaneous endpoint deletion. -/
 

@@ -1,4 +1,9 @@
-import SharpReset
+module
+
+public import SharpReset
+
+@[expose] public section
+
 
 /-! The sign of the final margin whenever the two scalar trials
 hold. Support and the loss of the collapsed measure are kept as

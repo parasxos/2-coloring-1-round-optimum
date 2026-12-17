@@ -1,4 +1,9 @@
-import SharpCubicData
+module
+
+public import SharpCubicData
+
+@[expose] public section
+
 
 /-! R11. Concavity at fixed parent parameters and the coarse
 exclusion of small parent lengths. -/

@@ -1,4 +1,9 @@
-import SharpMatchBinary
+module
+
+public import SharpMatchBinary
+
+@[expose] public section
+
 
 /-! K03. One exact homogeneous increment for adjoining strips of
 the same length at the two ends of the retained interval. -/

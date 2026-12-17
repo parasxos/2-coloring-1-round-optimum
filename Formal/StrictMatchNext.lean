@@ -1,4 +1,9 @@
-import StrictMatchMargin
+module
+
+public import StrictMatchMargin
+
+@[expose] public section
+
 
 /-! K07. Extend the free weighted prefix up to the first point admitting a hit. -/
 open Set MeasureTheory Filter

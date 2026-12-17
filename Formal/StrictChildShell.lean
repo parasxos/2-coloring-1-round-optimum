@@ -1,4 +1,9 @@
-import StrictChildChord
+module
+
+public import StrictChildChord
+
+@[expose] public section
+
 
 /-!
 E05. A shell estimate retaining both discarded exterior penalties.

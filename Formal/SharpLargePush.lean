@@ -1,4 +1,9 @@
-import SharpLargeExtra
+module
+
+public import SharpLargeExtra
+
+@[expose] public section
+
 
 /-! A12 §6. Optimality of the trial forces equal neighboring widths,
 yielding a strictly longer prefix of the same kind. -/

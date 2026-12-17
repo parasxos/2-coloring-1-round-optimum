@@ -1,7 +1,12 @@
-import SharpMatchBlocks
-import StrictMatchInterval
-import LargeCut
-import LargeLimit
+module
+
+public import SharpMatchBlocks
+public import StrictMatchInterval
+public import LargeCut
+public import LargeLimit
+
+@[expose] public section
+
 
 /-! K07. Extend the last slab to a lower cutoff. The guarded inputs
 are fixed on every changed window. -/
@@ -26,7 +31,7 @@ lemma sel_sub (hd : cEdge g r ≤ d) (hr : d < w) : selected g d w ⊆ ringSet g
 
 lemma trial_single (hd : cEdge g r ≤ d) (hr : d < w) (h : Rule) :
     piece g (trial g h d w) w \ piece g (trial g h d w) d =ᵐ[volume] selected g d w := by
-  refine Eventually.of_forall fun v => propext ⟨fun h => ?_,fun hm => ?_⟩
+  refine Eventually.of_forall fun v => ⟨fun h => ?_,fun hm => ?_⟩
   · have he : v∈ringSet g d w := ⟨h.1.2,fun e => h.2 ⟨h.1.1,e⟩⟩
     exact (trial_eq he).mp h.1.1
   have he := sel_sub a hd hr hm
@@ -114,7 +119,6 @@ theorem trial_support (hd : cEdge g r ≤ d) (w : I) :
 omit a in
 lemma fresh_same (hd:d≤σ l) : piece g h d =ᵐ[volume] piece g g d := by
   filter_upwards [c.idle] with v hv
-  apply propext
   by_cases hm : v∈Large.cell g d
   · have hh : h v=g v := hv (.inl fun e =>
       e.2.2.elim (hm.1.2.trans_le hd).not_gt
@@ -129,7 +133,6 @@ lemma unchanged (hd:d≤σ l) : accrued g h r d=accrued g g r d := by
 lemma trial_unchanged (hd:d≤σ l) (w:I) : accrued g (trial g h d w) r d=accrued g g r d := by
   have he : piece g (trial g h d w) d =ᵐ[volume] piece g h d := by
     filter_upwards with v
-    apply propext
     by_cases hm : v∈Large.cell g d
     · have ht : trial g h d w v=h v := by
         simp [trial,show v∉ringSet g d w from fun e => e.2 hm]

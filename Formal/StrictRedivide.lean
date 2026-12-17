@@ -1,5 +1,10 @@
-import StrictIntervalFinal
-import LargeRaise
+module
+
+public import StrictIntervalFinal
+public import LargeRaise
+
+@[expose] public section
+
 
 /-! R11. A competing partition of any positive integer size built by successive exact shell replacements. -/
 open Set MeasureTheory Filter

@@ -1,5 +1,10 @@
-import StrictFlipInverse
-import SharpInversion
+module
+
+public import StrictFlipInverse
+public import SharpInversion
+
+@[expose] public section
+
 /-!
 The degree sections used by Z02 are the one-sided traces of the threshold.
 At individual atoms the two inclusions leave the boundary unspecified.
@@ -56,7 +61,7 @@ theorem le_of_outDeg_zero (ha : Alternating f) {i y : I} (h : (outDeg f (i,y):�
 theorem inBand_one (ha : Alternating f) (s : I) : inBand f 1 s = lowerTrace f s := by
   have eq : {l : I | (inDeg f (l,s):ℝ) = 1} =ᵐ[volume] Iic (lowerTrace f s) := by
     filter_upwards [volume.ae_ne (lowerTrace f s)] with l hl
-    exact propext ⟨fun h => le_lowerTrace_of_inDeg_one ha h,
+    exact ⟨fun h => le_lowerTrace_of_inDeg_one ha h,
       fun h => inDeg_one_of_lt ha (lt_of_le_of_ne h hl)⟩
   rw [inBand,measureReal_congr eq,measureReal_def,unitInterval.volume_Iic,
     ENNReal.toReal_ofReal (lowerTrace f s).2.1]
@@ -65,7 +70,7 @@ theorem outBand_zero (ha : Alternating f) (s : I) :
     outBand f 0 s = 1-(upperTrace f s:ℝ) := by
   have eq : {l : I | (outDeg f (s,l):ℝ) = 0} =ᵐ[volume] Ici (upperTrace f s) := by
     filter_upwards [volume.ae_ne (upperTrace f s)] with l hl
-    exact propext ⟨fun h => le_of_outDeg_zero ha h,
+    exact ⟨fun h => le_of_outDeg_zero ha h,
       fun h => after_zero_above ha (lt_of_le_of_ne h hl.symm) 0⟩
   rw [outBand,measureReal_congr eq,measureReal_def,unitInterval.volume_Ici,
     ENNReal.toReal_ofReal (sub_nonneg.mpr (upperTrace f s).2.2)]
@@ -84,7 +89,7 @@ theorem inverseD_ae (ha : Alternating f) :
   filter_upwards [Measure.ae_ae_of_ae_prod a] with i hi
   apply measureReal_congr
   filter_upwards [hi] with j hj
-  exact propext ⟨fun h => le_of_outDeg_zero ha h,
+  exact ⟨fun h => le_of_outDeg_zero ha h,
     fun h => after_zero_above ha (lt_of_le_of_ne h hj) 0⟩
 
 #print axioms inBand_one

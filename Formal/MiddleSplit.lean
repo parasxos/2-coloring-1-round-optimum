@@ -1,4 +1,9 @@
-import StrictPlateauSum
+module
+
+public import StrictPlateauSum
+
+@[expose] public section
+
 
 /-! P01. Split the core at an arbitrary rank and charge its two
 opposite heights against the two inverse integrals. -/

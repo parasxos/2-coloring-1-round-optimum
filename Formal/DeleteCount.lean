@@ -1,4 +1,9 @@
-import DeleteIntegrals
+module
+
+public import DeleteIntegrals
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

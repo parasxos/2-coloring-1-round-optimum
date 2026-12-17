@@ -1,5 +1,10 @@
-import TreeSplitValue
-import SharpKernelTransfer
+module
+
+public import TreeSplitValue
+public import SharpKernelTransfer
+
+@[expose] public section
+
 
 /-! A09. Exterior section charges with a bounded change of the law.
 Layer cake converts each integrated charge into a weighted low area. -/

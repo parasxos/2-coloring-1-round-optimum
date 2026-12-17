@@ -1,6 +1,11 @@
-import StrictCurves
-import Zero
-import SharpMiddleProduct
+module
+
+public import StrictCurves
+public import Zero
+public import SharpMiddleProduct
+
+@[expose] public section
+
 
 /-!
 Z05 and Z07. Coordinates on the central interval. For the two height

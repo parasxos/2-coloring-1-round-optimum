@@ -1,6 +1,11 @@
-import Zero
-import SharpOrdered
-import TreeUpper
+module
+
+public import Zero
+public import SharpOrdered
+public import TreeUpper
+
+@[expose] public section
+
 
 /-!
 Z06, the upper axes. Use the ordered all-incoming trial at regular

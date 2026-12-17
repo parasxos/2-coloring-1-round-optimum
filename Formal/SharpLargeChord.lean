@@ -1,4 +1,9 @@
-import StrictMatchingShell
+module
+
+public import StrictMatchingShell
+
+@[expose] public section
+
 
 /-! A12. Chords for the two local charges of joint-large-flat (4).
 The charge estimates and interpolation are homogeneous in the unit u. -/

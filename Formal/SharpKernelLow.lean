@@ -1,7 +1,12 @@
-import SharpHessian
-import TreeKernelCommon
-import StrictLowPin
-import LowProfile
+module
+
+public import SharpHessian
+public import TreeKernelCommon
+public import StrictLowPin
+public import LowProfile
+
+@[expose] public section
+
 
 /-! P15. A lower bound for all ordered pairs of low ranks. The
 outside product vanishes, and the two spectator lengths cost zero. -/
@@ -21,9 +26,9 @@ theorem ordered_K (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 f) :
     exact fun g hg => h.1 g hg.nullMeasurable
   have he := ordered_response hf ho (fun p => Ioi (upperTrace (flipOuter f) p.1))
     (fun p => Ioi (upperTrace f p.2))
-    (measurableSet_lt ((upperTrace_mono (flipOuter_alt ha)).measurable.comp
+    (measurableSet_lt (α := I) ((upperTrace_mono (flipOuter_alt ha)).measurable.comp
       measurable_fst.fst) measurable_snd)
-    (measurableSet_lt ((upperTrace_mono ha).measurable.comp measurable_fst.snd) measurable_snd)
+    (measurableSet_lt (α := I) ((upperTrace_mono ha).measurable.comp measurable_fst.snd) measurable_snd)
   filter_upwards [he] with p hp
   have h₁ : (∫ z in Ioi (upperTrace (flipOuter f) p.1), Tree.incoming (event f) (z,p.1)) = 0 :=
     setIntegral_eq_zero_of_forall_eq_zero (fun z hz => after_zero_above (flipOuter_alt ha) hz 0)

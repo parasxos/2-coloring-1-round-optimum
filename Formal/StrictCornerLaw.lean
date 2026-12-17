@@ -1,5 +1,10 @@
-import StrictCornerKernel
-import SharpHessianLaw
+module
+
+public import StrictCornerKernel
+public import SharpHessianLaw
+
+@[expose] public section
+
 
 /-! W09. Averaging against bounded densities entirely avoids the diagonal. -/
 open Set MeasureTheory Filter

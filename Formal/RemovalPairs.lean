@@ -1,5 +1,10 @@
-import Removal
-import SharpPairs
+module
+
+public import Removal
+public import SharpPairs
+
+@[expose] public section
+
 
 open MeasureTheory Set Filter
 open scoped unitInterval

@@ -1,4 +1,9 @@
-import TreeLargerCut
+module
+
+public import TreeLargerCut
+
+@[expose] public section
+
 
 /-! A04. Recover the whole high-child deficit at the larger cut, including
 the elementary estimate (6) and the numerical bound for the second box. -/

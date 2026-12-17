@@ -1,4 +1,9 @@
-import StrictAnchorOrder
+module
+
+public import StrictAnchorOrder
+
+@[expose] public section
+
 
 /-! W00. Integrate excess only over the interval between the two low cutoffs. -/
 open Set MeasureTheory Filter

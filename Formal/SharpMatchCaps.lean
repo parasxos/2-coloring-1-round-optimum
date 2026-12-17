@@ -1,4 +1,9 @@
-import SharpJointFinal
+module
+
+public import SharpJointFinal
+
+@[expose] public section
+
 
 /-! The two low-axis caps in unit ranks. -/
 open Set MeasureTheory Filter

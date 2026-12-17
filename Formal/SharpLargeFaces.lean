@@ -1,4 +1,9 @@
-import SharpLargeCost
+module
+
+public import SharpLargeCost
+
+@[expose] public section
+
 
 /-! A12. Exact face identities on the band and the residual square. -/
 open Set MeasureTheory Filter

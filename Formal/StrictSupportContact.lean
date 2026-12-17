@@ -1,4 +1,9 @@
-import StrictSupportCash
+module
+
+public import StrictSupportCash
+
+@[expose] public section
+
 
 /-! W02. At a filled residual cell, the actual outgoing price cancels against the sign of the preceding bit. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import TreeVariation
+module
+
+public import TreeVariation
+
+@[expose] public section
+
 
 /-!
 M07. The six-slot quadratic coefficient and its polarization. Directions

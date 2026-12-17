@@ -1,17 +1,22 @@
-import SharpCert00
-import SharpCert01
-import SharpCert02
-import SharpCert03
-import SharpCert04
-import SharpCert05
-import SharpCert06
-import SharpCert07
-import SharpCert08
-import SharpCert09
-import SharpCert10
-import SharpCert11
-import SharpCert12
-import SharpCert13
+module
+
+public import SharpCert00
+public import SharpCert01
+public import SharpCert02
+public import SharpCert03
+public import SharpCert04
+public import SharpCert05
+public import SharpCert06
+public import SharpCert07
+public import SharpCert08
+public import SharpCert09
+public import SharpCert10
+public import SharpCert11
+public import SharpCert12
+public import SharpCert13
+
+@[expose] public section
+
 
 /-! Combining the 415 proved subtrees covers the entire domain.
 Each child shares its midpoint boundary with its sibling. -/

@@ -1,4 +1,9 @@
-import TreeLowActions
+module
+
+public import TreeLowActions
+
+@[expose] public section
+
 
 /-! F04. Pair areas after collapse and insertion. The only remaining
 width error on the left lies on the extra interval. -/

@@ -1,4 +1,9 @@
-import TreeSpikeMargin
+module
+
+public import TreeSpikeMargin
+
+@[expose] public section
+
 
 /-! A06. On a column with a spike, an increase of the outgoing degree
 above the initial action would reach the excluded ordered pair. -/

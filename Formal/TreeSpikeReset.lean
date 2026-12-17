@@ -1,4 +1,9 @@
-import TreeSpikeData
+module
+
+public import TreeSpikeData
+
+@[expose] public section
+
 
 /-! A09. A reset preserves the two incident sections of the tested
 ordered pairs and the input to the omitted-cost comparison. -/

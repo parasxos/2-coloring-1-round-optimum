@@ -1,5 +1,10 @@
-import Moments
-import TreeContact
+module
+
+public import Moments
+public import TreeContact
+
+@[expose] public section
+
 
 /-!
 F09 and F10 of verification/review-v1/DAG.md. The transfer to the binary

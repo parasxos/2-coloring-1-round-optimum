@@ -1,5 +1,10 @@
-import StrictWeightedSections
-import StrictPairedSupport
+module
+
+public import StrictWeightedSections
+public import StrictPairedSupport
+
+@[expose] public section
+
 
 /-! W07. Restrict the actual unrestricted optimizer, preserving the optimum coefficient. -/
 open Set MeasureTheory Filter
@@ -30,7 +35,6 @@ theorem smaller_bound (d:Regime g h l) :
   have hr : MeasurableSet R := (event_meas a.flat.meas).inter (hs.prod (hs.prod hs))
   have he : (event h)ᶜ ∩ hcube S=ᵐ[volume] hcube S \ R := by
     filter_upwards [c.blocks.residual] with v hv
-    refine propext ?_
     change v ∈ (event h)ᶜ ∩ hcube S ↔ v ∈ hcube S ∧ v ∉ event g ∩ hcube S
     by_cases hw:v∈hcube S
     · simp [event,hw,hv hw.1.1.2 hw.2.1.1.2 hw.2.2.1.2]

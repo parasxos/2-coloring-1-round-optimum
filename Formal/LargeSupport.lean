@@ -1,4 +1,9 @@
-import LargeIntegral
+module
+
+public import LargeIntegral
+
+@[expose] public section
+
 
 /-! A12. At the matching length the price equals the interval mass.
 Apply the unrestricted optimum after one affine change of coordinates. -/

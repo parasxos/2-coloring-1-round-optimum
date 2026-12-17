@@ -1,5 +1,10 @@
-import StrictResetData
-import TreeKernelCommon
+module
+
+public import StrictResetData
+public import TreeKernelCommon
+
+@[expose] public section
+
 
 /-! A09. Translate the infinitesimal ordered-pair gain to payoffs
 for ordinary sets of incoming and outgoing actions. -/

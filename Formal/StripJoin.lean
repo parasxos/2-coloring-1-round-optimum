@@ -1,4 +1,9 @@
-import StripMerge
+module
+
+public import StripMerge
+
+@[expose] public section
+
 
 /-! A07. The positive gain of joining a marked singleton to the
 adjacent pure block. All statements are for arbitrary real widths. -/

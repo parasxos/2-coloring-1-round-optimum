@@ -1,4 +1,9 @@
-import TreeSplitJoint
+module
+
+public import TreeSplitJoint
+
+@[expose] public section
+
 
 /-! A09. Merging adjacent blocks changes just the two sections of
 the ordered pairs in the product of those blocks. Splitting there

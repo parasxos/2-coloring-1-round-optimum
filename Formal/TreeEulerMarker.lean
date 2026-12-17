@@ -1,4 +1,9 @@
-import TreeEulerClone
+module
+
+public import TreeEulerClone
+
+@[expose] public section
+
 
 /-! R10. Fubini gives a marked-pair formula without changing the rule. -/
 open Set MeasureTheory Filter

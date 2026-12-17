@@ -1,5 +1,10 @@
-import TreeWeightedPins
-import TreeWeightedSlack
+module
+
+public import TreeWeightedPins
+public import TreeWeightedSlack
+
+@[expose] public section
+
 
 /-! W06 and W15. Link the normalized action scores to the actual
 length-unit slack. The transported-law and strip derivatives, the

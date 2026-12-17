@@ -1,4 +1,9 @@
-import StrictLiftGift
+module
+
+public import StrictLiftGift
+
+@[expose] public section
+
 
 /-! W11–W18. Exact ordered adjacent cost against an initial endpoint. -/
 open Set MeasureTheory Filter

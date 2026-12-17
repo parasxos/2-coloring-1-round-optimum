@@ -1,4 +1,9 @@
-import SharpKernelBand
+module
+
+public import SharpKernelBand
+
+@[expose] public section
+
 
 /-! P16 and A05. Strict estimates at the two left limits and the
 actual set of columns where the reverse activity could occur. -/

@@ -1,4 +1,9 @@
-import StrictShellRows
+module
+
+public import StrictShellRows
+
+@[expose] public section
+
 
 /-! A07. Complete the estimates for the actual marker before taking limits. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import TreeReset
+module
+
+public import TreeReset
+
+@[expose] public section
+
 
 /-! F04. The added and removed words in the simultaneous reset belong
 to disjoint cylinders. Their mass difference is the exact gain factor. -/

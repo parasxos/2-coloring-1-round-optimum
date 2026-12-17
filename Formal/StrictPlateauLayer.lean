@@ -1,4 +1,9 @@
-import StrictPlateauMissing
+module
+
+public import StrictPlateauMissing
+
+@[expose] public section
+
 
 /-! Z07. Integrating the exceptional length in the right tail gives
 exactly the one-sided overflow from the bottom insertion problem. -/

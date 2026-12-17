@@ -1,5 +1,10 @@
-import SharpDyadicMul
-import SharpBad
+module
+
+public import SharpDyadicMul
+public import SharpBad
+
+@[expose] public section
+
 
 /-! Dyadic evaluation of the two trials and a single absorption.
 All constants, including the division by four in the gap, use

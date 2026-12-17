@@ -1,4 +1,9 @@
-import StrictResidualCorner
+module
+
+public import StrictResidualCorner
+
+@[expose] public section
+
 
 /-! R09. The unscaled stopping prefix and inequalities at its first residual shell. -/
 open Set MeasureTheory Filter

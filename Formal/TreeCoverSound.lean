@@ -1,7 +1,12 @@
-import SharpCoverage
-import SharpCheckerProof
-import TreeBoxProof
-import Classification
+module
+
+public import SharpCoverage
+public import SharpCheckerProof
+public import TreeBoxProof
+public import Classification
+
+@[expose] public section
+
 
 /-! A verified bisection certificate precludes every unrestricted bad
 contact. The partition argument works at real points, including

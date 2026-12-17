@@ -1,4 +1,9 @@
-import StrictLiftRates
+module
+
+public import StrictLiftRates
+
+@[expose] public section
+
 
 /-! W11–W18. Changes of total length and residual length. -/
 open Set MeasureTheory Filter
@@ -37,7 +42,7 @@ lemma total_rate (μ:ℝ) :
   have hq:=(child_gap a c.blocks).1
   have hh : high g=ᵐ[volume] J g l ∪ Ioi (σ l) := by
     filter_upwards [volume.ae_ne (σ l)] with x he
-    exact propext ⟨fun h=>he.lt_or_gt.imp (fun hx=>⟨h,hx⟩) id,
+    exact ⟨fun h=>he.lt_or_gt.imp (fun hx=>⟨h,hx⟩) id,
       fun h=>h.elim And.left (fun h=>hq.trans h)⟩
   have he : mass w (Ioi (σ l))=rate (1/u g) τ μ := by
     rw [mass,setIntegral_congr_ae measurableSet_Ioi (g:=fun _=>rate (1/u g) τ μ/(l:ℝ))

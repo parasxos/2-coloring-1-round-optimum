@@ -1,4 +1,9 @@
-import Colouring.Reward
+module
+
+public import Colouring.Reward
+
+@[expose] public section
+
 
 namespace Colouring
 open Finset

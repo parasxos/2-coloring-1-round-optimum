@@ -1,4 +1,9 @@
-import StrictFrame
+module
+
+public import StrictFrame
+
+@[expose] public section
+
 
 /-!
 Two separated shells cannot both be close to the extremal count.

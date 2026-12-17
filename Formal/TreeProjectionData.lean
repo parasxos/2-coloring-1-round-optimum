@@ -1,4 +1,9 @@
-import SharpProjectionData
+module
+
+public import SharpProjectionData
+
+@[expose] public section
+
 
 /-! Bounds at the two plateau projections and at the terminal cut. -/
 

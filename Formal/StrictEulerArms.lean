@@ -1,4 +1,9 @@
-import StrictEulerDual
+module
+
+public import StrictEulerDual
+
+@[expose] public section
+
 
 /-! R10. Both lower trace contacts by limits of unrestricted pair replacements on the parent. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import Ends
+module
+
+public import Ends
+
+@[expose] public section
+
 
 /-! P14. Use the actual endpoint pair table in all four placements.
 The two cut guards are consequences of the selected rule. -/

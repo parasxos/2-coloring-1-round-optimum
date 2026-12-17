@@ -1,4 +1,9 @@
-import TreeDisplacement
+module
+
+public import TreeDisplacement
+
+@[expose] public section
+
 
 /-! W15. The displacement loss uses the positive G contribution in the
 original order, but can discard it after reversal. -/

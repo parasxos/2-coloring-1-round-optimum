@@ -1,4 +1,9 @@
-import SharpLargeData
+module
+
+public import SharpLargeData
+
+@[expose] public section
+
 
 /-! A12. Exact baseline integral in original units on an arbitrary subinterval. -/
 open Set MeasureTheory Filter

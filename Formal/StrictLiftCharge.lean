@@ -1,4 +1,9 @@
-import StrictLiftAverage
+module
+
+public import StrictLiftAverage
+
+@[expose] public section
+
 
 /-! W11–W18. Subtract explicit price and total corrections from the six placements. -/
 open Set MeasureTheory Filter

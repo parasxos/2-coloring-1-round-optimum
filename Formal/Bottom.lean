@@ -1,4 +1,9 @@
-import Positive
+module
+
+public import Positive
+
+@[expose] public section
+
 
 open MeasureTheory Set Filter Topology
 open scoped unitInterval
@@ -20,7 +25,7 @@ lemma missing_le {f : Rule} (hf : Measurable f) (ha : Alternating f) {t b : I} (
   have he : Sharp.square t (fun x y => bits f (x,t,y)) = volume.real (S ∩ A) := by
     have h : volume.restrict S = (volume.restrict (Ioi t)).prod (volume.restrict (Ioi t)) :=
       (Measure.prod_restrict _ _).symm
-    rw [inter_comm, measureReal_def, ← Measure.restrict_apply hm, ← measureReal_def,
+    erw [inter_comm, measureReal_def, ← Measure.restrict_apply hm, ← measureReal_def,
       ← integral_indicator_one hm,h,integral_prod _ ((integrable_const 1).indicator hm)]
     rfl
   have hv : volume.real S = (1-(t:ℝ))^2 := by

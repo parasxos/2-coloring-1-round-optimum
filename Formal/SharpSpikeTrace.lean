@@ -1,6 +1,11 @@
-import SharpKernelLimit
-import StrictCrossing
-import StrictCubic
+module
+
+public import SharpKernelLimit
+public import StrictCrossing
+public import StrictCubic
+
+@[expose] public section
+
 
 /-! A05. Restrict the true column support by the location of the
 crossing. In the late case the low cubic vanishes identically. -/

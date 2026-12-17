@@ -1,4 +1,9 @@
-import SharpChildPlanes
+module
+
+public import SharpChildPlanes
+
+@[expose] public section
+
 
 /-! W11 and W12. When the two ordered limits agree and the upper
 correction vanishes, the cuts are strictly ordered and the external

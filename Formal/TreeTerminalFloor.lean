@@ -1,4 +1,9 @@
-import StrictTerminal
+module
+
+public import StrictTerminal
+
+@[expose] public section
+
 
 /-! A positive monotone section that is constant on the terminal
 class contains that whole class up to null sets. -/

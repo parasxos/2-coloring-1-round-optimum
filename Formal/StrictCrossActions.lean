@@ -1,4 +1,9 @@
-import StrictCrossSupport
+module
+
+public import StrictCrossSupport
+
+@[expose] public section
+
 
 /-! R07. The two complemented actions agree with the pure strip throughout the residual ring. -/
 open Set MeasureTheory Filter

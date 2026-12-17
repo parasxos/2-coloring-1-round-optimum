@@ -1,5 +1,10 @@
-import StrictWeightedProducts
-import StrictWeightedRaw
+module
+
+public import StrictWeightedProducts
+public import StrictWeightedRaw
+
+@[expose] public section
+
 
 /-! W07. Normalized reflected complement and exact incoming and outgoing degrees. -/
 open Set MeasureTheory Filter

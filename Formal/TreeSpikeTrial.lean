@@ -1,4 +1,9 @@
-import TreeSpikePin
+module
+
+public import TreeSpikePin
+
+@[expose] public section
+
 
 /-! A06. Maximize the outgoing response on the whole interval at a
 fixed incoming threshold. Contributions below the longer cut pay the
@@ -27,7 +32,7 @@ theorem ordered_spike (a : Selected g) : ∀ᵐ p : P,
     exact fun u hu => a.min.1 u hu.nullMeasurable
   have hm := (upperTrace_mono (flipOuter_alt a.alt)).measurable
   have ht := ordered_response a.meas ho (fun p => Ioi (v p.1)) S
-    (measurableSet_lt (hm.comp measurable_fst.fst) measurable_snd)
+    (measurableSet_lt (α := I) (hm.comp measurable_fst.fst) measurable_snd)
     (measurableSet_lt ((D_bd a.meas).meas.comp (show Measurable
       (fun p : P × I => (p.1.2,p.2)) by fun_prop))
       (hm.subtype_val.comp measurable_fst.fst))

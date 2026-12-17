@@ -1,4 +1,9 @@
-import StrictLiftOutside
+module
+
+public import StrictLiftOutside
+
+@[expose] public section
+
 
 /-! W11–W18. Complement the retained event and charge the external gate exactly. -/
 open Set MeasureTheory Filter

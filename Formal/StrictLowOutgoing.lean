@@ -1,4 +1,9 @@
-import StrictLowIncoming
+module
+
+public import StrictLowIncoming
+
+@[expose] public section
+
 
 /-! The terminal floor pins the outgoing charge on all active
 columns in the low strip. Exterior products vanish by the response. -/

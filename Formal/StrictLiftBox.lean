@@ -1,4 +1,9 @@
-import StrictLiftData
+module
+
+public import StrictLiftData
+
+@[expose] public section
+
 
 /-! W11–W18. Signed products and the two orders of the shared-pair integral. -/
 open Set MeasureTheory Filter

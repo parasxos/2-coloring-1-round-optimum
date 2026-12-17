@@ -1,4 +1,9 @@
-import StrictResponse
+module
+
+public import StrictResponse
+
+@[expose] public section
+
 open MeasureTheory Set
 open scoped unitInterval
 noncomputable section

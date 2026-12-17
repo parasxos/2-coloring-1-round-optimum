@@ -1,4 +1,9 @@
-import StrictLiftDeviation
+module
+
+public import StrictLiftDeviation
+
+@[expose] public section
+
 
 /-! W11–W18. A common two-sign estimate for an actual terminal class and its limiting substitute. -/
 open Set MeasureTheory Filter

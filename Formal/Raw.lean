@@ -1,5 +1,10 @@
-import Envelope
-import TreeDensity
+module
+
+public import Envelope
+public import TreeDensity
+
+@[expose] public section
+
 
 /-! S03 for an arbitrary finite seed measure. Normalization changes
 the price. The raw mean has degree three, with no fourth dummy rank. -/

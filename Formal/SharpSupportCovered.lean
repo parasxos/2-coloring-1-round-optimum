@@ -1,117 +1,122 @@
-import SharpSupportCert000
-import SharpSupportCert001
-import SharpSupportCert002
-import SharpSupportCert003
-import SharpSupportCert004
-import SharpSupportCert005
-import SharpSupportCert006
-import SharpSupportCert007
-import SharpSupportCert008
-import SharpSupportCert009
-import SharpSupportCert010
-import SharpSupportCert011
-import SharpSupportCert012
-import SharpSupportCert013
-import SharpSupportCert014
-import SharpSupportCert015
-import SharpSupportCert016
-import SharpSupportCert017
-import SharpSupportCert018
-import SharpSupportCert019
-import SharpSupportCert020
-import SharpSupportCert021
-import SharpSupportCert022
-import SharpSupportCert023
-import SharpSupportCert024
-import SharpSupportCert025
-import SharpSupportCert026
-import SharpSupportCert027
-import SharpSupportCert028
-import SharpSupportCert029
-import SharpSupportCert030
-import SharpSupportCert031
-import SharpSupportCert032
-import SharpSupportCert033
-import SharpSupportCert034
-import SharpSupportCert035
-import SharpSupportCert036
-import SharpSupportCert037
-import SharpSupportCert038
-import SharpSupportCert039
-import SharpSupportCert040
-import SharpSupportCert041
-import SharpSupportCert042
-import SharpSupportCert043
-import SharpSupportCert044
-import SharpSupportCert045
-import SharpSupportCert046
-import SharpSupportCert047
-import SharpSupportCert048
-import SharpSupportCert049
-import SharpSupportCert050
-import SharpSupportCert051
-import SharpSupportCert052
-import SharpSupportCert053
-import SharpSupportCert054
-import SharpSupportCert055
-import SharpSupportCert056
-import SharpSupportCert057
-import SharpSupportCert058
-import SharpSupportCert059
-import SharpSupportCert060
-import SharpSupportCert061
-import SharpSupportCert062
-import SharpSupportCert063
-import SharpSupportCert064
-import SharpSupportCert065
-import SharpSupportCert066
-import SharpSupportCert067
-import SharpSupportCert068
-import SharpSupportCert069
-import SharpSupportCert070
-import SharpSupportCert071
-import SharpSupportCert072
-import SharpSupportCert073
-import SharpSupportCert074
-import SharpSupportCert075
-import SharpSupportCert076
-import SharpSupportCert077
-import SharpSupportCert078
-import SharpSupportCert079
-import SharpSupportCert080
-import SharpSupportCert081
-import SharpSupportCert082
-import SharpSupportCert083
-import SharpSupportCert084
-import SharpSupportCert085
-import SharpSupportCert086
-import SharpSupportCert087
-import SharpSupportCert088
-import SharpSupportCert089
-import SharpSupportCert090
-import SharpSupportCert091
-import SharpSupportCert092
-import SharpSupportCert093
-import SharpSupportCert094
-import SharpSupportCert095
-import SharpSupportCert096
-import SharpSupportCert097
-import SharpSupportCert098
-import SharpSupportCert099
-import SharpSupportCert100
-import SharpSupportCert101
-import SharpSupportCert102
-import SharpSupportCert103
-import SharpSupportCert104
-import SharpSupportCert105
-import SharpSupportCert106
-import SharpSupportCert107
-import SharpSupportCert108
-import SharpSupportCert109
-import SharpSupportCert110
-import SharpSupportCert111
-import SharpSupportCert112
-import SharpSupportCert113
+module
+
+public import SharpSupportCert000
+public import SharpSupportCert001
+public import SharpSupportCert002
+public import SharpSupportCert003
+public import SharpSupportCert004
+public import SharpSupportCert005
+public import SharpSupportCert006
+public import SharpSupportCert007
+public import SharpSupportCert008
+public import SharpSupportCert009
+public import SharpSupportCert010
+public import SharpSupportCert011
+public import SharpSupportCert012
+public import SharpSupportCert013
+public import SharpSupportCert014
+public import SharpSupportCert015
+public import SharpSupportCert016
+public import SharpSupportCert017
+public import SharpSupportCert018
+public import SharpSupportCert019
+public import SharpSupportCert020
+public import SharpSupportCert021
+public import SharpSupportCert022
+public import SharpSupportCert023
+public import SharpSupportCert024
+public import SharpSupportCert025
+public import SharpSupportCert026
+public import SharpSupportCert027
+public import SharpSupportCert028
+public import SharpSupportCert029
+public import SharpSupportCert030
+public import SharpSupportCert031
+public import SharpSupportCert032
+public import SharpSupportCert033
+public import SharpSupportCert034
+public import SharpSupportCert035
+public import SharpSupportCert036
+public import SharpSupportCert037
+public import SharpSupportCert038
+public import SharpSupportCert039
+public import SharpSupportCert040
+public import SharpSupportCert041
+public import SharpSupportCert042
+public import SharpSupportCert043
+public import SharpSupportCert044
+public import SharpSupportCert045
+public import SharpSupportCert046
+public import SharpSupportCert047
+public import SharpSupportCert048
+public import SharpSupportCert049
+public import SharpSupportCert050
+public import SharpSupportCert051
+public import SharpSupportCert052
+public import SharpSupportCert053
+public import SharpSupportCert054
+public import SharpSupportCert055
+public import SharpSupportCert056
+public import SharpSupportCert057
+public import SharpSupportCert058
+public import SharpSupportCert059
+public import SharpSupportCert060
+public import SharpSupportCert061
+public import SharpSupportCert062
+public import SharpSupportCert063
+public import SharpSupportCert064
+public import SharpSupportCert065
+public import SharpSupportCert066
+public import SharpSupportCert067
+public import SharpSupportCert068
+public import SharpSupportCert069
+public import SharpSupportCert070
+public import SharpSupportCert071
+public import SharpSupportCert072
+public import SharpSupportCert073
+public import SharpSupportCert074
+public import SharpSupportCert075
+public import SharpSupportCert076
+public import SharpSupportCert077
+public import SharpSupportCert078
+public import SharpSupportCert079
+public import SharpSupportCert080
+public import SharpSupportCert081
+public import SharpSupportCert082
+public import SharpSupportCert083
+public import SharpSupportCert084
+public import SharpSupportCert085
+public import SharpSupportCert086
+public import SharpSupportCert087
+public import SharpSupportCert088
+public import SharpSupportCert089
+public import SharpSupportCert090
+public import SharpSupportCert091
+public import SharpSupportCert092
+public import SharpSupportCert093
+public import SharpSupportCert094
+public import SharpSupportCert095
+public import SharpSupportCert096
+public import SharpSupportCert097
+public import SharpSupportCert098
+public import SharpSupportCert099
+public import SharpSupportCert100
+public import SharpSupportCert101
+public import SharpSupportCert102
+public import SharpSupportCert103
+public import SharpSupportCert104
+public import SharpSupportCert105
+public import SharpSupportCert106
+public import SharpSupportCert107
+public import SharpSupportCert108
+public import SharpSupportCert109
+public import SharpSupportCert110
+public import SharpSupportCert111
+public import SharpSupportCert112
+public import SharpSupportCert113
+
+@[expose] public section
+
 
 /-! W02 and W04. The root box contains all stopping prefixes that survived R12. -/
 namespace Colouring.Continuum.Residual.Support

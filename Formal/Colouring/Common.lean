@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 namespace Colouring
 abbrev Rule (n : ℕ) := Fin n → Fin n → Fin n → Bool

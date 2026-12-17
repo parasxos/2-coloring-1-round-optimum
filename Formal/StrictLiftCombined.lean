@@ -1,4 +1,9 @@
-import StrictLiftJointSign
+module
+
+public import StrictLiftJointSign
+
+@[expose] public section
+
 
 /-! W11–W18. The sign and the original premium determine which child coefficient receives the additional price. -/
 open Set MeasureTheory Filter

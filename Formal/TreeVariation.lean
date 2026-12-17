@@ -1,4 +1,9 @@
-import TreeDensity
+module
+
+public import TreeDensity
+
+@[expose] public section
+
 
 /-!
 First and second variations along arbitrary bounded signed densities.

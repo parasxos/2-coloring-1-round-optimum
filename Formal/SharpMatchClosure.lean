@@ -1,4 +1,9 @@
-import SharpMatchNetUpper
+module
+
+public import SharpMatchNetUpper
+
+@[expose] public section
+
 
 /-! K10. A retained prefix with the active ordered test and the
 integrated complementary price is impossible at a small relative gap. -/

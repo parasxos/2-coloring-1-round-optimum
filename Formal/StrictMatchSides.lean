@@ -1,7 +1,12 @@
-import StrictMatchFresh
-import StrictMatchReach
-import TreeLargeComparison
-import SharpMatchSlab
+module
+
+public import StrictMatchFresh
+public import StrictMatchReach
+public import TreeLargeComparison
+public import SharpMatchSlab
+
+@[expose] public section
+
 
 /-! K07. Outside the trial interval all participating sections have fixed values. -/
 open Set MeasureTheory Filter

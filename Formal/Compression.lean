@@ -1,4 +1,9 @@
-import Colouring
+module
+
+public import Colouring
+
+@[expose] public section
+
 open MeasureTheory Set
 open scoped unitInterval
 noncomputable section

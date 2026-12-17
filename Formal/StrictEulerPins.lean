@@ -1,4 +1,9 @@
-import StrictResidualFinal
+module
+
+public import StrictResidualFinal
+
+@[expose] public section
+
 
 /-! R10. The low and high exterior truth table in each prefix representative. -/
 open Set MeasureTheory Filter

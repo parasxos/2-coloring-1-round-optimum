@@ -1,4 +1,9 @@
-import SharpWeightedEuler
+module
+
+public import SharpWeightedEuler
+
+@[expose] public section
+
 
 /-! W08. The deletion cost bounds the product of the two remaining
 widths. The stronger coefficient uses simultaneous control of Q and κ. -/

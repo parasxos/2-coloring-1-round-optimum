@@ -1,4 +1,9 @@
-import RawDensity
+module
+
+public import RawDensity
+
+@[expose] public section
+
 
 /-! Adding opposite perturbations cancels every odd-degree term.
 The quartic term vanishes by the exterior product exclusion. -/

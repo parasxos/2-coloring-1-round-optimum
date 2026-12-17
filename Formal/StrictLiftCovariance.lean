@@ -1,4 +1,9 @@
-import StrictLiftScale
+module
+
+public import StrictLiftScale
+
+@[expose] public section
+
 
 /-! W11–W18. Transfer both excess areas and probability laws to the reflected normalized child. -/
 open Set MeasureTheory Filter

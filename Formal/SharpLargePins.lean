@@ -1,6 +1,11 @@
-import SharpLargeData
-import SharpStripHigh
-import SharpStripIncoming
+module
+
+public import SharpLargeData
+public import SharpStripHigh
+public import SharpStripIncoming
+
+@[expose] public section
+
 
 /-! A12. Pins on the band, including one-sided traces at every
 height strictly above the edge. -/

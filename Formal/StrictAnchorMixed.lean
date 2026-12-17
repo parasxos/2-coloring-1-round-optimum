@@ -1,4 +1,9 @@
-import StrictAnchorLaw
+module
+
+public import StrictAnchorLaw
+
+@[expose] public section
+
 
 /-! W00. The initial probability law includes all positive crossings in the charge. -/
 open Set MeasureTheory Filter

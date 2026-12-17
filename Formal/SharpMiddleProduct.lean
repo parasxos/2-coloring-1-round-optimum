@@ -1,5 +1,10 @@
-import TreeMiddle
-import SharpReflect
+module
+
+public import TreeMiddle
+public import SharpReflect
+
+@[expose] public section
+
 
 /-!
 C13. The upper reflection exchanges subintervals of the actual unit

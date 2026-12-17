@@ -1,5 +1,10 @@
-import TreeTerminalTie
-import TreeTerminalRatio
+module
+
+public import TreeTerminalTie
+public import TreeTerminalRatio
+
+@[expose] public section
+
 
 /-! P10. A positive first deviation below the terminal length
 exceeds that length. It cannot occur in the short terminal branch. -/

@@ -1,4 +1,9 @@
-import TreeCollapseReduction
+module
+
+public import TreeCollapseReduction
+
+@[expose] public section
+
 
 /-! F03. Ordered trial with the original upper tail as incoming set
 and all profitable outgoing entries. This single joint trial covers
@@ -48,7 +53,7 @@ lemma all_trial (a : Onset τ f) :
   let U := fun p : I × I => Ioi (upperTrace (flipOuter f) p.1)
   let V := fun p : I × I => {z | Y f (p.2,z) < τ-wR f p.1}
   have hu : MeasurableSet {z : (I × I) × I | z.2 ∈ U z.1} :=
-    measurableSet_lt ((upperTrace_mono (flipOuter_alt a.alt)).measurable.comp
+    measurableSet_lt (α := I) ((upperTrace_mono (flipOuter_alt a.alt)).measurable.comp
       measurable_fst.fst) measurable_snd
   have hv : MeasurableSet {z : (I × I) × I | z.2 ∈ V z.1} :=
     measurableSet_lt ((byOut a.meas).meas.comp (measurable_fst.snd.prodMk measurable_snd))

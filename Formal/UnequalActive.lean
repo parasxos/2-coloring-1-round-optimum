@@ -1,4 +1,9 @@
-import UnequalCharges
+module
+
+public import UnequalCharges
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

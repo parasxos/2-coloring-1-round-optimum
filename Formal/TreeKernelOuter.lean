@@ -1,4 +1,9 @@
-import TreeKernelHigh
+module
+
+public import TreeKernelHigh
+
+@[expose] public section
+
 
 /-! The two crossing terminal events cover the free square: outside the
 right event the second free rank exceeds t, and the first one is below M. -/

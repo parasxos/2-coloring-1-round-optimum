@@ -1,4 +1,9 @@
-import StrictChildWindow
+module
+
+public import StrictChildWindow
+
+@[expose] public section
+
 
 /-! E05. The omitted triangle estimate for the actual unnormalized
 child at the unrestricted coefficient. Both orientations are available

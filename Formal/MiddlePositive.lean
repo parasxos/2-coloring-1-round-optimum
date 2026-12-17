@@ -1,5 +1,10 @@
-import MiddleSplit
-import SharpProjectionTail
+module
+
+public import MiddleSplit
+public import SharpProjectionTail
+
+@[expose] public section
+
 
 /-! A positive upper plateau cannot have a rank strictly inside
 the core at which both of the opposite tail widths vanish. -/

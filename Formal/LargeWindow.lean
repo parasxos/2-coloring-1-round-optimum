@@ -1,5 +1,10 @@
-import LargeIntegral
-import StrictShellDCT
+module
+
+public import LargeIntegral
+public import StrictShellDCT
+
+@[expose] public section
+
 
 /-! A12. Pass to the one-sided limit on increasing domains.
 Only convergence from below is needed. -/

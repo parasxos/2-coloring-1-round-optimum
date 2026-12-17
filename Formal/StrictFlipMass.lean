@@ -1,4 +1,9 @@
-import StrictFlip
+module
+
+public import StrictFlip
+
+@[expose] public section
+
 
 /-!
 Z02. Mean increase from switching the whole tie set. The endpoint
@@ -52,7 +57,6 @@ theorem flip_increase (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 f)
       (∫ s, inBand f 1 s * outBand f 0 s) + (∫ s, inBand f 0 s * outBand f 1 s) := by
   have e : {x | incident f x = 1} =ᵐ[volume] meeting f 1 0 ∪ meeting f 0 1 := by
     filter_upwards [endpoint_ties hf ha (minimal_best hf h)] with x hx
-    apply propext
     refine ⟨hx,?_⟩
     change ((_ = (1:ℝ) ∧ _ = (0:ℝ)) ∨ (_ = (0:ℝ) ∧ _ = (1:ℝ))) →
       (inDeg f (x.1,x.2.1):ℝ) + outDeg f x.2 = 1

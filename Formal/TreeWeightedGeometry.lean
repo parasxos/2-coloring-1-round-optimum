@@ -1,7 +1,12 @@
-import TreeWeightedLayer
-import TreeNullTop
-import TreeDisplacement
-import SharpProjectionEdges
+module
+
+public import TreeWeightedLayer
+public import TreeNullTop
+public import TreeDisplacement
+public import SharpProjectionEdges
+
+@[expose] public section
+
 
 /-! W15. Terminal hypotheses on the original weighted residual.
 All ranks and lengths here are in units of the residual interval.
@@ -35,8 +40,8 @@ lemma split_cut {F : I → ℝ} (hi : Integrable F volume) (v : I) :
     (∫ x, F x) = (∫ x in Iio v, F x) + ∫ x in Ioi v, F x := by
   have he : (Iio v)ᶜ =ᵐ[volume] Ioi v := by
     filter_upwards [volume.ae_ne v] with y hy
-    change (¬ y<v) = (v<y)
-    exact propext ⟨fun h => lt_of_le_of_ne (le_of_not_gt h) hy.symm,fun h => not_lt.mpr (le_of_lt h)⟩
+    change (¬ y<v) ↔ v<y
+    exact ⟨fun h => lt_of_le_of_ne (le_of_not_gt h) hy.symm,fun h => not_lt.mpr (le_of_lt h)⟩
   rw [← Measure.restrict_congr_set he,integral_add_compl measurableSet_Iio hi]
 
 lemma inverse_floor (h : ∀ᵐ z, z<c → upperTrace f z = lowerCut f) {x:I}
@@ -79,7 +84,6 @@ lemma inverse_dual {y : I} (hy : M<y) (hy' : y<1) :
   rw [← massIio M]
   apply measureReal_congr
   filter_upwards [h.short,h.full,volume.ae_ne M] with z hz hz' hn
-  apply propext
   refine ⟨fun he => ?_,fun he => (hz he).trans hy.le⟩
   rcases hn.lt_or_gt with h₀|h₀
   · exact h₀

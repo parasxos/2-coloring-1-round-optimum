@@ -1,4 +1,9 @@
-import SharpChildOffer
+module
+
+public import SharpChildOffer
+
+@[expose] public section
+
 
 /-! W13. At a fixed high second input, take the first input
 arbitrarily close to one. The two bounding rows can be taken

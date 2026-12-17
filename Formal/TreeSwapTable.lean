@@ -1,4 +1,9 @@
-import TreeSwapValid
+module
+
+public import TreeSwapValid
+
+@[expose] public section
+
 
 /-! R13 and W06. An ambient action table and the three changes from
 a representative in the last prefix strip. -/

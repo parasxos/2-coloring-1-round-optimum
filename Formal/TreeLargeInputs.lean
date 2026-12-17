@@ -1,4 +1,9 @@
-import StrictMatchingShell
+module
+
+public import StrictMatchingShell
+
+@[expose] public section
+
 
 /-! A13. All lengths here are measured in units of the remaining
 gap u. The area E is measured in units of u². -/

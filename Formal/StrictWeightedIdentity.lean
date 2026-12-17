@@ -1,6 +1,11 @@
-import StrictWeightedInside
-import StrictWeightedRect
-import StrictWeightedSquare
+module
+
+public import StrictWeightedInside
+public import StrictWeightedRect
+public import StrictWeightedSquare
+
+@[expose] public section
+
 
 /-! W07. Exact deletion identity on the retained cube. -/
 open Set MeasureTheory Filter

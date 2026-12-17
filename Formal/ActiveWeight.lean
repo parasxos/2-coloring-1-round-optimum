@@ -1,4 +1,9 @@
-import ActiveTriangle
+module
+
+public import ActiveTriangle
+
+@[expose] public section
+
 
 /-! E06. The integral of the missing triangle over the active strip
 is the weighted exterior triangle of the actual high child. -/

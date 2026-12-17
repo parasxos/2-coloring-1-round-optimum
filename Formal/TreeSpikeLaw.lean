@@ -1,4 +1,9 @@
-import TreeSpikeAverage
+module
+
+public import TreeSpikeAverage
+
+@[expose] public section
+
 
 /-! A06. The same row cost occurs twice in the low square and once
 against each initial rank. Its exact cancellation removes the additive

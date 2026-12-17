@@ -1,4 +1,9 @@
-import StrictLiftDue
+module
+
+public import StrictLiftDue
+
+@[expose] public section
+
 
 /-! W11–W18. Pass from the signed inequality to its discriminant, including singular coefficients. -/
 open Set MeasureTheory Filter

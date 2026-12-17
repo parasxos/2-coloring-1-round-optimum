@@ -1,5 +1,10 @@
-import StrictResetCap
-import TreeStripPin
+module
+
+public import StrictResetCap
+public import TreeStripPin
+
+@[expose] public section
+
 
 /-! A09. Incoming degree bounds below each of the two relevant
 trace levels. These bounds survive simultaneous replacements. -/

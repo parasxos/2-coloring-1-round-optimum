@@ -1,4 +1,9 @@
-import DiagonalFinal
+module
+
+public import DiagonalFinal
+
+@[expose] public section
+
 
 /-! A direct sum of squares for the complementary-child comparison,
 and a counterexample to extending universal support to negative prices. -/

@@ -1,6 +1,11 @@
-import UnequalLaw
-import StrictP2Zero
-import StrictEqualOverflow
+module
+
+public import UnequalLaw
+public import StrictP2Zero
+public import StrictEqualOverflow
+
+@[expose] public section
+
 
 /-!
 E06. Choose the crossing of the upper trace with reflection. Neither

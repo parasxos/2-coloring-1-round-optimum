@@ -1,4 +1,9 @@
-import Sharp
+module
+
+public import Sharp
+
+@[expose] public section
+
 
 /-!
 Sharp shell bound with raw Lebesgue integrals. These are the integrals

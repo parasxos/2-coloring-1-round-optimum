@@ -1,4 +1,9 @@
-import LargeWindow
+module
+
+public import LargeWindow
+
+@[expose] public section
+
 
 /-! A12. The trace is the left limit of actual directed scores
 with the exterior collisions included. -/

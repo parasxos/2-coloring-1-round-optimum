@@ -1,6 +1,11 @@
-import StrictFlipResult
-import Target
-import TreeNovel
+module
+
+public import StrictFlipResult
+public import Target
+public import TreeNovel
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

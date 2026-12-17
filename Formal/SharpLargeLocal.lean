@@ -1,5 +1,10 @@
-import SharpLargeFaces
-import SharpLargeChord
+module
+
+public import SharpLargeFaces
+public import SharpLargeChord
+
+@[expose] public section
+
 
 /-! A12. Pointwise estimates before integration in joint-large-flat (4).
 The charge for band centres is retained until the two faces are joined. -/

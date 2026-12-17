@@ -1,7 +1,12 @@
-import TreeTopAxis
-import TreeCharge
-import TreeArea
-import StrictBottomWeight
+module
+
+public import TreeTopAxis
+public import TreeCharge
+public import TreeArea
+public import StrictBottomWeight
+
+@[expose] public section
+
 
 /-!
 Z06. Nullity of the top plateau annihilates the center action. The

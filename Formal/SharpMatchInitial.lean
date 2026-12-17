@@ -1,6 +1,11 @@
-import StrictMatchFresh
-import TreeSegmentHighBits
-import TreeStripBase
+module
+
+public import StrictMatchFresh
+public import TreeSegmentHighBits
+public import TreeStripBase
+
+@[expose] public section
+
 
 /-! K07. A genuine first block of the normalized representative
 follows from its full terminal rectangle and the dual trace. -/

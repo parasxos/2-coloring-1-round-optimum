@@ -1,4 +1,9 @@
-import TreeSplitAdjust
+module
+
+public import TreeSplitAdjust
+
+@[expose] public section
+
 
 /-! A09. A density mark on the interval between the two low cuts.
 Its contribution to the combined section price is strictly negative

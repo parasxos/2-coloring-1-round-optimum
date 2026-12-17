@@ -1,7 +1,12 @@
-import SharpLargeLinear
-import SharpLargePush
-import LargeBoundary
-import TreeStripBase
+module
+
+public import SharpLargeLinear
+public import SharpLargePush
+public import LargeBoundary
+public import TreeStripBase
+
+@[expose] public section
+
 
 /-! A12 and A13. The pure extension has exactly the old objective
 under the unrestricted input law. Its repeated application rules out

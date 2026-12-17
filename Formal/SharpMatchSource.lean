@@ -1,5 +1,10 @@
-import SharpMatchNet
-import StrictMatchSource
+module
+
+public import SharpMatchNet
+public import StrictMatchSource
+
+@[expose] public section
+
 
 /-! K05 and K09. The actual residual representative has the strict
 width cap needed on all subsequent shells. -/

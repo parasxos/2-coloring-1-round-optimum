@@ -1,4 +1,9 @@
-import SharpLargeMove
+module
+
+public import SharpLargeMove
+
+@[expose] public section
+
 
 /-! A12 §6. Transfer from the residual rule to its representative
 for each rank substitution, eventually along sequences approaching the endpoint. -/

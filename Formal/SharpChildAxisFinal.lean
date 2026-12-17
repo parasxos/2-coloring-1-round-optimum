@@ -1,4 +1,9 @@
-import SharpChildAxisRaw
+module
+
+public import SharpChildAxisRaw
+
+@[expose] public section
+
 
 /-! W11. Under a null upper plateau, both upper tails vanish after
 their respective cut. Consequently the nonnegative upper correction

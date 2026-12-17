@@ -1,4 +1,9 @@
-import StrictEulerArmCost
+module
+
+public import StrictEulerArmCost
+
+@[expose] public section
+
 
 /-! R10. The exact unfilled area viewed from the two ordered arms. -/
 open Set MeasureTheory Filter
@@ -20,7 +25,7 @@ lemma set_same {S T:Set I} (hs:MeasurableSet S) (ht:MeasurableSet T) (he:S⊆T)
     have hu : volume.real (T \ S)=0 := by rw [measureReal_sdiff he hs,hh,sub_self]
     exact (ENNReal.toReal_eq_zero_iff _).mp hu |>.resolve_right (measure_ne_top _ _)
   filter_upwards [ae_iff.mpr (show volume {x:I|¬x∉T \ S}=0 by simp;exact hm)] with x hx
-  exact propext ⟨fun h => he h,fun h => by_contra fun e => hx ⟨h,e⟩⟩
+  exact ⟨fun h => he h,fun h => by_contra fun e => hx ⟨h,e⟩⟩
 
 include a c
 lemma left_eq : H g l (β g l)=ᵐ[volume] J g l \ FC g l := by

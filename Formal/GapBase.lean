@@ -1,5 +1,10 @@
-import GapSquare
-import StrictCutCompare
+module
+
+public import GapSquare
+public import StrictCutCompare
+
+@[expose] public section
+
 
 /-! A01 and A05. Compare the midpoint directly with the optimal binary rank. -/
 open MeasureTheory Set

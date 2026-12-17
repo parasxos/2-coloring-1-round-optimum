@@ -1,6 +1,11 @@
-import TreePairPatch
-import Positive
-import TreeContact
+module
+
+public import TreePairPatch
+public import Positive
+public import TreeContact
+
+@[expose] public section
+
 
 /-!
 M06. Ordered-pair best response against every jointly measurable family

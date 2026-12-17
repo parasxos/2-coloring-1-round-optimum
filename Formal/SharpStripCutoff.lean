@@ -1,4 +1,9 @@
-import SharpStripLayer
+module
+
+public import SharpStripLayer
+
+@[expose] public section
+
 
 /-! A07. Exact measure of each vertical cutoff section. -/
 

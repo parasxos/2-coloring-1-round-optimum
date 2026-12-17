@@ -1,6 +1,11 @@
-import ReflectedTest
-import StrictHalfTrace
-import RemovalBounds
+module
+
+public import ReflectedTest
+public import StrictHalfTrace
+public import RemovalBounds
+
+@[expose] public section
+
 
 /-! C09 to C11, C07, C08, C14a and B01. The high-rectangle condition
 is local to a single first contact. The trial need not be monotone. -/

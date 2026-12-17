@@ -1,4 +1,9 @@
-import LargeVolume
+module
+
+public import LargeVolume
+
+@[expose] public section
+
 
 /-! A12. Slicing by the largest coordinate. The strict triangles
 cover the square up to a diagonal of measure zero. -/

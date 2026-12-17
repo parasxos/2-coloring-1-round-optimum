@@ -1,4 +1,9 @@
-import SharpSupportHolds
+module
+
+public import SharpSupportHolds
+
+@[expose] public section
+
 
 /-! W02 and W04. Convert every strict dyadic test to a real
 inequality for a single point in the box. -/

@@ -1,5 +1,10 @@
-import StrictReverseTail
-import SharpProjectionTail
+module
+
+public import StrictReverseTail
+public import SharpProjectionTail
+
+@[expose] public section
+
 
 /-! P01, P05 and P07. The positive part handles the two orders of the
 endpoint traces without requiring any value at a plateau boundary. -/

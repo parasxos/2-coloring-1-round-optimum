@@ -1,4 +1,9 @@
-import StrictWeightedAction
+module
+
+public import StrictWeightedAction
+
+@[expose] public section
+
 
 /-! W07. Deleting exteriors preserves the collision count on retained pairs. -/
 open Set MeasureTheory Filter

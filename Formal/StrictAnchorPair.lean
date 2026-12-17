@@ -1,4 +1,9 @@
-import StrictAnchorMixed
+module
+
+public import StrictAnchorMixed
+
+@[expose] public section
+
 
 /-! W00. Ordered probability comparisons in both orientations for every bounded low density. -/
 open Set MeasureTheory Filter

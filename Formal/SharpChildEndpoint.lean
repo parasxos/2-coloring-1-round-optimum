@@ -1,4 +1,9 @@
-import SharpChildTestPoints
+module
+
+public import SharpChildTestPoints
+
+@[expose] public section
+
 
 /-! W13. The terminal comparison uses the true column length and
 its upper bound separately, since the latter need not be attained. -/

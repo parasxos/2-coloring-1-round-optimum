@@ -1,4 +1,9 @@
-import SharpCubicTangent
+module
+
+public import SharpCubicTangent
+
+@[expose] public section
+
 
 /-! R11. A short list of exact rational substitutions for the
 height cutoffs. The spacing inequalities are sharpened as soon as

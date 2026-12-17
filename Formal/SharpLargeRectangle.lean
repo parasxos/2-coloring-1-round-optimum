@@ -1,5 +1,10 @@
-import SharpLargeDegree
-import SharpLargeActive
+module
+
+public import SharpLargeDegree
+public import SharpLargeActive
+
+@[expose] public section
+
 
 /-! A12 §4. Short rows force high incoming degrees throughout a
 rectangle. Every full column yields a complementary upper bound on

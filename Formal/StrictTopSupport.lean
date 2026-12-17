@@ -1,4 +1,9 @@
-import StrictBottomExterior
+module
+
+public import StrictBottomExterior
+
+@[expose] public section
+
 /-!
 Z04. On the support of the upper positive part, flipping the tied zeros
 does not change either inverse trace. This avoids classifying newly

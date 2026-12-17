@@ -1,4 +1,9 @@
-import StrictLiftAccept
+module
+
+public import StrictLiftAccept
+
+@[expose] public section
+
 
 /-! W11–W18. Pinning both endpoint interfaces fixes the complete rows at an initial input. -/
 open Set MeasureTheory Filter
@@ -67,7 +72,7 @@ theorem State.rows :
   filter_upwards [ae_after d.pinned] with p hp hx
   apply measureReal_congr
   filter_upwards [hp] with x hh
-  exact propext (hh hx)
+  exact hh hx
 
 theorem State.row_value :
     ∀ᵐ x:I,x<lowerCut f → Action.row (selected f) x=1-q f-WeightedLayer.rise f x := by

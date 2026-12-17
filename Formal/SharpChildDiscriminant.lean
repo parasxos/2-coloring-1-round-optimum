@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! W12 and W18. The mixed discriminant forces both nonnegative
 widths to vanish. All quantities here can be left in ambient units. -/

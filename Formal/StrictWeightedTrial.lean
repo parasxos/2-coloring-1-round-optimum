@@ -1,5 +1,10 @@
-import StrictWeightedRaw
-import StrictWeightedSplit
+module
+
+public import StrictWeightedRaw
+public import StrictWeightedSplit
+
+@[expose] public section
+
 
 /-! W08. Apply the ordered parent comparison on each set of vanishing sections. -/
 open Set MeasureTheory Filter

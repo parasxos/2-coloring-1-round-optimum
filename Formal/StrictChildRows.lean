@@ -1,4 +1,9 @@
-import StrictChildCauchy
+module
+
+public import StrictChildCauchy
+
+@[expose] public section
+
 
 /-!
 E05. An identically missing row creates a quadratic local loss. In

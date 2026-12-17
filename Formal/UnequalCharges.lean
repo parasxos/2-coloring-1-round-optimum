@@ -1,4 +1,9 @@
-import UnequalSplit
+module
+
+public import UnequalSplit
+
+@[expose] public section
+
 
 /-! E04. The cost outside the active strip needs only H₀ ≤ t.
 We never need to assert equality for a particular spectator seed. -/

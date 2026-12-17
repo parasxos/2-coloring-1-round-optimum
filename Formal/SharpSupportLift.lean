@@ -1,4 +1,9 @@
-import SharpSupportHalves
+module
+
+public import SharpSupportHalves
+
+@[expose] public section
+
 
 /-! W03. Extend a density from the reflected interval and cancel
 its entire mass on the last parent strip. -/

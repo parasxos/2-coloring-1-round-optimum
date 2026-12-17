@@ -1,4 +1,9 @@
-import SharpChildLines
+module
+
+public import SharpChildLines
+
+@[expose] public section
+
 
 /-! W13. The short-arm price comparison by six applications of
 the supporting planes. The first and last endpoints overlap. -/

@@ -1,7 +1,12 @@
-import LargePrimitive
-import LargeSupport
-import SharpLargeFinal
-import TreeLargeIntegrated
+module
+
+public import LargePrimitive
+public import LargeSupport
+public import SharpLargeFinal
+public import TreeLargeIntegrated
+
+@[expose] public section
+
 
 /-! A12. Integrate the area charge only below the switch point.
 No restriction is placed on the length of the surviving interval. -/

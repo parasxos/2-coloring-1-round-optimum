@@ -1,4 +1,9 @@
-import SharpLargeChord
+module
+
+public import SharpLargeChord
+
+@[expose] public section
+
 
 /-! A12. Normalized shell bounds for heights in the one-flat branch.
 This sharpens the small-d cubic to the constant of alt-large §2. -/

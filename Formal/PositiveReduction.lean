@@ -1,10 +1,15 @@
-import Orientation
-import FinalReduction
-import SharpProjectionFinal
-import TreeProjection
-import StrictTerminalFinal
-import TreeActive
-import Initial
+module
+
+public import Orientation
+public import FinalReduction
+public import SharpProjectionFinal
+public import TreeProjection
+public import StrictTerminalFinal
+public import TreeActive
+public import Initial
+
+@[expose] public section
+
 
 /-! Any failure of the unrestricted formula forces the positive
 plateau geometry and a terminal representative with the same cuts. -/

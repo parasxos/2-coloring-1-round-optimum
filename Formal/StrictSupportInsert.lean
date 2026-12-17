@@ -1,5 +1,10 @@
-import StrictSupportCube
-import TreeChildExterior
+module
+
+public import StrictSupportCube
+public import TreeChildExterior
+
+@[expose] public section
+
 
 /-! W02. A generic ordered exchange adds an arm while dropping selected actions at the adjacent position. -/
 open Set MeasureTheory Filter
@@ -22,7 +27,7 @@ lemma increase {N D R:I→ℝ} {A B H V:Set I} {m t:ℝ}
     (hu:∀ᵐ z:I,z∈H → 0≤R z ∧ N z-t≤R z)
     (hw:worth N D (A∪H) (B \ V)≤worth N D A B) :
     (∫ z in V,D z-(1-m)) ≤ ∫ z in H,R z := by
-  have he' : (B∩V)=ᵐ[volume] V := he.mono fun _ h => propext ⟨And.right,fun hz => ⟨h hz,hz⟩⟩
+  have he' : (B∩V)=ᵐ[volume] V := he.mono fun _ h => ⟨And.right,fun hz => ⟨h hz,hz⟩⟩
   have h₀ : A∪H=A∪(H \ A) := by ext;simp
   have h₁ : B \ V=B \ (B∩V) := by ext;simp
   have h₂ : Disjoint A (H \ A) := disjoint_left.mpr fun _ hl hr => hr.2 hl

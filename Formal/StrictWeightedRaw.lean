@@ -1,4 +1,9 @@
-import StrictWeightedData
+module
+
+public import StrictWeightedData
+
+@[expose] public section
+
 
 /-! W07. Direct restriction to any measurable subset of ranks gives both moments by Fubini. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import StrictTopIntegral
+module
+
+public import StrictTopIntegral
+
+@[expose] public section
+
 /-! Z04. Integrate the upper excess in the auxiliary rank. -/
 open MeasureTheory Set Filter
 open scoped unitInterval

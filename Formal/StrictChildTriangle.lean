@@ -1,4 +1,9 @@
-import StrictChildCauchy
+module
+
+public import StrictChildCauchy
+
+@[expose] public section
+
 
 /-!
 E05. The weighted triangle in inward coordinates on the normalized

@@ -1,7 +1,12 @@
-import SharpChildLengths
-import TreeTransportFinal
-import TreeTransportShell
-import StrictWeightedLimits
+module
+
+public import SharpChildLengths
+public import TreeTransportFinal
+public import TreeTransportShell
+public import StrictWeightedLimits
+
+@[expose] public section
+
 
 /-! W10. The transported areas and tail caps in central units. -/
 open Set MeasureTheory Filter

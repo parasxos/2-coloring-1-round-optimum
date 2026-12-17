@@ -1,4 +1,9 @@
-import ZeroPair
+module
+
+public import ZeroPair
+
+@[expose] public section
+
 
 /-! Z06. One ordered limit suffices for the bound on a whole line.
 The other direction follows by outer reversal. -/
@@ -33,7 +38,8 @@ lemma price_bound (hf : Measurable f) (ha : Alternating f)
   have hr : wR f z ≤ N z := out_le hi (flipOuter_meas hf) (flipOuter_alt ha) z
   change q * bits f (z,p.1,p.2) - A.indicator N z ≤ max (q-wR f z) 0
   by_cases hz : (z,p) ∈ event f
-  · simp [bits,A,hz]; exact Or.inl (by linarith)
+  · rw [bits,indicator_of_mem hz,Pi.one_apply,mul_one,indicator_of_mem (show z ∈ A from hz)]
+    exact le_max_of_le_left (sub_le_sub_left hr q)
   · simp [bits,A,hz]
 
 lemma mono_cost (hf : Measurable f) (ha : Alternating f)

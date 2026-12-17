@@ -1,4 +1,9 @@
-import TreeFlatChord
+module
+
+public import TreeFlatChord
+
+@[expose] public section
+
 
 /-! A14. Integrate the improved band estimate over the two faces. -/
 open Set MeasureTheory Filter

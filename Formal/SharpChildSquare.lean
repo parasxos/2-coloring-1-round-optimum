@@ -1,4 +1,9 @@
-import SharpChildBalance
+module
+
+public import SharpChildBalance
+
+@[expose] public section
+
 
 /-! W10. The central plateau lies inside the trial square modulo
 null endpoints. The exact action formula cancels both exterior

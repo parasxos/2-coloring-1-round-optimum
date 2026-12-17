@@ -1,4 +1,9 @@
-import SharpChildVolume
+module
+
+public import SharpChildVolume
+
+@[expose] public section
+
 
 /-! W10 and W13. The short original arm requires no interval
 certificate. Four affine budget bounds and six overlapping price

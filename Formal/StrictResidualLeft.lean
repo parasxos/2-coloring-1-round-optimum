@@ -1,4 +1,9 @@
-import StrictResidualTransfer
+module
+
+public import StrictResidualTransfer
+
+@[expose] public section
+
 
 /-! R09. Retaining the outgoing cost at a low mark sharpens the first exterior chord. -/
 open Set MeasureTheory Filter

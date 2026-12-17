@@ -1,4 +1,9 @@
-import StrictWideCost
+module
+
+public import StrictWideCost
+
+@[expose] public section
+
 
 /-! W04. At each higher center, all lower columns pay the same strict sign. -/
 open Set MeasureTheory Filter

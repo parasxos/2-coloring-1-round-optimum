@@ -1,4 +1,9 @@
-import StrictLiftTerms
+module
+
+public import StrictLiftTerms
+
+@[expose] public section
+
 
 /-! W11–W18. One-site and two-site conditional mean identities. -/
 open Set MeasureTheory Filter

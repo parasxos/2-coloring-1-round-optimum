@@ -1,4 +1,9 @@
-import StrictResidualLeft
+module
+
+public import StrictResidualLeft
+
+@[expose] public section
+
 
 /-! R09. The complementary chord retains the same low mark price as the first chord. -/
 open Set MeasureTheory Filter

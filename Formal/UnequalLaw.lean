@@ -1,5 +1,10 @@
-import UnequalActive
-import StrictChildLift
+module
+
+public import UnequalActive
+public import StrictChildLift
+
+@[expose] public section
+
 
 /-! E04. The intermediate comparison keeps the full child loss, the
 cubic and the ordered square gain. No upper plateau hypothesis. -/

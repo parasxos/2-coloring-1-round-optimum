@@ -1,4 +1,9 @@
-import SharpMatchSlab
+module
+
+public import SharpMatchSlab
+
+@[expose] public section
+
 
 /-! K09. The upper endpoint actions determine all gains in a pure
 weighted prefix. No additional unobserved strips are assumed. -/
@@ -126,7 +131,6 @@ theorem single_diff : piece g h w \ piece g h d =ᵐ[volume] midSet g d w ∪ en
       exact .inr h
     rw [hh hl h₁.2 h₂.1 h₂.2 h₃.1 he]
     exact ⟨Or.inl,fun h => h.resolve_right fun he => hl.not_gt he.1.1.2⟩
-  apply propext
   constructor
   · intro hm
     obtain ⟨hh,h₁,h₂,h₃⟩ := hm.1

@@ -1,5 +1,10 @@
-import SharpMatchActive
-import StrictMatchingScale
+module
+
+public import SharpMatchActive
+public import StrictMatchingScale
+
+@[expose] public section
+
 
 /-! K10. Bounds valid on a complete interval of the inverse
 central length. All seven intervals in the lower range use the

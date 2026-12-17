@@ -1,6 +1,11 @@
-import StrictCrossLayer
-import TreeSplitFinal
-import SharpLargeZone
+module
+
+public import StrictCrossLayer
+public import TreeSplitFinal
+public import SharpLargeZone
+
+@[expose] public section
+
 
 /-! R07. A finite uniform prefix ends at a residual with positive full-row measure. -/
 open Set MeasureTheory Filter

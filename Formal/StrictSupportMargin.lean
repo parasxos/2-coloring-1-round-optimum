@@ -1,6 +1,11 @@
-import StrictSupportSeparation
-import SharpSupportPrelude
-import SharpSupportScale
+module
+
+public import StrictSupportSeparation
+public import SharpSupportPrelude
+public import SharpSupportScale
+
+@[expose] public section
+
 
 /-! W02. Low residual phase up to the exact height, given the five support margins. -/
 open Set MeasureTheory Filter

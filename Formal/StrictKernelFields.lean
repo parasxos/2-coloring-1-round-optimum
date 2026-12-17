@@ -1,4 +1,9 @@
-import StrictKernelIntegrals
+module
+
+public import StrictKernelIntegrals
+
+@[expose] public section
+
 
 /-! Conditional integrals of the payoff at two fixed positions.
 The three pairs involving the first slot supply the mass multiplier. -/

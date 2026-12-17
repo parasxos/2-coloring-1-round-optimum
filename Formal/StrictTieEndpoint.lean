@@ -1,4 +1,9 @@
-import StrictTie
+module
+
+public import StrictTie
+
+@[expose] public section
+
 /-!
 M05. For a monotone rule at price one the two binary bits in the external
 rank are nondecreasing. Their sum on a tie equals one a.e., so each is

@@ -1,6 +1,11 @@
-import StrictResidualFrame
-import SharpResidualScalar
-import SharpLargeExclusion
+module
+
+public import StrictResidualFrame
+public import SharpResidualScalar
+public import SharpLargeExclusion
+
+@[expose] public section
+
 
 /-! R09. Actual stopping prefix with every sharp cut and cubic comparison in original units. -/
 open Set MeasureTheory Filter

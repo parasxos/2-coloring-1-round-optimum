@@ -1,5 +1,10 @@
-import TreeSegmentReady
-import StrictLiftGift
+module
+
+public import TreeSegmentReady
+public import StrictLiftGift
+
+@[expose] public section
+
 
 /-! W16. Strict room on the added outgoing section, in the coordinates
 of the normalized child. The transposed ordered comparison has no gain

@@ -1,5 +1,10 @@
-import StrictWeightedDegrees
-import TreeWeightedPins
+module
+
+public import StrictWeightedDegrees
+public import TreeWeightedPins
+
+@[expose] public section
+
 
 /-! W07. The initial portion of the normalized interval realizes both hinges. -/
 open Set MeasureTheory Filter

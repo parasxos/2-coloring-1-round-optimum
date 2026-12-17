@@ -1,5 +1,10 @@
-import SharpSupportCost
-import SharpSupportPrelude
+module
+
+public import SharpSupportCost
+public import SharpSupportPrelude
+
+@[expose] public section
+
 
 /-! W02. The actual residual meets the complete set of first-stage
 support hypotheses before any use of reflection. -/

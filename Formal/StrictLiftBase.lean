@@ -1,4 +1,9 @@
-import StrictLiftData
+module
+
+public import StrictLiftData
+
+@[expose] public section
+
 
 /-! W11–W18. The elementary polynomial and its quadratic part under the varying parent law. -/
 open Set MeasureTheory Filter

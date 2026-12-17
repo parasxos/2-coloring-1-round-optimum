@@ -1,7 +1,12 @@
-import StrictOneFlatInitial
-import LargeVolume
-import DeleteEqual
-import StrictP2Zero
+module
+
+public import StrictOneFlatInitial
+public import LargeVolume
+public import DeleteEqual
+public import StrictP2Zero
+
+@[expose] public section
+
 
 /-! A12. The contribution of two deleted low ranks is exact on the flat class. -/
 open Set MeasureTheory Filter
@@ -21,7 +26,6 @@ lemma flat_charge (c : FlatLow g s) (hx : 0<x) (hx' : x<s) (hy : 0<y) (hy' : y<s
   · rw [Tree.outgoing,q,← ResetData.length (lowerCut g)]
     apply measureReal_congr
     filter_upwards [volume.ae_ne (lowerCut g)] with z hz
-    apply propext
     rcases lt_or_gt_of_ne hz with h|h
     · exact iff_of_false (Bool.eq_false_iff.mp (c.low_bit hx' hy h)) h.not_gt
     exact iff_of_true (c.low_full hx hy' h) h
@@ -43,8 +47,8 @@ lemma flat_payoff :
       exact ⟨lt_of_le_of_ne x.2.1 hx.symm,he⟩
     filter_upwards [measurePreserving_fst.quasiMeasurePreserving.ae h,
       measurePreserving_snd.quasiMeasurePreserving.ae h] with p hx hy hs
-    have hu := lt_of_le_of_ne hs.1 hx.2
-    have hv := lt_of_le_of_ne hs.2 hy.2
+    have hu := lt_of_le_of_ne (α := I) hs.1 hx.2
+    have hv := lt_of_le_of_ne (α := I) hs.2 hy.2
     obtain ⟨ho,hr⟩ := flat_charge c hx.1 hu hy.1 hv
     have hi : Tree.incoming (event g) p = 1-t g := (flat_charge c.flip hy.1 hv hx.1 hu).1
     have hl : (∫ z, bits g (z,p.1,p.2)*Tree.incoming (event g) (z,p.1)) = 0 :=

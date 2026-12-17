@@ -1,5 +1,10 @@
-import TreeLargePoly
-import TreeLargeScale
+module
+
+public import TreeLargePoly
+public import TreeLargeScale
+
+@[expose] public section
+
 
 /-! R04. A cubic tangent excludes the matching prefix in the entire small-gap range. -/
 open Set MeasureTheory Filter

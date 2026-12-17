@@ -1,5 +1,10 @@
-import StrictWideCharge
-import SharpSupportExtension
+module
+
+public import StrictWideCharge
+public import SharpSupportExtension
+
+@[expose] public section
+
 
 /-! W04. The ordered trial forces complete incoming saturation for every exceptional pair. -/
 open Set MeasureTheory Filter

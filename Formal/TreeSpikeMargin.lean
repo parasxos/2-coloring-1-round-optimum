@@ -1,4 +1,9 @@
-import TreeSpikeFloor
+module
+
+public import TreeSpikeFloor
+
+@[expose] public section
+
 
 /-! A06. Both relevant floors exclude the second ordered alternative
 uniformly on some right neighborhood of the common low endpoint. -/

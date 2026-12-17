@@ -1,7 +1,12 @@
-import TreeStripBase
-import TreeStripEarly
-import TreeStripExtension
-import TreeSpikeFinish
+module
+
+public import TreeStripBase
+public import TreeStripEarly
+public import TreeStripExtension
+public import TreeSpikeFinish
+
+@[expose] public section
+
 
 /-! A09. A final step may overshoot the target before the spacing
 comparison is made. Every continued step increases the depth by b,

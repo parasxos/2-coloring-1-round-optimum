@@ -1,4 +1,9 @@
-import StrictLiftMoment
+module
+
+public import StrictLiftMoment
+
+@[expose] public section
+
 
 /-! W11–W18. Four placements reduced to charges on the ordered pair of shared ranks. -/
 open Set MeasureTheory Filter
@@ -22,12 +27,12 @@ def missing (h:Rule) (p:T) := 1-bits h p
 
 lemma split_rank (x:I) : (univ:Set I)=ᵐ[volume]Iio x∪Ioi x := by
   filter_upwards [volume.ae_ne x] with y hy
-  exact propext (iff_of_true trivial hy.lt_or_gt)
+  exact iff_of_true trivial hy.lt_or_gt
 
 lemma core_split (hs:Selected g) :
     core g=ᵐ[volume] Strip.band g∪high g := by
   filter_upwards [volume.ae_ne (lowerCut g)] with y hy
-  refine propext ⟨fun h=>?_,fun h=> h.elim And.left (fun h =>hs.orient.trans_lt h)⟩
+  refine ⟨fun h=>?_,fun h=> h.elim And.left (fun h =>hs.orient.trans_lt h)⟩
   rcases hy.lt_or_gt with he|he
   · exact .inl ⟨h,he⟩
   exact .inr he
@@ -35,7 +40,7 @@ lemma core_split (hs:Selected g) :
 lemma head_split (hs:Selected g) :
     head g=ᵐ[volume] low g∪Strip.band g := by
   filter_upwards [volume.ae_ne (small g)] with y hy
-  refine propext ⟨fun h=>?_,fun h=> h.elim (fun h =>h.trans_le hs.orient) And.right⟩
+  refine ⟨fun h=>?_,fun h=> h.elim (fun h =>h.trans_le hs.orient) And.right⟩
   rcases hy.lt_or_gt with he|he
   · exact .inl he
   exact .inr ⟨he,h⟩

@@ -1,4 +1,9 @@
-import StrictMatchLayer
+module
+
+public import StrictMatchLayer
+
+@[expose] public section
+
 
 /-! K07. Ordered two-site optimality on the high square under the original guard. -/
 open Set MeasureTheory Filter

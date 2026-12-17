@@ -1,4 +1,9 @@
-import SharpMatchLarge
+module
+
+public import SharpMatchLarge
+
+@[expose] public section
+
 
 /-! K10. The lower price and the two upper tests contradict the
 strict polynomial margin, in the same normalization on both sides. -/

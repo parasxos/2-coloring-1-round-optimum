@@ -1,4 +1,9 @@
-import TreeSegmentSlots
+module
+
+public import TreeSegmentSlots
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

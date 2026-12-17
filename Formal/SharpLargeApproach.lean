@@ -1,4 +1,9 @@
-import SharpLargeMiddle
+module
+
+public import SharpLargeMiddle
+
+@[expose] public section
+
 
 /-! A12 §6. Interior limits after identifying the full columns.
 All assertions use original ranks, so they also apply when the last

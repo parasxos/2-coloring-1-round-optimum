@@ -1,4 +1,9 @@
-import StrictHighMissing
+module
+
+public import StrictHighMissing
+
+@[expose] public section
+
 
 /-! P15. Mixed Hessian contraction on the full shorter lower interval,
 with exact equality on the initial class. -/

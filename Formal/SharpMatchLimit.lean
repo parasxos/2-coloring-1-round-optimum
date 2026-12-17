@@ -1,4 +1,9 @@
-import SharpMatchTrial
+module
+
+public import SharpMatchTrial
+
+@[expose] public section
+
 
 /-! K07. Pass to the one-sided trace with all three mass faces. -/
 open Set MeasureTheory Filter

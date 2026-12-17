@@ -1,4 +1,9 @@
-import EndsIntegral
+module
+
+public import EndsIntegral
+
+@[expose] public section
+
 
 /-! P14. Give each of the four possible free ranks a quarter of
 the term where all ranks are marked. This computes the entire

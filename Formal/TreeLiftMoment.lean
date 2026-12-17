@@ -1,5 +1,10 @@
-import TreeLiftScore
-import TreeWeightedMove
+module
+
+public import TreeLiftScore
+public import TreeWeightedMove
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

@@ -1,4 +1,9 @@
-import TreeProjectionBudget
+module
+
+public import TreeProjectionBudget
+
+@[expose] public section
+
 
 /-! The two errors in the estimate of X draw on the same budget.
 This keeps the terminal interval nonempty even for small t/q. -/

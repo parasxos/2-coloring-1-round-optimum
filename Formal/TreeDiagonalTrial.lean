@@ -1,6 +1,11 @@
-import TreeLowFormula
-import SharpHigh
-import SharpRate
+module
+
+public import TreeLowFormula
+public import SharpHigh
+public import SharpRate
+
+@[expose] public section
+
 
 /-! F04. Equal insertions at the two endpoints. The shift in price
 cancels the entire mean of the low trial, so no optimality statement

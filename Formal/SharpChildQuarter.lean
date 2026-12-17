@@ -1,4 +1,9 @@
-import SharpChildReversed
+module
+
+public import SharpChildReversed
+
+@[expose] public section
+
 
 /-! W13. The Euler inequality sharply limits both areas for
 a small original second arm. -/

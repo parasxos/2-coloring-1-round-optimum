@@ -1,4 +1,9 @@
-import TreeSplitSections
+module
+
+public import TreeSplitSections
+
+@[expose] public section
+
 
 /-! A09. The final block of an arbitrary pure prefix satisfies the
 local section identities before any further split. -/

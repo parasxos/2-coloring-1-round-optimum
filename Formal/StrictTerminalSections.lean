@@ -1,6 +1,11 @@
-import StrictTerminalRoute
-import TreeProjectionData
-import SharpProjectionTail
+module
+
+public import StrictTerminalRoute
+public import TreeProjectionData
+public import SharpProjectionTail
+
+@[expose] public section
+
 
 /-! P09. The saturated low rectangle gives a fixed response on the
 third position when the middle rank lies below X. Two terminal outer

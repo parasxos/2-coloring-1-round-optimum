@@ -1,4 +1,9 @@
-import SharpProjectionData
+module
+
+public import SharpProjectionData
+
+@[expose] public section
+
 
 /-! P06. The reversed complement must be taken after adding all
 the tied zeros. Its traces are identified almost everywhere without

@@ -1,5 +1,10 @@
-import TreeKernelEdge
-import TreeKernelMiss
+module
+
+public import TreeKernelEdge
+public import TreeKernelMiss
+
+@[expose] public section
+
 
 /-! Bound on the cross term between the initial flat interval and the terminal type. -/
 

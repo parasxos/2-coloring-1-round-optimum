@@ -1,4 +1,9 @@
-import StrictLargeFlip
+module
+
+public import StrictLargeFlip
+
+@[expose] public section
+
 
 /-! A12. Resets leave every adjacent product with a low input fixed, even when the changed window itself has no low input. -/
 open Set MeasureTheory Filter
@@ -50,7 +55,6 @@ theorem preserved_low :
   have hq : r ≤ lowerCut g := a.term.sel.orient
   have hm : event g \ G =ᵐ[volume] event h \ H := by
     filter_upwards [frame a b c] with v hv
-    apply propext
     by_cases he : h v = g v
     · simp [G,H,retained,event,he]
     obtain ⟨hx,hy,hz⟩ := hv.1 he
@@ -61,7 +65,6 @@ theorem preserved_low :
     have ml : MeasurePreserving Tree.left volume volume := measurePreserving_snd.comp rot_pres
     filter_upwards [ml.quasiMeasurePreserving.ae (frame a b c),
       measurePreserving_snd.quasiMeasurePreserving.ae (frame a b c)] with v hl hr
-    apply propext
     by_cases hi : v ∈ Ioc r 1 ×ˢ hcube (Ioc r 1)
     · have h₁ : Tree.left v ∈ hcube (Ioc r 1) := ⟨hi.1,hi.2.1,hi.2.2.1⟩
       exact iff_of_false (fun h => h.2 ⟨⟨h.1.1,h₁⟩,h.1.2,hi.2⟩)

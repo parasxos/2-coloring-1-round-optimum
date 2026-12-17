@@ -1,4 +1,9 @@
-import StrictCornerFinal
+module
+
+public import StrictCornerFinal
+
+@[expose] public section
+
 
 /-! W00. An initial endpoint pins the opposite action without any width restriction. -/
 open Set MeasureTheory Filter
@@ -30,7 +35,6 @@ theorem arm_reflect :
     have he : inc h v.1 v.2=ᵐ[volume]offerIn g l v.1 := by
       filter_upwards [hi,volume.ae_ne (lowerCut g)] with z hz hn
       have hh := hz.right hx hy
-      apply propext
       change h (z,v)=true ↔ lowerCut g<z ∧ ¬(z∈J g l ∧ outDeg g (z,v.1)≤l)
       rcases hn.lt_or_gt with h|h
       · exact iff_of_false (hh.mpr (.inr h)) (fun e => h.not_gt e.1)
@@ -46,7 +50,6 @@ theorem arm_reflect :
   have he : outSet h v.1 v.2=ᵐ[volume]offerOut g l v.2 := by
     filter_upwards [ho,volume.ae_ne (lowerCut g)] with z hz hn
     have hh := hz.left hx hy
-    apply propext
     change h (v.1,v.2,z)=true ↔ lowerCut g<z ∧ ¬(z∈J g l ∧ inDeg g (v.2,z)≤l)
     rcases hn.lt_or_gt with h|h
     · exact iff_of_false (hh.mpr (.inr h)) (fun e => h.not_gt e.1)

@@ -1,4 +1,9 @@
-import StrictBudget
+module
+
+public import StrictBudget
+
+@[expose] public section
+
 
 /-! E06. The clipped comparison gives the shared area budget when
 the upper plateau is null. No division by the clipped mass is used. -/

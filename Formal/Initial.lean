@@ -1,4 +1,9 @@
-import StrictTerminal
+module
+
+public import StrictTerminal
+
+@[expose] public section
+
 
 /-! P12. Constant sections in every input position of the initial class. -/
 open Set MeasureTheory Filter

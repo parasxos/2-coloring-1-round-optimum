@@ -1,4 +1,9 @@
-import StrictMatchOrdered
+module
+
+public import StrictMatchOrdered
+
+@[expose] public section
+
 
 /-! K07. Ordered two-site optimality against measurable joint actions on the high square. -/
 open Set MeasureTheory Filter

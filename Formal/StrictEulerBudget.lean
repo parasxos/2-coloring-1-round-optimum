@@ -1,4 +1,9 @@
-import StrictEulerWeights
+module
+
+public import StrictEulerWeights
+
+@[expose] public section
+
 
 /-! R10. The combined Euler budget in the original coordinates and on the unrestricted optimizer. -/
 open Set MeasureTheory Filter

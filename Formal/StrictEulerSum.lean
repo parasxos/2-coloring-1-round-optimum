@@ -1,4 +1,9 @@
-import StrictEulerBasic
+module
+
+public import StrictEulerBasic
+
+@[expose] public section
+
 
 /-! R10. Total price of the pure blocks at the marked rank, using a telescoping cubic. -/
 open Set MeasureTheory Filter
@@ -48,7 +53,7 @@ lemma strip_sum {G:I→ℝ} (hb:Bounded G)
       (1-2*d-e)*((l:ℝ)-e)/2 + ((l:ℝ)-e)*(2*(l:ℝ)-e)/6) := by
   have he : Ioi (σ l) =ᵐ[volume] Ioo (σ l) 1 := by
     filter_upwards [volume.ae_ne (1:I)] with x hx
-    exact propext ⟨fun h => ⟨h,lt_of_le_of_ne x.2.2 hx⟩,And.left⟩
+    exact ⟨fun h => ⟨h,lt_of_le_of_ne x.2.2 hx⟩,And.left⟩
   have h₀ : Boundary p l (σ l) := Eventually.of_forall fun _ h h' => (h.not_gt h').elim
   rw [setIntegral_congr_set he,sum_from c hb hg n le_rfl h₀ (by simp [c.depth]),
     unitInterval.coe_symm_eq,sub_sub_cancel]

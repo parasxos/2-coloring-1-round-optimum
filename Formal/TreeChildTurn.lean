@@ -1,5 +1,10 @@
-import SharpReflect
-import TreeChildSpectator
+module
+
+public import SharpReflect
+public import TreeChildSpectator
+
+@[expose] public section
+
 
 /-! W03. Reflect an interval inside the residual ranks, leaving all
 earlier strips and the two lower classes fixed. -/

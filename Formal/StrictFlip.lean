@@ -1,4 +1,9 @@
-import StrictAdjacent
+module
+
+public import StrictAdjacent
+
+@[expose] public section
+
 /-!
 Z02. Simultaneous tie flip for a minimum-mean optimizer, expressed
 as the weak lower level set of its incident sum.

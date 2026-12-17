@@ -1,4 +1,9 @@
-import TreeLowAreas
+module
+
+public import TreeLowAreas
+
+@[expose] public section
+
 
 /-! F04. Decompose a triple by the first inserted position.
 For adjacent triples the first and fourth positions are excluded,
@@ -66,7 +71,7 @@ lemma weighted_center (a : Onset τ f) (hs : (s:ℝ) = 1-τ) (α : ℝ) :
   · rw [hl,mul_zero,zero_mul]
   by_cases ho : old f p.1 = 0
   · rw [ho,zero_mul,zero_mul]
-  have h : p ∈ event f := hp ⟨lt_of_le_of_ne (old_ne ho) hx.symm,low_ne hl⟩
+  have h : p ∈ event f := hp ⟨lt_of_le_of_ne (α := I) (old_ne ho) hx.symm,low_ne hl⟩
   rw [bits,indicator_of_mem h,Pi.one_apply,mul_one]
 
 lemma weighted_last (a : Onset τ f) (hs : (s:ℝ) = 1-τ) (α : ℝ) :

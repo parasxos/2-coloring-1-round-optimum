@@ -1,6 +1,11 @@
-import SharpBad
-import TreePriceTrial
-import DiagonalFinal
+module
+
+public import SharpBad
+public import TreePriceTrial
+public import DiagonalFinal
+
+@[expose] public section
+
 
 /-!
 F01 through F07. The hypotheses needed by the finite cover, still

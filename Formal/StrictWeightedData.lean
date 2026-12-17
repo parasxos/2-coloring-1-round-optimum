@@ -1,5 +1,10 @@
-import TreeSwapData
-import StrictHingeFinal
+module
+
+public import TreeSwapData
+public import StrictHingeFinal
+
+@[expose] public section
+
 
 /-! W07. Directed score of the complemented rule on measurable subintervals. -/
 open Set MeasureTheory Filter

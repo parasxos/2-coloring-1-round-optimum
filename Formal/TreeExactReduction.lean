@@ -1,7 +1,12 @@
-import TreeMatchJoin
-import TreeFlatIteration
-import StrictResidualFinal
-import FlatReduction
+module
+
+public import TreeMatchJoin
+public import TreeFlatIteration
+public import StrictResidualFinal
+public import FlatReduction
+
+@[expose] public section
+
 
 /-! The residual denominator is positive and the normalized rule
 satisfies all analytic inequalities of the final small-gap test. -/

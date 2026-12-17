@@ -1,4 +1,9 @@
-import StrictOneFlatTrace
+module
+
+public import StrictOneFlatTrace
+
+@[expose] public section
+
 
 /-! A11. Evaluate both curves in original units. The top correction follows without introducing a virtual top label. -/
 open Set MeasureTheory Filter

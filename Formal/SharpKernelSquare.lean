@@ -1,6 +1,11 @@
-import SharpKernelBounds
-import StrictLowFinal
-import StrictHighFinal
+module
+
+public import SharpKernelBounds
+public import StrictLowFinal
+public import StrictHighFinal
+
+@[expose] public section
+
 
 /-! P15. The first plateau starts at the longer lower cut. Both
 traces are flat through the terminal length. There is no activity

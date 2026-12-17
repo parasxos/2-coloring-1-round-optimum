@@ -1,4 +1,9 @@
-import TreeSegmentHigh
+module
+
+public import TreeSegmentHigh
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

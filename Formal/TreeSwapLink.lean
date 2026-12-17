@@ -1,4 +1,9 @@
-import TreeSwapCore
+module
+
+public import TreeSwapCore
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical

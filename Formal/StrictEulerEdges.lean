@@ -1,4 +1,9 @@
-import StrictEulerDCT
+module
+
+public import StrictEulerDCT
+
+@[expose] public section
+
 
 /-! R10. Exact pair masses on the open residual, before any passage to a trace limit. -/
 open Set MeasureTheory Filter
@@ -43,10 +48,10 @@ theorem pair_data : ∀ᵐ v:Pair, v.1∈J g l → v.2∈J g l → PairData g h 
     c.blocks.outgoing_bound a,c.blocks.incoming_floor a] with v hv hv' h₁ h₂ h₃ hd hn hx hy
   have hi : inc h v.1 v.2 ≤ᵐ[volume] Ioi (lowerCut g) := by
     filter_upwards [hv,volume.ae_ne (lowerCut g)] with z hz hn h
-    exact lt_of_le_of_ne (le_of_not_gt fun h' => hz.stop h' hx.1 h) hn.symm
+    exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h' => hz.stop h' hx.1 h) hn.symm
   have ho : outSet h v.1 v.2 ≤ᵐ[volume] Ioi (small g) := by
     filter_upwards [hv',volume.ae_ne (small g)] with z hz hn h
-    exact lt_of_le_of_ne (le_of_not_gt fun h' => hz.last (a.term.sel.orient.trans_lt hy.1) h' h) hn.symm
+    exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h' => hz.last (a.term.sel.orient.trans_lt hy.1) h' h) hn.symm
   have hu : ∀ᵐ z:I, z∈J g l → bits h (z,v.1,v.2)=bits g (z,v.1,v.2) := by
     filter_upwards [h₁] with z hz h
     simp [bits,event,indicator,hz h.2 hx.2 hy.2]

@@ -1,7 +1,12 @@
-import TreeWeightedSubtract
-import TreeWeightedPremium
-import StrictPlateauLayer
-import SharpProjectionTail
+module
+
+public import TreeWeightedSubtract
+public import TreeWeightedPremium
+public import StrictPlateauLayer
+public import SharpProjectionTail
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

@@ -1,4 +1,9 @@
-import TreeEulerRegions
+module
+
+public import TreeEulerRegions
+
+@[expose] public section
+
 
 /-! R10. Reassign the constant part of the HX contribution to the HH
 interface. The HX term then vanishes at every strip rank. -/

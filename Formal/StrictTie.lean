@@ -1,4 +1,9 @@
-import StrictTieTest
+module
+
+public import StrictTieTest
+
+@[expose] public section
+
 /-!
 M05. Score-neutral flips on arbitrary subsets of an isolated region
 test every measurable rectangle. Rectangular uniqueness yields a joint

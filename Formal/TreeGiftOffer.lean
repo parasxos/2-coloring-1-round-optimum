@@ -1,6 +1,11 @@
-import TreeSegmentMixed
-import SharpJointTrial
-import TreeOrdered
+module
+
+public import TreeSegmentMixed
+public import SharpJointTrial
+public import TreeOrdered
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

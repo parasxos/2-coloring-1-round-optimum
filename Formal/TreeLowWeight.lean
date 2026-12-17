@@ -1,4 +1,9 @@
-import TreeCollapseLoss
+module
+
+public import TreeCollapseLoss
+
+@[expose] public section
+
 
 /-! F04. The collapsed low law with additional mass on the initial
 class. The open interval between the initial class and the smaller

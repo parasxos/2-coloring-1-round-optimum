@@ -1,5 +1,10 @@
-import TreeWeightedSlots
-import TreeWeightedBridge
+module
+
+public import TreeWeightedSlots
+public import TreeWeightedBridge
+
+@[expose] public section
+
 
 /-! W06. Move mass from the last strip to the initial class. Retain
 the interface derivative caused by changing c itself in addition to

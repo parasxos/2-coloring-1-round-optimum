@@ -1,5 +1,10 @@
-import ContactData
-import TreeInsertion
+module
+
+public import ContactData
+public import TreeInsertion
+
+@[expose] public section
+
 
 /-! Marginal term for deletion of a measurable set. The powers in the mean
 and in the joint moment differ by one. -/

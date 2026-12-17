@@ -1,7 +1,12 @@
-import TreeWeightedPairTrial
-import SharpChildSecond
-import StrictReachFinal
-import SharpChildOrient
+module
+
+public import TreeWeightedPairTrial
+public import SharpChildSecond
+public import StrictReachFinal
+public import SharpChildOrient
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical

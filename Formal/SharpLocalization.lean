@@ -1,5 +1,10 @@
-import SharpPlateau
-import Tree
+module
+
+public import SharpPlateau
+public import Tree
+
+@[expose] public section
+
 
 /-! Z08 and Z09. Localize both cuts under the two plateau inequalities
 of Z07. Only the attained tree value is used as an upper bound. -/

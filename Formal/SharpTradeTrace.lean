@@ -1,5 +1,10 @@
-import TreeTradeTrace
-import SharpProjectionFinal
+module
+
+public import TreeTradeTrace
+public import SharpProjectionFinal
+
+@[expose] public section
+
 
 /-! Endpoint contraction via the lower inverse and the clipped upper traces. -/
 

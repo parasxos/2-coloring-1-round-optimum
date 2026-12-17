@@ -1,5 +1,10 @@
-import TreeTopActions
-import SharpProjectionCut
+module
+
+public import TreeTopActions
+public import SharpProjectionCut
+
+@[expose] public section
+
 
 /-! W10. The insertion trial after complementing the upper cube.
 All entries outside the two upper spectator ranks remain fixed. -/

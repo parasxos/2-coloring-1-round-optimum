@@ -1,4 +1,9 @@
-import SharpEulerData
+module
+
+public import SharpEulerData
+
+@[expose] public section
+
 
 /-! R10. The common shell budget and column charges in the
 original units, before division by the central length. -/

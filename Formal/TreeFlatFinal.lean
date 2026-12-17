@@ -1,5 +1,10 @@
-import TreeFlatBridge
-import StrictPairedFinal
+module
+
+public import TreeFlatBridge
+public import StrictPairedFinal
+
+@[expose] public section
+
 
 /-! A16. The long prefix forces the remaining low area to vanish. -/
 open Set MeasureTheory Filter

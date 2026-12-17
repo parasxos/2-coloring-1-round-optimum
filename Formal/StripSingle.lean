@@ -1,5 +1,10 @@
-import StripRect
-import SharpStripMarker
+module
+
+public import StripRect
+public import SharpStripMarker
+
+@[expose] public section
+
 
 /-! A07. A lower bound on the loss from inserting a singleton at the
 inner edge of the prefix, obtained by changing the three actions in order. -/

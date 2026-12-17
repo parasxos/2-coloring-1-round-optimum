@@ -1,4 +1,9 @@
-import StrictEulerProduct
+module
+
+public import StrictEulerProduct
+
+@[expose] public section
+
 
 /-! R10. Cap the integrated left deficit by the common budget, including the zero-budget case. -/
 open Set MeasureTheory Filter

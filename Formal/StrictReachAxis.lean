@@ -1,5 +1,10 @@
-import StrictCornerFinal
-import TreeWeightedPairData
+module
+
+public import StrictCornerFinal
+public import TreeWeightedPairData
+
+@[expose] public section
+
 
 /-! W13. The opposite trace bounds all incoming prices on low columns. -/
 open Set MeasureTheory Filter

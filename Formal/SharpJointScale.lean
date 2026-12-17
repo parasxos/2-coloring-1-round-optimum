@@ -1,5 +1,10 @@
-import SharpJointReverse
-import SharpJointTest
+module
+
+public import SharpJointReverse
+public import SharpJointTest
+
+@[expose] public section
+
 
 /-! W16. Scale the quadratic and the two discriminant factors from
 the parent length to the original residual volume. -/

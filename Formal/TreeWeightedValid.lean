@@ -1,4 +1,9 @@
-import TreeWeightedCost
+module
+
+public import TreeWeightedCost
+
+@[expose] public section
+
 
 /-! W15. The corrected scalar premise follows from the trace hypotheses
 and the W06 comparison in the original weighted rule. -/

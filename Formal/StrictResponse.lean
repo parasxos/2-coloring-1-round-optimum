@@ -1,4 +1,9 @@
-import StrictVariation
+module
+
+public import StrictVariation
+
+@[expose] public section
+
 
 /-!
 M03. Localize a trial to a rational separator of ranks one and two.

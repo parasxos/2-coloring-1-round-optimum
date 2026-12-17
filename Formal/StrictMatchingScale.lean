@@ -1,4 +1,9 @@
-import StrictMatchingWeight
+module
+
+public import StrictMatchingWeight
+
+@[expose] public section
+
 /-!
 Scalar terms of matching (2) and (6) in the original length units.
 -/

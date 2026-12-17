@@ -1,4 +1,9 @@
-import StrictBottomIntegral
+module
+
+public import StrictBottomIntegral
+
+@[expose] public section
+
 
 /-!
 Z04. The bottom excess as a product of the two opposite generalized

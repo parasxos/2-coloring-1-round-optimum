@@ -1,5 +1,10 @@
-import UnequalLaw
-import TreeCollapseLow
+module
+
+public import UnequalLaw
+public import TreeCollapseLow
+
+@[expose] public section
+
 
 /-! E06 active strip. These estimates do not require a vanishing top
 plateau. The ordinary estimate is valid for any intermediate cut. -/

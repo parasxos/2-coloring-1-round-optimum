@@ -1,4 +1,9 @@
-import StrictChildRaw
+module
+
+public import StrictChildRaw
+
+@[expose] public section
+
 
 /-! E05. The signed charge for an exterior rank and the measure of
 rows whose degree falls below price plus alpha are controlled jointly. -/

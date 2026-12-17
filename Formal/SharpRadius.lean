@@ -1,7 +1,12 @@
-import SharpCornerBound
-import SharpHinges
-import SharpEnvelope
-import TreeHighBound
+module
+
+public import SharpCornerBound
+public import SharpHinges
+public import SharpEnvelope
+public import TreeHighBound
+
+@[expose] public section
+
 
 /-! The two scalar envelope alternatives of alt-delta §2 on an actual
 oriented onset. The low alternative includes control of both clipped

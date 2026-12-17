@@ -1,4 +1,9 @@
-import StrictMatchingFactor
+module
+
+public import StrictMatchingFactor
+
+@[expose] public section
+
 /-!
 The large-p and large-d regimes have a positive shell comparison alone.
 -/

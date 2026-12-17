@@ -1,4 +1,9 @@
-import StrictEulerCap
+module
+
+public import StrictEulerCap
+
+@[expose] public section
+
 
 /-! R10. Cap the monotone majorant on the large arm without changing its initial average. -/
 open Set MeasureTheory Filter

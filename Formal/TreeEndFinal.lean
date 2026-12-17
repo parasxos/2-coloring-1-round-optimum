@@ -1,6 +1,11 @@
-import TreeCommon
-import TreeEndPeak
-import TreeKernelQuad
+module
+
+public import TreeCommon
+public import TreeEndPeak
+public import TreeKernelQuad
+
+@[expose] public section
+
 
 /-! P13 and P14. The endpoint deletion bound is proved first for the
 actual terminal length, including the case in which it is strictly

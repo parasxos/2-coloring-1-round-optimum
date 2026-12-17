@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 /-!
 C11. Signed tests supported in (0,s). Their quadratic constraints give
 an affine inequality in an arbitrary real parameter.
@@ -43,7 +48,7 @@ lemma one_mass (s : I) : (∫ i, one s i) = (s:ℝ) := by
 lemma split_mass (hs : 0 < s) : (∫ i, split s i) = 0 := by
   have e := interior hs
   unfold split
-  rw [integral_sub ((integrable_const 1).indicator measurableSet_Ioo)
+  erw [integral_sub ((integrable_const 1).indicator measurableSet_Ioo)
       ((integrable_const 1).indicator measurableSet_Ioo),
     integral_indicator_one measurableSet_Ioo,integral_indicator_one measurableSet_Ioo,
     len e.2.le, len e.1.le]

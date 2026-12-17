@@ -1,4 +1,9 @@
-import StrictShellFees
+module
+
+public import StrictShellFees
+
+@[expose] public section
+
 
 /-! A07. The actual limiting marker inequality follows by dominated convergence at the residual boundary. -/
 open Set MeasureTheory Filter

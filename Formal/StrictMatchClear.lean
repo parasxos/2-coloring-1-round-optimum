@@ -1,5 +1,10 @@
-import StrictMatchTrace
-import SharpLargeZone
+module
+
+public import StrictMatchTrace
+public import SharpLargeZone
+
+@[expose] public section
+
 
 /-! K07. Comparing upper and lower incoming masses at the free endpoint. -/
 open Set MeasureTheory Filter
@@ -21,14 +26,14 @@ lemma Source.low_degree : ∀ᵐ v:Pair,endT g<v.2 → D g v.1 v.2 ≤ 1-t g := 
   rw [t,q,←length]
   apply len_ae
   filter_upwards [hv,volume.ae_ne (endT g)] with x hx hn hh
-  exact lt_of_le_of_ne (le_of_not_gt fun h' => h.not_gt ((hx h').mp hh).1) hn.symm
+  exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h' => h.not_gt ((hx h').mp hh).1) hn.symm
 
 lemma Source.incoming : ∀ᵐ v:Pair,lowerCut g<v.1 → N g v.1 v.2 ≤ 1-t g := by
   filter_upwards [ae_before a.pins.first] with v hv h
   rw [t,q,←length]
   apply len_ae
   filter_upwards [hv,volume.ae_ne (endT g)] with x hx hn hh
-  exact lt_of_le_of_ne (le_of_not_gt fun h' => h.not_gt ((hx h').mp hh).1) hn.symm
+  exact lt_of_le_of_ne (α := I) (le_of_not_gt fun h' => h.not_gt ((hx h').mp hh).1) hn.symm
 
 lemma Source.full : ∀ᵐ v:Pair,N g v.1 v.2 < coreF g r → 1-t g ≤ D g v.1 v.2 := by
   filter_upwards [ae_after a.pins.state.sign,

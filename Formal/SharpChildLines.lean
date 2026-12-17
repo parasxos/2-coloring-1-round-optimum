@@ -1,4 +1,9 @@
-import SharpChildSupports
+module
+
+public import SharpChildSupports
+
+@[expose] public section
+
 
 /-! W13. The short-arm test needs four affine bounds on the total
 budget divided by the first arm. The last two switch at .39.

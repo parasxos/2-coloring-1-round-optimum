@@ -1,4 +1,9 @@
-import TreeCollapseEdge
+module
+
+public import TreeCollapseEdge
+
+@[expose] public section
+
 
 /-! F03. Evaluate the two cross rectangles and their intersection.
 The transpose uses only the common part of the positive-cell integral. -/

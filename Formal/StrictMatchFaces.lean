@@ -1,4 +1,9 @@
-import StrictMatchPins
+module
+
+public import StrictMatchPins
+
+@[expose] public section
+
 
 /-! K05. Weighted shell decomposition with a free upper endpoint. -/
 open Set MeasureTheory Filter

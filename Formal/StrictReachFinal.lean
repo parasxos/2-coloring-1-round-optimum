@@ -1,4 +1,9 @@
-import StrictReachLength
+module
+
+public import StrictReachLength
+
+@[expose] public section
+
 
 /-! W13. The entire terminal interval attains the upper trace from every regular rank below the cut. -/
 open Set MeasureTheory Filter

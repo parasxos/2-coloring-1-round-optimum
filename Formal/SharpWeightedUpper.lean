@@ -1,4 +1,9 @@
-import SharpWeightedDirection
+module
+
+public import SharpWeightedDirection
+
+@[expose] public section
+
 
 /-! W08. The two supporting planes combine to constrain the signed
 difference. The final cubic comparison is polynomial. -/

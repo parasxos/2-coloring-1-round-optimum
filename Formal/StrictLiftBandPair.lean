@@ -1,4 +1,9 @@
-import StrictLiftSides
+module
+
+public import StrictLiftSides
+
+@[expose] public section
+
 
 /-! W11–W18. A pair starting in the band either pays a constant or nothing. -/
 open Set MeasureTheory Filter

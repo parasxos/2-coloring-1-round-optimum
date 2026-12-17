@@ -1,4 +1,9 @@
-import TreeMiddle
+module
+
+public import TreeMiddle
+
+@[expose] public section
+
 
 /-!
 C13. By Fubini, each rank y above s whose upper trace is at most x

@@ -1,5 +1,10 @@
-import SharpBorder
-import LimitShell
+module
+
+public import SharpBorder
+public import LimitShell
+
+@[expose] public section
+
 
 /-!
 C03. Below the lower cut, the upper trace is the complement of the

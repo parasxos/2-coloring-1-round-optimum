@@ -1,4 +1,9 @@
-import SharpEulerBox
+module
+
+public import SharpEulerBox
+
+@[expose] public section
+
 
 /-! R11 and R12. Enclosure lemmas for the Euler test, and the
 necessary area and product inequalities on every feasible point. -/

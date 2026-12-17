@@ -1,5 +1,10 @@
-import StripScore
-import StrictShellPrice
+module
+
+public import StripScore
+public import StrictShellPrice
+
+@[expose] public section
+
 
 /-! A07. At a marker immediately below the existing prefix, place a
 new singleton class. The three reset regions are specified separately. -/

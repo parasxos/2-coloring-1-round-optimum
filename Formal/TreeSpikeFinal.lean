@@ -1,4 +1,9 @@
-import TreeSpikeLaw
+module
+
+public import TreeSpikeLaw
+
+@[expose] public section
+
 
 /-! A06 and A10. Vanishing on a longer interval contradicts the
 definition of the full common interval. The argument does not assume

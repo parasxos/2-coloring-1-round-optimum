@@ -1,5 +1,10 @@
-import SharpSupportMean
-import SharpSupportGuest
+module
+
+public import SharpSupportMean
+public import SharpSupportGuest
+
+@[expose] public section
+
 
 /-! R13. The gain from the new-rank test equals the exchange slack in
 the original optimized rule. No independent residual optimum is used. -/

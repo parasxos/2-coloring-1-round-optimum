@@ -1,4 +1,9 @@
-import SharpMatchMargin
+module
+
+public import SharpMatchMargin
+
+@[expose] public section
+
 
 /-! W17. The two polynomial comparisons in central-length units.
 The projection cost is paid from the observed area, without discarding

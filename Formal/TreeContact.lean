@@ -1,5 +1,10 @@
-import TreeTrial
-import SharpTransfer
+module
+
+public import TreeTrial
+public import SharpTransfer
+
+@[expose] public section
+
 
 /-!
 Trial against a contact, with no shape assumptions on the contact.
@@ -52,7 +57,7 @@ lemma incoming_meas {f : Event} (hf : MeasurableSet f) : Measurable (incoming f)
 lemma selected_mass {f : Event} {A : Pairs} (hf : MeasurableSet f) (ha : MeasurableSet A) :
     M (selected f A) = ∫ p, A.indicator (incoming f) p := by
   have hm := selected_meas hf ha
-  rw [M, ← integral_indicator_one hm, Measure.volume_eq_prod,
+  erw [M, ← integral_indicator_one hm, Measure.volume_eq_prod,
     integral_prod_symm _ ((integrable_const 1).indicator hm)]
   apply integral_congr_ae
   filter_upwards with p

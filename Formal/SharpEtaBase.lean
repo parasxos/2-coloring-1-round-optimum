@@ -1,4 +1,9 @@
-import SharpSplitPenalty
+module
+
+public import SharpSplitPenalty
+
+@[expose] public section
+
 
 /-! The first ingredient of the extra-strip test in alt-contact (2).
 For a low third label, a one at a positive center and a left

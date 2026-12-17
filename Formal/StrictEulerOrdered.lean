@@ -1,4 +1,9 @@
-import StrictEulerPrefix
+module
+
+public import StrictEulerPrefix
+
+@[expose] public section
+
 
 /-! R10. An ordered comparison on the original rule, with an integrated charge for imperfect exterior prices. -/
 open Set MeasureTheory Filter

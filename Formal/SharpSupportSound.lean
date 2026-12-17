@@ -1,4 +1,9 @@
-import SharpSupportSigns
+module
+
+public import SharpSupportSigns
+
+@[expose] public section
+
 
 /-! W02 and W04. Soundness of the entire partition. -/
 namespace Colouring.Continuum.Residual.Support

@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 /-!
 Scalar shell comparisons in section 1 of alt-matching at 58fe40c.
 All lengths in this file are measured in units of K. In particular

@@ -1,4 +1,9 @@
-import TreeSplitEqual
+module
+
+public import TreeSplitEqual
+
+@[expose] public section
+
 
 /-! A09. Local interface for two consecutive strips. Their exterior
 limits and the decisions on the adjacent wing are unchanged by resets

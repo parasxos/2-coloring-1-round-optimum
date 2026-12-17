@@ -1,5 +1,10 @@
-import Colouring.Finite
-import Colouring.Unrestricted
+module
+
+public import Colouring.Finite
+public import Colouring.Unrestricted
+
+@[expose] public section
+
 
 open MeasureTheory
 open scoped unitInterval

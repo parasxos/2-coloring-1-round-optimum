@@ -1,4 +1,9 @@
-import StrictResetCap
+module
+
+public import StrictResetCap
+
+@[expose] public section
+
 
 /-! A09. On a new layer the incoming price at every residual centre
 is independent of the last label. This uses the saturation of the
@@ -49,7 +54,6 @@ theorem price :
   apply measureReal_congr
   filter_upwards [hr,hs',hn,volume.ae_ne (lowerCut g),volume.ae_ne (σ l)]
     with z hz hs'' hn' hzq hzl
-  apply propext
   rcases lt_or_gt_of_ne hzq with hl|hu
   · have he := hz.2.2 (Or.inl (show fixed (lowerCut g) l z r.1 r.2 from
       fun ht => hl.not_ge ht.1.le))

@@ -1,4 +1,9 @@
-import Rearrange
+module
+
+public import Rearrange
+
+@[expose] public section
+
 
 /-!
 Almost-everywhere sequential compactness of alternating Boolean rules.

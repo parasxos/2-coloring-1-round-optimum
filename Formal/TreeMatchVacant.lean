@@ -1,5 +1,10 @@
-import TreeMatchBill
-import TreeSpikeTriangle
+module
+
+public import TreeMatchBill
+public import TreeSpikeTriangle
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -59,7 +64,7 @@ lemma missing :
       filter_upwards [hw,volume.ae_ne (lowerCut (flipOuter g))]
         with z ⟨hi,_,hp⟩ hz ht
       by_contra hu
-      have hl:=lt_of_le_of_ne (le_of_not_gt hu) hz
+      have hl:=lt_of_le_of_ne (α := I) (le_of_not_gt hu) hz
       have hb : g (z,x,v.1)=true :=
         (hi (.inl (fun h=>hl.not_gt (a.pins.order.trans h.1)))).symm.trans ht
       have hm:upperTrace g x<v.1:=((hp hl).mp hb).2

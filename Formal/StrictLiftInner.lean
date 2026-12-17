@@ -1,4 +1,9 @@
-import StrictLiftPrefix
+module
+
+public import StrictLiftPrefix
+
+@[expose] public section
+
 
 /-! W11–W18. The two shared ranks are residual. Full sections survive arbitrary changes of density. -/
 open Set MeasureTheory Filter

@@ -1,5 +1,10 @@
-import SharpJointData
-import SharpJointBox
+module
+
+public import SharpJointData
+public import SharpJointBox
+
+@[expose] public section
+
 
 /-! W16. Every true box comparison holds on the entire real box.
 The fit of W and B only uses upper and lower bounds supplied by Data. -/

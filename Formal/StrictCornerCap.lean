@@ -1,4 +1,9 @@
-import StrictCornerEdges
+module
+
+public import StrictCornerEdges
+
+@[expose] public section
+
 
 /-! W09. Exact cap on the right price. -/
 open Set MeasureTheory Filter

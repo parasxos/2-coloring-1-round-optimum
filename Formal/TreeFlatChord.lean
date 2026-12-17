@@ -1,5 +1,10 @@
-import StrictOneFlatInitial
-import TreeFlatBand
+module
+
+public import StrictOneFlatInitial
+public import TreeFlatBand
+
+@[expose] public section
+
 
 /-! A14. The effective width bound pays the entire remaining collision
 charge. No lower bound on the gap is needed. -/

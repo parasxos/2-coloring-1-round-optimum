@@ -1,4 +1,9 @@
-import TreeProjectionArea
+module
+
+public import TreeProjectionArea
+
+@[expose] public section
+
 
 /-! P08 and the geometric input to P09. The same terminal width
 simultaneously produces the lower zero rectangle and a subset of

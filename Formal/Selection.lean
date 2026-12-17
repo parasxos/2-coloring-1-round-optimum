@@ -1,6 +1,11 @@
-import Mean
-import Compact
-import Bridge
+module
+
+public import Mean
+public import Compact
+public import Bridge
+
+@[expose] public section
+
 
 open MeasureTheory Set Filter Topology
 open scoped unitInterval

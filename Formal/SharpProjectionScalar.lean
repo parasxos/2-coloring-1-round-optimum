@@ -1,8 +1,13 @@
-import SharpProjectionData
-import SharpProjection
-import TreeReverse
-import StrictNormalTail
-import MiddleSplit
+module
+
+public import SharpProjectionData
+public import SharpProjection
+public import TreeReverse
+public import StrictNormalTail
+public import MiddleSplit
+
+@[expose] public section
+
 
 /-! P05. Charge the oriented end against the middle inequality
 before dropping the nonnegative factor. In particular no positive

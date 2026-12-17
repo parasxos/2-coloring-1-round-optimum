@@ -1,4 +1,9 @@
-import SharpStripChord
+module
+
+public import SharpStripChord
+
+@[expose] public section
+
 
 /-! A08. Use the same row factor on every nonnegative source of excess.
 The gain on the modified columns is retained in both exterior bounds. -/

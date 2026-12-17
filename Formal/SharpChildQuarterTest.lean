@@ -1,4 +1,9 @@
-import SharpChildQuarter
+module
+
+public import SharpChildQuarter
+
+@[expose] public section
+
 
 /-! W13. The small second arm permits one fixed substitution at
 .11. The first substitution retains the two low-width charges. -/

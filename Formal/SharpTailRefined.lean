@@ -1,4 +1,9 @@
-import SharpTailArea
+module
+
+public import SharpTailArea
+
+@[expose] public section
+
 
 /-! Refined tail correction. Before the last p ranks we retain the
 saving from the opposite trace on the reflected input. -/

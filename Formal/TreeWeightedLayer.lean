@@ -1,6 +1,11 @@
-import SharpEdgeLayer
-import SharpTailControl
-import TreeWeightedUpper
+module
+
+public import SharpEdgeLayer
+public import SharpTailControl
+public import TreeWeightedUpper
+
+@[expose] public section
+
 
 /-! W15. Clipped layer identities on the normalized residual interval,
 using only the monotone traces. These areas are defined by the

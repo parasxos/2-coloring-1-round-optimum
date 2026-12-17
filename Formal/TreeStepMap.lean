@@ -1,6 +1,11 @@
-import TreeStepEndSum
-import SharpChildTransfer
-import TreeWeightedPairTrial
+module
+
+public import TreeStepEndSum
+public import SharpChildTransfer
+public import TreeWeightedPairTrial
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

@@ -1,4 +1,9 @@
-import StripBoundary
+module
+
+public import StripBoundary
+
+@[expose] public section
+
 
 /-! Local estimates used for a marker taken on the residual side. -/
 open Set MeasureTheory Filter

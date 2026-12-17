@@ -1,4 +1,9 @@
-import StrictWeightedPins
+module
+
+public import StrictWeightedPins
+
+@[expose] public section
+
 
 /-! W06. A positive pinned interval supplies nonzero selected rows below the cut. -/
 open Set MeasureTheory Filter

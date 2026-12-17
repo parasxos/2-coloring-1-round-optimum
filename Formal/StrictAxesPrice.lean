@@ -1,5 +1,10 @@
-import TreeWeightedPairData
-import TreeWeightedGeometry
+module
+
+public import TreeWeightedPairData
+public import TreeWeightedGeometry
+
+@[expose] public section
+
 
 /-! W11. The high trial attains at least the opposite inverse area at every regular upper pair. -/
 open Set MeasureTheory Filter

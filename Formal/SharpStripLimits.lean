@@ -1,4 +1,9 @@
-import SharpStripPrice
+module
+
+public import SharpStripPrice
+
+@[expose] public section
+
 
 /-! A07. Dominated convergence for the two collision prices at the
 right edge of a residual interval. The sampled ranks may obey any

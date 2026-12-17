@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-!
 Direct evaluation of the nested tree construction on iid uniform seeds.

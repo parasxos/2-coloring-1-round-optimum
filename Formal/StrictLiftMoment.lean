@@ -1,4 +1,9 @@
-import StrictLiftBox
+module
+
+public import StrictLiftBox
+
+@[expose] public section
+
 
 /-! W11–W18. Four sampled labels with a common bounded density realize the homogeneous score. -/
 open Set MeasureTheory Filter

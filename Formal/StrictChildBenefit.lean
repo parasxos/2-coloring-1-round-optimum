@@ -1,6 +1,11 @@
-import StrictChildLift
-import StrictChildRows
-import StrictChildTriangle
+module
+
+public import StrictChildLift
+public import StrictChildRows
+public import StrictChildTriangle
+
+@[expose] public section
+
 
 /-!
 E05. Original-rank lower bound on the benefit in the ordered trial

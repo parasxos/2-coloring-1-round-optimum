@@ -1,4 +1,9 @@
-import TreeEulerShift
+module
+
+public import TreeEulerShift
+
+@[expose] public section
+
 
 /-! R10. Sum the first marker charge over the equal strips. -/
 open Set MeasureTheory Filter

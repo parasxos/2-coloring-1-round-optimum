@@ -1,4 +1,9 @@
-import TreeStepLow
+module
+
+public import TreeStepLow
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

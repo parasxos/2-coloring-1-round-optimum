@@ -1,4 +1,9 @@
-import SharpChildPrices
+module
+
+public import SharpChildPrices
+
+@[expose] public section
+
 
 /-! W13. At half the first shifted cut, an upper bound on the loss
 coefficient is affine after multiplication by the first arm. Two

@@ -1,5 +1,10 @@
-import TreeSplitFinal
-import StripTrial
+module
+
+public import TreeSplitFinal
+public import StripTrial
+
+@[expose] public section
+
 
 /-! A10. A positive reverse area is impossible at an endpoint.
 A violation of the exact theorem must have an entirely flat smaller side. -/

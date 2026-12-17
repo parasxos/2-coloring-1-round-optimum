@@ -1,5 +1,10 @@
-import StrictKernelIntegrals
-import TreeTerminalColumn
+module
+
+public import StrictKernelIntegrals
+public import TreeTerminalColumn
+
+@[expose] public section
+
 
 /-! Regular sections of the terminal class. The estimates in this
 file work for either orientation. -/

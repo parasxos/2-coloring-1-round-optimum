@@ -1,4 +1,9 @@
-import TreeMatchBare
+module
+
+public import TreeMatchBare
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -127,7 +132,6 @@ theorem difference (hm:Copies g h) (hd:cEdge g r≤d) (hw:d<w) (hF:Form g h d w)
       exact .inr h
     rw [hh hl h₁.2 h₂.1 h₂.2 h₃.1 h₃.2 he]
     exact ⟨Or.inl,fun h => h.resolve_right fun he => hl.not_gt he.1.1.2⟩
-  apply propext
   constructor
   · intro hm
     obtain ⟨hh,h₁,h₂,h₃⟩ := hm.1

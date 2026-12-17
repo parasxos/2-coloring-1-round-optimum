@@ -1,4 +1,9 @@
-import Colouring.Common
+module
+
+public import Colouring.Common
+
+@[expose] public section
+
 
 noncomputable section
 namespace Colouring

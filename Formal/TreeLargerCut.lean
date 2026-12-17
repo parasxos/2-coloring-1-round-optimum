@@ -1,6 +1,11 @@
-import StrictCutCompare
-import SharpKernelSquare
-import TreeBinary
+module
+
+public import StrictCutCompare
+public import SharpKernelSquare
+public import TreeBinary
+
+@[expose] public section
+
 
 /-! A04. Larger-cut comparison with the full deficit on the complementary
 high child. The proof uses the low rectangle sign, not an empty top. -/

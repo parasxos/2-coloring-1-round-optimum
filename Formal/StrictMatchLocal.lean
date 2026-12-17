@@ -1,4 +1,9 @@
-import StrictMatchFaces
+module
+
+public import StrictMatchFaces
+
+@[expose] public section
+
 
 /-! K05. Endpoint chords retaining the weighted exterior charges. -/
 open Set MeasureTheory Filter

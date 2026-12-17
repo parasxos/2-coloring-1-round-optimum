@@ -1,4 +1,9 @@
-import StrictEqualOverflow
+module
+
+public import StrictEqualOverflow
+
+@[expose] public section
+
 
 /-! E02 and E03. Rigidity at equal cuts conditional only on the
 reweighting estimate E01. All constants are for the true optimum. -/

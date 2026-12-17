@@ -1,7 +1,12 @@
-import SharpLocalization
-import SharpDelete
-import SharpEqual
-import TreeBinary
+module
+
+public import SharpLocalization
+public import SharpDelete
+public import SharpEqual
+public import TreeBinary
+
+@[expose] public section
+
 
 /-!
 Join C07, C08, C09, C14a, B01, Z09 and E03 at the actual unrestricted

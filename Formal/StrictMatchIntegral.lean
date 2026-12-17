@@ -1,4 +1,9 @@
-import StrictMatchLocal
+module
+
+public import StrictMatchLocal
+
+@[expose] public section
+
 
 /-! K05. Integrate both parts of the residual cube, retaining the preceding band debit. -/
 open Set MeasureTheory Filter

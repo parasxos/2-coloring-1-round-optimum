@@ -1,4 +1,9 @@
-import TreeCharge
+module
+
+public import TreeCharge
+
+@[expose] public section
+
 
 /-!
 C13. The inverse charge from the first interval admits two lower

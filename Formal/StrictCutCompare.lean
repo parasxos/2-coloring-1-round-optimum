@@ -1,6 +1,11 @@
-import StrictCutArea
-import StrictChildSurplus
-import ActivePair
+module
+
+public import StrictCutArea
+public import StrictChildSurplus
+public import ActivePair
+
+@[expose] public section
+
 
 /-!
 E06 and P02. Insert the charged cubic, the paired deletion term and

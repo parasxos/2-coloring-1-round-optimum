@@ -1,4 +1,9 @@
-import TreeTerminalColumn
+module
+
+public import TreeTerminalColumn
+
+@[expose] public section
+
 
 /-! Payment at an active column by the opposite projection edge.
 This theorem uses only equality almost everywhere of the traces of

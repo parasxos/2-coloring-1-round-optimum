@@ -1,5 +1,10 @@
-import StrictEulerArms
-import SharpEulerRaw
+module
+
+public import StrictEulerArms
+public import SharpEulerRaw
+
+@[expose] public section
+
 
 /-! R10. Both ordered arms, their missing area and an arbitrary nonincreasing defect on the larger arm. -/
 open Set MeasureTheory Filter

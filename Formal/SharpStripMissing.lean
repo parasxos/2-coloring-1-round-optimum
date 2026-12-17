@@ -1,4 +1,9 @@
-import SharpStripTail
+module
+
+public import SharpStripTail
+
+@[expose] public section
+
 
 /-! A07. A deterministic description of the set of missing rows.
 No continuity at the last full row is needed. -/

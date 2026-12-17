@@ -1,5 +1,10 @@
-import SharpLargeSequence
-import LargeDiff
+module
+
+public import SharpLargeSequence
+public import LargeDiff
+
+@[expose] public section
+
 
 /-! A12 §6. The prescribed values outside the high interior are
 independent of the precise substituted rank in the new interval. -/

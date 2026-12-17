@@ -1,5 +1,10 @@
-import SharpMarked
-import RawQuadratic
+module
+
+public import SharpMarked
+public import RawQuadratic
+
+@[expose] public section
+
 
 open MeasureTheory
 open scoped unitInterval

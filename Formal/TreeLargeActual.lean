@@ -1,6 +1,11 @@
-import TreeLargePair
-import TreeLargeRows
-import TreeLargeIntegrated
+module
+
+public import TreeLargePair
+public import TreeLargeRows
+public import TreeLargeIntegrated
+
+@[expose] public section
+
 
 /-! A13. All normalized support estimates apply to the actual prefix.
 Its width dichotomy follows from the partition and optimality. -/

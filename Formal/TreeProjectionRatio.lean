@@ -1,4 +1,9 @@
-import TreeProjectionEdge
+module
+
+public import TreeProjectionEdge
+
+@[expose] public section
+
 
 /-! The terminal class fills the smaller upper cut if t/q ≥ .44. -/
 

@@ -1,5 +1,10 @@
-import SharpJointData
-import SharpChildAxes
+module
+
+public import SharpJointData
+public import SharpChildAxes
+
+@[expose] public section
+
 
 /-! K01. The parent exchange forces a definite gap when the shorter
 side is flat. The orientation opposite to the external strip is excluded

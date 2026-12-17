@@ -1,4 +1,9 @@
-import StrictLowOutgoing
+module
+
+public import StrictLowOutgoing
+
+@[expose] public section
+
 
 /-! Row costs in the low region and the product bound. -/
 

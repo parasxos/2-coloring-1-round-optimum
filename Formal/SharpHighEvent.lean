@@ -1,4 +1,9 @@
-import SharpHighLaw
+module
+
+public import SharpHighLaw
+
+@[expose] public section
+
 
 /-! The new high label is represented by 0. Its center is inactive
 on old exterior labels. A full opposite degree permits deleting a

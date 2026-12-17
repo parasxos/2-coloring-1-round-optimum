@@ -1,4 +1,9 @@
-import TreeSwapSides
+module
+
+public import TreeSwapSides
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical
@@ -85,7 +90,6 @@ lemma strip_degrees (hw : σ l < w)
   rw [show q g=(lowerCut g:ℝ) from rfl,← ResetData.length]
   apply measureReal_congr
   filter_upwards [hv,volume.ae_ne (lowerCut g)] with z hz he
-  apply propext
   rcases hx with hx|hx
   · rcases lt_or_gt_of_ne he with h|h
     · exact iff_of_false (hz.stop h hx.1) h.not_gt

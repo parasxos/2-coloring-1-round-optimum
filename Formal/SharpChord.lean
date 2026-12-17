@@ -1,4 +1,9 @@
-import Sharp
+module
+
+public import Sharp
+
+@[expose] public section
+
 
 /-! C02. Chord at the limiting shell. A slightly weaker linear
 coefficient than the exact chord suffices for the three strict signs. -/

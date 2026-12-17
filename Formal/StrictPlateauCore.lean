@@ -1,4 +1,9 @@
-import StrictPlateauMissing
+module
+
+public import StrictPlateauMissing
+
+@[expose] public section
+
 
 /-! Z07. On the central interval the two factors in the curve functional
 are either controlled by the endpoint widths or by missing area. -/

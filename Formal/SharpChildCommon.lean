@@ -1,4 +1,9 @@
-import SharpChildEndpoint
+module
+
+public import SharpChildEndpoint
+
+@[expose] public section
+
 
 /-! W13. The larger shifted cuts permit the same two substitutions
 in both orders. Split only the lower envelope for the shell loss. -/

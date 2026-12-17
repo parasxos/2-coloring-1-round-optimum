@@ -1,8 +1,13 @@
-import SharpEdgeWidth
-import TreeEndpoints
-import LowCritical
-import LowTransfer
-import StrictLowFinal
+module
+
+public import SharpEdgeWidth
+public import TreeEndpoints
+public import LowCritical
+public import LowTransfer
+public import StrictLowFinal
+
+@[expose] public section
+
 
 /-! A short terminal interval forces the entire opposite low area to vanish.
 This uses the mixed Hessian test on the full short interval. -/

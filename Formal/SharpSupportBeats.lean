@@ -1,6 +1,11 @@
-import SharpSupportData
-import SharpSupportBox
-import SharpEulerSound
+module
+
+public import SharpSupportData
+public import SharpSupportBox
+public import SharpEulerSound
+
+@[expose] public section
+
 
 /-! W02 and W04. Convert the discriminant test into a strict
 inequality against the full range of the omitted horizontal cut. -/

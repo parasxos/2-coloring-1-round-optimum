@@ -1,4 +1,9 @@
-import SharpLargeZone
+module
+
+public import SharpLargeZone
+
+@[expose] public section
+
 
 /-! A12 §5. Ordered test (10) on actual pairs, with a price error.
 A zero first row gives uniform coverage near the upper endpoint. -/

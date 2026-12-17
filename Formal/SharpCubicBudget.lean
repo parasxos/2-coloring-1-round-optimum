@@ -1,4 +1,9 @@
-import SharpCubicLow
+module
+
+public import SharpCubicLow
+
+@[expose] public section
+
 
 /-! R11. Keep the displacement square in the binary comparison.
 Two rational linear bounds avoid estimating derivatives. -/

@@ -1,4 +1,9 @@
-import TreeCutRows
+module
+
+public import TreeCutRows
+
+@[expose] public section
+
 
 /-! The two normalized quadratic forms. Only the mixed term in the
 crossing displacement and common area needs a determinant estimate. -/

@@ -1,4 +1,9 @@
-import TreeSwapExisting
+module
+
+public import TreeSwapExisting
+
+@[expose] public section
+
 
 /-! R13 and W06. The two remaining resident patches, including the
 asymmetric edge between the last strip and the residual. -/

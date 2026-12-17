@@ -1,6 +1,11 @@
-import StrictStripeCharge
-import GapFinal
-import SharpKernelSquare
+module
+
+public import StrictStripeCharge
+public import GapFinal
+public import SharpKernelSquare
+
+@[expose] public section
+
 
 /-! A04. In the small-gap case, reverse the exterior ranks before
 the marked trial. Thus the active width is the shorter side's V.

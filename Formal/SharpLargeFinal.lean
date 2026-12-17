@@ -1,6 +1,11 @@
-import SharpLargeActual
-import SharpLargeIntegrated
-import SharpLargeScale
+module
+
+public import SharpLargeActual
+public import SharpLargeIntegrated
+public import SharpLargeScale
+
+@[expose] public section
+
 
 /-! A12. The two bounds on actual restrictions, with the smaller
 constant from alt-large §2. Both hold at every one-sided trace. -/

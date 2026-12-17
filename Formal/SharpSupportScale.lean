@@ -1,4 +1,9 @@
-import SharpSupportMargin
+module
+
+public import SharpSupportMargin
+
+@[expose] public section
+
 
 /-! W02. Return both strict arm comparisons and the separation
 margin to the original length units. -/

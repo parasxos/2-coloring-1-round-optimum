@@ -1,4 +1,9 @@
-import TreeSegmentMin
+module
+
+public import TreeSegmentMin
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

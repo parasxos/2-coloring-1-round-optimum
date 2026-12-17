@@ -1,4 +1,9 @@
-import StrictWeightedPins
+module
+
+public import StrictWeightedPins
+
+@[expose] public section
+
 
 /-! W07. Evaluate the unnormalized insertion of an ordinary rank. -/
 open Set MeasureTheory Filter

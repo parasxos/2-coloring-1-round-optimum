@@ -1,5 +1,10 @@
-import SharpTailRefined
-import TreeRefinedCharge
+module
+
+public import SharpTailRefined
+public import TreeRefinedCharge
+
+@[expose] public section
+
 
 /-! The improved price inequality at the actual contact.
 It retains the tail saving on the interval shared by the low ranks. -/

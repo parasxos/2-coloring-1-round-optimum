@@ -1,4 +1,9 @@
-import StrictAnchorRaw
+module
+
+public import StrictAnchorRaw
+
+@[expose] public section
+
 
 /-! W00. The same strict discriminant covers either orientation, including zero terminal width. -/
 open Set MeasureTheory Filter

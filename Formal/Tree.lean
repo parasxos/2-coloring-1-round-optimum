@@ -1,5 +1,10 @@
-import Bridge
-import TreeConstants
+module
+
+public import Bridge
+public import TreeConstants
+
+@[expose] public section
+
 
 /-!
 Exact upper bound for the unrestricted one-round problem.

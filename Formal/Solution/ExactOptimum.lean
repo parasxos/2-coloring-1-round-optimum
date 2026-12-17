@@ -1,4 +1,9 @@
-import TreeAttainment
+module
+
+public import TreeAttainment
+
+@[expose] public section
+
 
 /-!
 # Proofs of the challenge statements

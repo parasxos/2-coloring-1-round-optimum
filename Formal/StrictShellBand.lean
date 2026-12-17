@@ -1,6 +1,11 @@
-import StripReady
-import StrictShellPrice
-import TreeStripPin
+module
+
+public import StripReady
+public import StrictShellPrice
+public import TreeStripPin
+
+@[expose] public section
+
 
 /-! A07. Saturation of the whole low outgoing segment at upper markers. -/
 open Set MeasureTheory Filter

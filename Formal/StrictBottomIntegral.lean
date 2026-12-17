@@ -1,4 +1,9 @@
-import StrictBottomWeight
+module
+
+public import StrictBottomWeight
+
+@[expose] public section
+
 /-!
 Z04. Integrating the signed endpoint formula. No smoothness of the
 one-sided traces or absence of atoms is assumed.

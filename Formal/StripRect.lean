@@ -1,4 +1,9 @@
-import StripWingCost
+module
+
+public import StripWingCost
+
+@[expose] public section
+
 
 /-! A07. Split the exact action difference over the residual
 interval and the middle band. -/

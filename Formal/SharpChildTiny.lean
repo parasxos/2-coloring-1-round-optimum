@@ -1,4 +1,9 @@
-import SharpChildQuarterTest
+module
+
+public import SharpChildQuarterTest
+
+@[expose] public section
+
 
 /-! W13. The small second arm gives both orientations of the
 endpoint substitutions. The two width payments stay in their

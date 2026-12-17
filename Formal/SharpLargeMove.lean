@@ -1,4 +1,9 @@
-import SharpLargeInternal
+module
+
+public import SharpLargeInternal
+
+@[expose] public section
+
 
 /-! A12 §6. Classification of the three active slots on the part of
 the residual cube where a pure strip can change the rule. -/

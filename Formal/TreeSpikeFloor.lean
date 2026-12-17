@@ -1,4 +1,9 @@
-import TreeSpikeData
+module
+
+public import TreeSpikeData
+
+@[expose] public section
+
 
 /-! A06. The all-incoming ordered trial and the stronger floor of the
 actual full terminal class. The omitted cost uses only first ranks

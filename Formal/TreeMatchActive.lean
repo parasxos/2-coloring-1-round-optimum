@@ -1,6 +1,11 @@
-import TreeMatchFinal
-import TreeMatchTrial
-import TreeMatchPair
+module
+
+public import TreeMatchFinal
+public import TreeMatchTrial
+public import TreeMatchPair
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

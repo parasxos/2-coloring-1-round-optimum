@@ -1,4 +1,9 @@
-import StrictAnchorEdge
+module
+
+public import StrictAnchorEdge
+
+@[expose] public section
+
 
 /-! W00. Additional actions beyond the trial contribute the positive part of their net price. -/
 open Set MeasureTheory Filter

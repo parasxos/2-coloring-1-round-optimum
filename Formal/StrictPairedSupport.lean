@@ -1,4 +1,9 @@
-import StrictFlatPair
+module
+
+public import StrictFlatPair
+
+@[expose] public section
+
 
 /-! A15. Restrict the original optimizer to any measurable set of ranks, retaining the exact optimum coefficient. -/
 open Set MeasureTheory Filter

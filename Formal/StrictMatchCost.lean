@@ -1,5 +1,10 @@
-import StrictMatchOffer
-import StrictResetOrdered
+module
+
+public import StrictMatchOffer
+public import StrictResetOrdered
+
+@[expose] public section
+
 
 /-! K07. Ordered trial with the weighted cost on both altered sections. -/
 open Set MeasureTheory Filter

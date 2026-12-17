@@ -1,5 +1,10 @@
-import StrictCornerDisc
-import TreeWeightedSelected
+module
+
+public import StrictCornerDisc
+public import TreeWeightedSelected
+
+@[expose] public section
+
 
 /-! W09. At the right edge of the initial interval the reverse width is strictly below the height. -/
 open Set MeasureTheory Filter

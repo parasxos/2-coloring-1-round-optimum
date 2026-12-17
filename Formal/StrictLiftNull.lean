@@ -1,4 +1,9 @@
-import StrictLiftForcing
+module
+
+public import StrictLiftForcing
+
+@[expose] public section
+
 
 /-! W11–W18. Virtual endpoint laws give the same cost as a zero-width terminal class. -/
 open Set MeasureTheory Filter

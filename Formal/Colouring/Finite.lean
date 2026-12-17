@@ -1,10 +1,15 @@
-import Colouring.Baseline
-import Colouring.Bounds
-import Colouring.Compression
-import Colouring.Counts
-import Colouring.Loss
-import Colouring.RewardCount
-import Colouring.Six
+module
+
+public import Colouring.Baseline
+public import Colouring.Bounds
+public import Colouring.Compression
+public import Colouring.Counts
+public import Colouring.Loss
+public import Colouring.RewardCount
+public import Colouring.Six
+
+@[expose] public section
+
 
 namespace Colouring
 open Finset

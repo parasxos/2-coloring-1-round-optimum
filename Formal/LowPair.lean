@@ -1,4 +1,9 @@
-import LowSwap
+module
+
+public import LowSwap
+
+@[expose] public section
+
 
 /-! P12. On two neighboring windows, at most one exact low
 rank needs to be sampled. -/

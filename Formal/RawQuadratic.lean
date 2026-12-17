@@ -1,5 +1,10 @@
-import RawEven
-import TreePairIntegral
+module
+
+public import RawEven
+public import TreePairIntegral
+
+@[expose] public section
+
 
 /-! No regularity of the auxiliary rule beyond measurability is required. -/
 

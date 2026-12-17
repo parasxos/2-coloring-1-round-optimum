@@ -1,4 +1,9 @@
-import StrictResidualFinal
+module
+
+public import StrictResidualFinal
+
+@[expose] public section
+
 
 /-! R11. Score and mass primitives for the complemented matching interval. -/
 open Set MeasureTheory Filter

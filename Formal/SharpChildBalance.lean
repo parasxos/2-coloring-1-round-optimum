@@ -1,6 +1,11 @@
-import SharpChildTop
-import TreeTopOuter
-import TreeCollapse
+module
+
+public import SharpChildTop
+public import TreeTopOuter
+public import TreeCollapse
+
+@[expose] public section
+
 
 /-! W10. The insertion trial clears the central top action and extends
 the two exterior actions on a square. Reassign each missing central

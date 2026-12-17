@@ -1,4 +1,9 @@
-import TreeChildFree
+module
+
+public import TreeChildFree
+
+@[expose] public section
+
 
 /-! W03. The reflected residual window can be used without changing
 the optimal value of either of the parent window counts. -/

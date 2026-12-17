@@ -1,4 +1,9 @@
-import StrictSupportInsert
+module
+
+public import StrictSupportInsert
+
+@[expose] public section
+
 
 /-! W02. Upper prices for adding either arm are uniform across the residual. -/
 open Set MeasureTheory Filter

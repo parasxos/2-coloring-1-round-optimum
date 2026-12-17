@@ -1,7 +1,12 @@
-import TreeWeightedProduct
-import TreeWeightedPremium
-import StrictPlateauLayer
-import SharpProjectionTail
+module
+
+public import TreeWeightedProduct
+public import TreeWeightedPremium
+public import StrictPlateauLayer
+public import SharpProjectionTail
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -15,7 +20,6 @@ private lemma slice_below {F:I→ℝ} {a b:I} (hi:Integrable F volume) (h:a≤b)
     (∫ x in Iio b,F x)=(∫ x in Iio a,F x)+(∫ x in Ioo a b,F x) := by
   have he : Iio b =ᵐ[volume] Iio a ∪ Ioo a b := by
     filter_upwards [volume.ae_ne a] with x hx
-    apply propext
     exact ⟨fun hb => (hx.lt_or_gt).imp_right (fun h => ⟨h,hb⟩),
       fun hu => hu.elim (fun h' => lt_of_lt_of_le h' h) And.right⟩
   have hd : Disjoint (Iio a) (Ioo a b) := disjoint_left.mpr fun _ h h' => h'.1.not_gt h

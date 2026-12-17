@@ -1,4 +1,9 @@
-import StrictOneFlat
+module
+
+public import StrictOneFlat
+
+@[expose] public section
+
 
 /-! A11. The two exterior rank strips and their exact integrated prices. -/
 open Set MeasureTheory Filter

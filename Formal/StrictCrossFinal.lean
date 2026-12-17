@@ -1,5 +1,10 @@
-import StrictCrossRestrict
-import LargeSupport
+module
+
+public import StrictCrossRestrict
+public import LargeSupport
+
+@[expose] public section
+
 
 /-! R04. A crossed block would place an inadmissibly small upper bound on the actual winning score. -/
 open Set MeasureTheory Filter

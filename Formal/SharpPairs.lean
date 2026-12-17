@@ -1,5 +1,10 @@
-import ContactData
-import SharpSpectator
+module
+
+public import ContactData
+public import SharpSpectator
+
+@[expose] public section
+
 
 /-! C11 to C07. Two neighboring ranks in the first interval determine
 the action by comparison of the third rank with the opposite cut. -/

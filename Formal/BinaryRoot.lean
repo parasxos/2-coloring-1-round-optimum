@@ -1,4 +1,9 @@
-import SharpHinges
+module
+
+public import SharpHinges
+
+@[expose] public section
+
 
 /-! Unconditional B01 and a decomposition of the candidate gap. -/
 

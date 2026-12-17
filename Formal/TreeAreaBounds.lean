@@ -1,4 +1,9 @@
-import TreeArea
+module
+
+public import TreeArea
+
+@[expose] public section
+
 
 /-!
 C04. The positive part avoids each missing border, and admits a product

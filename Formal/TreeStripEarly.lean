@@ -1,4 +1,9 @@
-import StripPrefix
+module
+
+public import StripPrefix
+
+@[expose] public section
+
 
 /-! A09. A pure prefix reaches each ordered point above its lower edge. -/
 

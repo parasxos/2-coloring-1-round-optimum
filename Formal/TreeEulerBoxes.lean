@@ -1,4 +1,9 @@
-import TreeEulerShift
+module
+
+public import TreeEulerShift
+
+@[expose] public section
+
 
 /-! R10. A common integral for all overlaps of the three middle-rank
 windows retains precisely the same intermediate mark in both factors. -/

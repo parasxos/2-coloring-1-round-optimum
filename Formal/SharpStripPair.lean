@@ -1,5 +1,10 @@
-import SharpStripLimits
-import StrictResetCap
+module
+
+public import SharpStripLimits
+public import StrictResetCap
+
+@[expose] public section
+
 
 /-! A07. A lower bound for the incoming degree implies the
 outgoing intermediate wing vanishes. The comparison applies

@@ -1,4 +1,9 @@
-import StrictFlipZero
+module
+
+public import StrictFlipZero
+
+@[expose] public section
+
 
 /-!
 Z02. Exact inversion on the support of the two weights. The converse
@@ -27,7 +32,6 @@ theorem band_inverse (hf : Measurable f) (h : Minimal 0 f) :
       fun he => hn ((measureReal_eq_zero_iff (measure_ne_top _ _)).mpr he)
     apply measureReal_congr
     filter_upwards [hb] with i hi
-    apply propext
     refine ⟨hi.1.1,fun hd => ?_⟩
     have u := mass_zero_ae (u:=fun l => f (i,s,l)) hd
     obtain ⟨z,hz,hz',hz''⟩ :=
@@ -43,7 +47,6 @@ theorem band_inverse (hf : Measurable f) (h : Minimal 0 f) :
       fun he => hn ((measureReal_eq_zero_iff (measure_ne_top _ _)).mpr he)
     apply measureReal_congr
     filter_upwards [hc] with i hi
-    apply propext
     refine ⟨hi.1.2,fun hd => ?_⟩
     have u := mass_zero_ae (u:=fun l => f (l,s,i)) hd
     obtain ⟨z,hz,hz',hz''⟩ :=

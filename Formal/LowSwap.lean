@@ -1,4 +1,9 @@
-import LowProfile
+module
+
+public import LowProfile
+
+@[expose] public section
+
 
 /-! P12. Conditional permutation of a quadruple with one independent
 rank. The unused second label lets us reuse the terminal permutation

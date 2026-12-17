@@ -1,6 +1,11 @@
-import TreeMatchInitial
-import TreeMatchScale
-import TreeMatchRepeat
+module
+
+public import TreeMatchInitial
+public import TreeMatchScale
+public import TreeMatchRepeat
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

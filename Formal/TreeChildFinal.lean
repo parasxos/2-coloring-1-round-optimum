@@ -1,6 +1,11 @@
-import TreeChildLimit
-import TreeChildTotals
-import SharpSupportConstant
+module
+
+public import TreeChildLimit
+public import TreeChildTotals
+public import SharpSupportConstant
+
+@[expose] public section
+
 
 /-! W03 and the repetition in W04. The first- and last-position
 lengths attain the corresponding full-column and full-row lengths

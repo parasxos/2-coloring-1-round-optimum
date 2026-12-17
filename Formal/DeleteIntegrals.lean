@@ -1,5 +1,10 @@
-import DeleteSetup
-import TreeCollapse
+module
+
+public import DeleteSetup
+public import TreeCollapse
+
+@[expose] public section
+
 
 /-! The pair payoff counts every pair in the two windows. The third term
 of the collision count is the actual shared low pair. -/

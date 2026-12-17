@@ -1,5 +1,10 @@
-import TreeCutFlat
-import TreeCutCore
+module
+
+public import TreeCutFlat
+public import TreeCutCore
+
+@[expose] public section
+
 
 /-! E07 and P02. Scalar exclusion by the common six rational rows,
 including the degenerate clipped crossing. -/

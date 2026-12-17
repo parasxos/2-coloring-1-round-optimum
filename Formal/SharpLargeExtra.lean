@@ -1,5 +1,10 @@
-import SharpLargeSubstitute
-import TreeSplitMerged
+module
+
+public import SharpLargeSubstitute
+public import TreeSplitMerged
+
+@[expose] public section
+
 
 /-! A12 §6. The trial realizes an additional pure strip.
 Width is left free until the adjacent-block comparison. -/

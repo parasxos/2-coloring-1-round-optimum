@@ -1,4 +1,9 @@
-import StrictPairedMass
+module
+
+public import StrictPairedMass
+
+@[expose] public section
+
 
 /-! A15. Subtract the paired residual bound from the full optimum using the exact prefix charge. -/
 open Set MeasureTheory Filter

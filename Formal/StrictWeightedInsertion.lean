@@ -1,5 +1,10 @@
-import StrictWeightedAverage
-import TreeTransportFields
+module
+
+public import StrictWeightedAverage
+public import TreeTransportFields
+
+@[expose] public section
+
 
 /-! W07. All four incoming and outgoing charges keep the same scale under transport. -/
 open Set MeasureTheory Filter

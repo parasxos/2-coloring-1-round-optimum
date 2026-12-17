@@ -1,5 +1,10 @@
-import Colouring.Common
-import Colouring.Cancel
+module
+
+public import Colouring.Common
+public import Colouring.Cancel
+
+@[expose] public section
+
 
 namespace Colouring
 
@@ -27,21 +32,21 @@ private theorem paired_of_reward {n : ℕ} {f : Rule n} {l a b c : Fin n}
   obtain ⟨hl,_,_,hu,s,h1,h2,h3,h4,h5,h6⟩ := h
   exact ⟨hl,hu,s,⟨h1,h4⟩,⟨h2,h5⟩,⟨h3,by simpa using h6⟩⟩
 
-private def symReward {n : ℕ} (f : Rule n) (l a b c : Fin n) : Prop :=
+def symReward {n : ℕ} (f : Rule n) (l a b c : Fin n) : Prop :=
   reward f l a b c ∨ reward f l a c b ∨ reward f l b a c ∨
     reward f l b c a ∨ reward f l c a b ∨ reward f l c b a
 
-private theorem sym_swap {n : ℕ} {f : Rule n} {l a b c : Fin n}
+theorem sym_swap {n : ℕ} {f : Rule n} {l a b c : Fin n}
     (h : symReward f l a b c) : symReward f l b a c := by
   unfold symReward at *
   tauto
 
-private theorem sym_rotate {n : ℕ} {f : Rule n} {l a b c : Fin n}
+theorem sym_rotate {n : ℕ} {f : Rule n} {l a b c : Fin n}
     (h : symReward f l a b c) : symReward f l b c a := by
   unfold symReward at *
   tauto
 
-private theorem sym_ne {n : ℕ} {f : Rule n} {l a b c : Fin n}
+theorem sym_ne {n : ℕ} {f : Rule n} {l a b c : Fin n}
     (h : symReward f l a b c) : a ≠ b := by
   unfold symReward at h
   rcases h with h | h | h | h | h | h <;> unfold reward at h <;> omega
@@ -486,7 +491,7 @@ private theorem ordered_cancel {n : ℕ} {f : Rule n} (hf : Alt f) {l a b c d x 
 theorem reward_support {n : ℕ} {f : Rule n} {l a b c : Fin n} (h : reward f l a b c) :
     l < a ∧ a < b ∧ b < c ∧ c < l.rev := ⟨h.1,h.2.1,h.2.2.1,h.2.2.2.1⟩
 
-private theorem sym_cancel {n : ℕ} {f : Rule n} (hf : Alt f) {l a b c d x : Fin n}
+theorem sym_cancel {n : ℕ} {f : Rule n} (hf : Alt f) {l a b c d x : Fin n}
     (h0 : symReward f l a b c) (h1 : symReward f l a b d)
     (h2 : symReward f l c d x) : False := by
   rcases le_total a b with hab | hba <;> rcases le_total c d with hcd | hdc

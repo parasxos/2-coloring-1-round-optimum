@@ -1,4 +1,9 @@
-import StrictLiftMatrix
+module
+
+public import StrictLiftMatrix
+
+@[expose] public section
+
 
 /-! W11–W18. On the terminal support, the selected incoming column has the full lower width. -/
 open Set MeasureTheory Filter
@@ -36,7 +41,7 @@ theorem State.prem_low :
   have he: Action.col (selected f) x=0 := by
     refine (measureReal_congr (t:=∅) ?_).trans measureReal_empty
     filter_upwards [hy] with y hh
-    exact propext ⟨fun h=>False.elim ((hh h).2.not_gt h'),fun h=>False.elim h⟩
+    exact ⟨fun h=>False.elim ((hh h).2.not_gt h'),fun h=>False.elim h⟩
   rw [prem,hx h',he,add_zero]
 
 theorem State.prem_high (hi:Ceiling f H) :
@@ -45,11 +50,11 @@ theorem State.prem_high (hi:Ceiling f H) :
   have he:Action.row (selected f) y=0:=by
     refine (measureReal_congr (t:=∅) ?_).trans measureReal_empty
     filter_upwards [hy] with z hz
-    exact propext ⟨fun h=>False.elim ((hz h).1.not_gt (hi.cut _ hh)),fun h=>False.elim h⟩
+    exact ⟨fun h=>False.elim ((hz h).1.not_gt (hi.cut _ hh)),fun h=>False.elim h⟩
   rw [prem,he,zero_add,q,←massIio]
   apply measureReal_congr
   filter_upwards [hx,hi.top] with x h₁ h₂
-  exact propext ⟨fun h=>(h₁.mp h).1,fun h=>h₁.mpr ⟨h,h₂ h y hh⟩⟩
+  exact ⟨fun h=>(h₁.mp h).1,fun h=>h₁.mpr ⟨h,h₂ h y hh⟩⟩
 
 lemma prem_bd : Bounded (prem f) := by
   have hi:=WeightedLayer.selected_meas d.meas

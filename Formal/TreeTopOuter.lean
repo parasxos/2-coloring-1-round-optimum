@@ -1,4 +1,9 @@
-import TreeTopActions
+module
+
+public import TreeTopActions
+
+@[expose] public section
+
 
 /-!
 C06. The two exterior actions of the last type omit precisely the zero

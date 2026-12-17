@@ -1,6 +1,11 @@
-import SharpChildFrame
-import TreeWeightedTests
-import SharpChildTestPoints
+module
+
+public import SharpChildFrame
+public import TreeWeightedTests
+public import SharpChildTestPoints
+
+@[expose] public section
+
 
 /-! W10. Orient the actual projected lengths by the larger projection
 excess. The shell on the maximizing parent is used exactly once. -/

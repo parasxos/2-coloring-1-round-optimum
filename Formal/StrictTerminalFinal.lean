@@ -1,4 +1,9 @@
-import StrictTerminalCost
+module
+
+public import StrictTerminalCost
+
+@[expose] public section
+
 
 /-! P09. Terminal representative with the original upper traces
 almost everywhere and both lower cuts exactly. -/

@@ -1,4 +1,9 @@
-import Bottom
+module
+
+public import Bottom
+
+@[expose] public section
+
 open MeasureTheory Set Filter Topology
 open scoped unitInterval
 noncomputable section
@@ -87,7 +92,6 @@ lemma center_mass (hf : Measurable f) :
     have b : MeasurePreserving (Prod.snd : I × I → I) volume volume := measurePreserving_snd
     filter_upwards [a.quasiMeasurePreserving.tendsto_ae.eventually hz,
       b.quasiMeasurePreserving.tendsto_ae.eventually hz] with p hp hq
-    apply propext
     simp [centerLow,hp,hq,lt_iff_le_and_ne,ne_comm]
   rw [measureReal_congr h,measureReal_compl (measurableSet_eq_fun (threshold_meas hf) measurable_const),
     probReal_univ]

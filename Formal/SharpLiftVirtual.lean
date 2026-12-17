@@ -1,4 +1,9 @@
-import SharpLiftMixed
+module
+
+public import SharpLiftMixed
+
+@[expose] public section
+
 
 /-! W12. Arbitrary precision top placements from existing ranks.
 All exceptional sets are measured in the original product law. -/

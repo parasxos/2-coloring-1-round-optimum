@@ -1,4 +1,9 @@
-import StrictTerminalAverage
+module
+
+public import StrictTerminalAverage
+
+@[expose] public section
+
 
 /-! P09. First ordered limit. In an adjacent pair, the first rank
 goes to one while the second rank remains fixed. -/

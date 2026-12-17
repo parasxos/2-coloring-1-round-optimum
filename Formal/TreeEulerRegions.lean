@@ -1,5 +1,10 @@
-import TreeEulerMarker
-import StrictEulerBasic
+module
+
+public import TreeEulerMarker
+public import StrictEulerBasic
+
+@[expose] public section
+
 
 /-! R10. The four exterior rectangles contribute constants. Only the
 pairs HH, HX and XX can involve a free decision. -/

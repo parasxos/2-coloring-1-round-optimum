@@ -1,5 +1,10 @@
-import StrictEqualPlateau
-import TreeArea
+module
+
+public import StrictEqualPlateau
+public import TreeArea
+
+@[expose] public section
+
 
 /-! E02. The low square identity and the two areas of excess widths.
 This uses the actual j and allows a positive H at this stage. -/

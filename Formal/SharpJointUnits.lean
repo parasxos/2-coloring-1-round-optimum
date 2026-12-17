@@ -1,4 +1,9 @@
-import SharpJointScale
+module
+
+public import SharpJointScale
+
+@[expose] public section
+
 
 /-! W15 and W16. Interface between the true plateau on the residual
 interval and the central units of the scalar comparison. -/

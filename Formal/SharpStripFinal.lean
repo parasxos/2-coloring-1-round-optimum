@@ -1,4 +1,9 @@
-import SharpStripFull
+module
+
+public import SharpStripFull
+
+@[expose] public section
+
 
 /-! A07 and A08. The strict shell comparison at a measured prefix
 forces a positive missing region and the clean triangular tail. -/
@@ -24,7 +29,7 @@ private lemma kg_bounds (hr : Frame (t g-l) (u g) (q g-t g) (rm f) (vm f)) :
   have hc := (child_gap a b).1
   constructor
   · have hh : (∫ z in F g l, paidExcess g w₀ w₁ z) ≤ ∫ ξ in band g, w₁ ξ :=
-      (setIntegral_mono_set d.p_bd.int.integrableOn (Eventually.of_forall d.pp)
+      (setIntegral_mono_set (s := F g l) d.p_bd.int.integrableOn (Eventually.of_forall d.pp)
         (Eventually.of_forall fun _ h => h.1)).trans_eq (d.paid_total a b)
     have h₀ (y : I) (hy : y ∈ J g l) : min 1 (M g l y/(t g-l)) ≤ unpaid g l y := by
       rw [unpaid_eq hy]

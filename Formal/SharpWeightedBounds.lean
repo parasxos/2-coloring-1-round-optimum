@@ -1,4 +1,9 @@
-import SharpWeightedInputs
+module
+
+public import SharpWeightedInputs
+
+@[expose] public section
+
 
 /-! W08. All scalar bounds in original coordinates, conditional only
 on the two concrete rank variations. -/

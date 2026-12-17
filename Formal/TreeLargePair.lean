@@ -1,4 +1,9 @@
-import TreeLargeBlocks
+module
+
+public import TreeLargeBlocks
+
+@[expose] public section
+
 
 /-! A13. Reusing the ordered merge comparison on the final two
 actual blocks of a prefix. -/

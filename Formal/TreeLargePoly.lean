@@ -1,4 +1,9 @@
-import TreeLargeArea
+module
+
+public import TreeLargeArea
+
+@[expose] public section
+
 
 /-! A13. Cubic support inequalities. The exact Simpson identity for
 a cubic proves the required monotonicity on closed intervals. -/

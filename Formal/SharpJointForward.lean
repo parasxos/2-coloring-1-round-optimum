@@ -1,5 +1,10 @@
-import SharpJointPay
-import SharpJointEuler
+module
+
+public import SharpJointPay
+public import SharpJointEuler
+
+@[expose] public section
+
 
 /-! W16, original orientation. We use only the second inequality of
 the corrected R3 estimate. The scalar conclusion can therefore charge

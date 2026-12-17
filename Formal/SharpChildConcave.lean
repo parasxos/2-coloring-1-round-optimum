@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! W18. The two rational penalties are convex on the three affine
 segments used to evaluate the discriminant. -/

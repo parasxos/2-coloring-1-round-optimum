@@ -1,4 +1,9 @@
-import SharpCubicData
+module
+
+public import SharpCubicData
+
+@[expose] public section
+
 
 /-! R11 and R12. Scalar Euler quantities, with lengths scaled by u.
 The real s is the lower bound on the strip gain divided by z squared. -/

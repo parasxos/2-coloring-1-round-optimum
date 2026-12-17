@@ -1,5 +1,10 @@
-import TreeSegment
-import StrictCornerCap
+module
+
+public import TreeSegment
+public import StrictCornerCap
+
+@[expose] public section
+
 
 /-! W13. Transfer the terminal inequalities from central length
 units to the normalized residual law used by the ordered trials. -/

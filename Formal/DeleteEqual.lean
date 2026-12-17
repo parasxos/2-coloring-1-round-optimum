@@ -1,7 +1,12 @@
-import DeleteTrial
-import DeleteLaw
-import StrictChild
-import StrictEqualRoot
+module
+
+public import DeleteTrial
+public import DeleteLaw
+public import StrictChild
+public import StrictEqualRoot
+
+@[expose] public section
+
 
 /-! E01 to E03 by pair deletion. This does not assume a null upper
 plateau, any restrictions on the two areas or a prescribed high child. -/

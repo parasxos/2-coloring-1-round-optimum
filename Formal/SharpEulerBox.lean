@@ -1,5 +1,10 @@
-import SharpEulerData
-import SharpCoverage
+module
+
+public import SharpEulerData
+public import SharpCoverage
+
+@[expose] public section
+
 
 /-! R11 and R12. Dyadic boxes for the uniform-denominator
 one-quadratic test. A partition proves a fact about every real point

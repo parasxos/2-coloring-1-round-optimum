@@ -1,4 +1,9 @@
-import StrictKernelFields
+module
+
+public import StrictKernelFields
+
+@[expose] public section
+
 
 /-! Relabel the two marked slots as the first pair and integrate the
 other two. This avoids assumptions on the kernel along the diagonal. -/

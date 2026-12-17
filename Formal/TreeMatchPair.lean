@@ -1,5 +1,10 @@
-import TreeMatchHit
-import SharpMatchActive
+module
+
+public import TreeMatchHit
+public import SharpMatchActive
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

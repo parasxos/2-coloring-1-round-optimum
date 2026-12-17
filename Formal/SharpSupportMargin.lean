@@ -1,4 +1,9 @@
-import SharpSupportPrice
+module
+
+public import SharpSupportPrice
+
+@[expose] public section
+
 
 /-! W02. The discriminants rule out either short arm. The product
 estimate gives strict separation once the two trace costs are joined. -/

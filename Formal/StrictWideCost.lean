@@ -1,4 +1,9 @@
-import StrictWidePin
+module
+
+public import StrictWidePin
+
+@[expose] public section
+
 
 /-! W04. Backwards support and forward prices directly in the original ranks. -/
 open Set MeasureTheory Filter

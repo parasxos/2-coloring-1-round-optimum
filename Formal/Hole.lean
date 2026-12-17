@@ -1,4 +1,9 @@
-import Sharp
+module
+
+public import Sharp
+
+@[expose] public section
+
 
 /-!
 S05. A direct positive-hole estimate by a product of the two exterior

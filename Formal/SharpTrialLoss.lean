@@ -1,4 +1,9 @@
-import SharpSplitPenalty
+module
+
+public import SharpSplitPenalty
+
+@[expose] public section
+
 
 /-! Quadratic loss bounds used in the two finite trials. -/
 

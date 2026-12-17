@@ -1,6 +1,11 @@
-import SharpCubicData
-import StrictIntervalData
-import TreeBinary
+module
+
+public import SharpCubicData
+public import StrictIntervalData
+public import TreeBinary
+
+@[expose] public section
+
 
 /-! R11. Scale the actual interval comparison into the polynomial
 on the height. The lower bound on Q uses a feasible binary split. -/

@@ -1,4 +1,9 @@
-import SharpLargeWing
+module
+
+public import SharpLargeWing
+
+@[expose] public section
+
 
 /-! A12 §5. Exact independence on the double-Y face.
 An excess on the first input fixes the incoming price. -/
@@ -32,7 +37,6 @@ lemma band_pin : ∀ᵐ v : Pair, edge g < v.2 → 0 < exc g v.1 →
   have he : N g v.1 v.2 = volume.real (Ioi (lowerCut g) ∪ S) := by
     apply measureReal_congr
     filter_upwards [hv,volume.ae_ne (lowerCut g)] with x hx hx'
-    apply propext
     rcases lt_or_gt_of_ne hx' with h|h
     · exact ⟨fun hb => Or.inr ⟨h,(hx h hy).mp hb⟩,fun hb =>
         (hx h hy).mpr (hb.resolve_left h.not_gt).2⟩
@@ -54,7 +58,6 @@ lemma D_same :
   apply measureReal_congr
   filter_upwards [hi,hk,hj,volume.ae_ne (small g),volume.ae_ne (lowerCut g)]
     with z hz hz' h₀ hs hq
-  apply propext
   rcases lt_or_gt_of_ne hs with h|h
   · have hh := a.term.sel.orient.trans_lt (d.inside a hr hj').1
     exact iff_of_false (hz.2.2 hh h) (hz'.2.2 hh h)

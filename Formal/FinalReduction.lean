@@ -1,5 +1,10 @@
-import SharpContactCover
-import StrictCutFinal
+module
+
+public import SharpContactCover
+public import StrictCutFinal
+
+@[expose] public section
+
 
 /-! The exact optimum is now equivalent to binary optimality alone.
 A single selected optimizer with null top suffices. -/

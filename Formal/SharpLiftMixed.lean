@@ -1,4 +1,9 @@
-import SharpLiftSep
+module
+
+public import SharpLiftSep
+
+@[expose] public section
+
 
 /-! W12. Exact interval bounds, before passing to the terminal limit. -/
 open Set MeasureTheory Filter

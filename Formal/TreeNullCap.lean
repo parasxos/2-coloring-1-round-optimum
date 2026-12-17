@@ -1,5 +1,10 @@
-import TreeNullTop
-import ZeroMatch
+module
+
+public import TreeNullTop
+public import ZeroMatch
+
+@[expose] public section
+
 
 /-!
 Z06. Integrating a clipped weight gives the deficit from the cap on

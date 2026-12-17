@@ -1,4 +1,9 @@
-import SharpStripFrame
+module
+
+public import SharpStripFrame
+
+@[expose] public section
+
 
 /-! A08. Chords on the residual interval, with the half-size
 condition u ≤ 2a replacing a square-root comparison. -/

@@ -1,4 +1,9 @@
-import StrictCrossGain
+module
+
+public import StrictCrossGain
+
+@[expose] public section
+
 
 /-! R04. A crossing pure strip retains exactly the same two actions on the matched cube. -/
 open Set MeasureTheory Filter
@@ -19,17 +24,16 @@ lemma cut_single (hd : lowerCut g≤d) (hd' : d≤edge g) (hr : edge g≤r)
     piece g k (edge g) \ piece g k d =ᵐ[volume] midSet g d (edge g) ∪ endSet g d (edge g) := by
   have he := a.term.sel.orient.trans hd
   filter_upwards [hs] with v hv
-  apply propext
   constructor
   · intro h
-    rcases (iff_of_eq hv).mp ⟨mono_piece g k hr h.1,h.2⟩ with hi|hi
+    rcases hv.mp ⟨mono_piece g k hr h.1,h.2⟩ with hi|hi
     · exact .inl ⟨h.1.2.1,⟨hi.2.1.1,h.1.2.2.1.2⟩,hi.2.2⟩
     exact .inr ⟨⟨hi.1.1,h.1.2.2.1.2⟩,hi.2.1,h.1.2.2.2.2⟩
   rintro (h|h)
-  · have hh := (iff_of_eq hv).mpr (.inl
+  · have hh := hv.mpr (.inl
       ⟨⟨h.1.1,h.1.2.trans_le hr⟩,⟨h.2.1.1,h.2.1.2.trans_le hr⟩,h.2.2⟩)
     exact ⟨⟨hh.1.1,h.1,⟨he.trans_lt h.2.1.1,h.2.1.2⟩,h.2.2.1,h.2.2.2.trans_le hd'⟩,hh.2⟩
-  have hh := (iff_of_eq hv).mpr (.inr
+  have hh := hv.mpr (.inr
     ⟨⟨h.1.1,h.1.2.trans_le hr⟩,h.2.1,h.2.2.trans_le hr⟩)
   exact ⟨⟨hh.1.1,⟨h.1.1.1.1,h.1.1.1.2.trans_le (hd.trans hd')⟩,
     ⟨a.term.sel.orient.trans_lt h.1.1.high,h.1.2⟩,he.trans_lt h.2.1,h.2.2⟩,hh.2⟩

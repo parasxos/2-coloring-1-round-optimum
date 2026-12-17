@@ -1,5 +1,10 @@
-import StrictWeightedSections
-import TreeSegmentReady
+module
+
+public import StrictWeightedSections
+public import TreeSegmentReady
+
+@[expose] public section
+
 
 /-! W17 and K02. The retained child score in central units. -/
 open Set MeasureTheory Filter

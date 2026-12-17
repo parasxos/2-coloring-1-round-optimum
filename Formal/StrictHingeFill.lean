@@ -1,4 +1,9 @@
-import StrictHingeLevels
+module
+
+public import StrictHingeLevels
+
+@[expose] public section
+
 
 /-! W05. Both exterior implications transport saturated action sections to the complementary arms. -/
 open Set MeasureTheory Filter

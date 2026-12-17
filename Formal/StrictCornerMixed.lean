@@ -1,4 +1,9 @@
-import StrictCornerEdges
+module
+
+public import StrictCornerEdges
+
+@[expose] public section
+
 
 /-! W09. One initial endpoint makes the two adjacent trial sets exact. -/
 open Set MeasureTheory Filter
@@ -43,7 +48,6 @@ theorem contract_eq :
   rw [←hb hx₀ hy₀]
   apply pay_congr c
   · filter_upwards [hvv,hi,hc,hp,h₁,h₃,(he hx₀ hy₀).2.2.1,zone g l] with z hvv hi hc hp ht hr hu hz
-    apply propext
     have low (h₀:z<lowerCut g) : z∈inc h v.1 v.2 ↔ z∈offerIn g l v.1 :=
       iff_of_false (hp.stop h₀ hx₀.1) (fun h => h₀.not_gt h.1)
     rcases hz with h'|h'|h'|h'
@@ -61,7 +65,6 @@ theorem contract_eq :
       exact (not_iff_not.mp (hv.trans not_not.symm))
     exact iff_of_true (hu h') ⟨hq.trans h',fun e => h'.not_gt e.1.2⟩
   filter_upwards [hvv',ho,hc',hp',ha,h₂,h₄,(he hx₀ hy₀).2.2.2,zone g l] with z hvv ho hc hp hz ht hr hu hw
-  apply propext
   rcases hw with h'|h'|h'|h'
   · exact iff_of_false (hp.last (a.term.sel.orient.trans_lt hy₀.1) h')
       (fun h => (h'.trans_le a.term.sel.orient).not_gt h.1)

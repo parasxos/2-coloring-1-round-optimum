@@ -1,4 +1,9 @@
-import StrictEulerSum
+module
+
+public import StrictEulerSum
+
+@[expose] public section
+
 
 /-! R10. Exact contributions from upper strips and low ranks to marked pairs. -/
 open Set MeasureTheory Filter
@@ -60,7 +65,6 @@ lemma strip_pairs :
       rw [← length]
       apply measureReal_congr
       filter_upwards [hv',h₀,volume.ae_ne (lowerCut g),volume.ae_ne (p.hi v.1)] with z hz h' hq hp
-      apply propext
       rcases lt_or_gt_of_ne hq with h₁|h₁
       · exact iff_of_false (h'.stop h₁ (hj.trans hx)) (h₁.trans ((hj.trans hx).trans (he hx).2.2.1)).not_gt
       have hh := hz h₁ (hj.trans hx) hy (.inr (.inl hx))

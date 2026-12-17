@@ -1,4 +1,9 @@
-import StrictFlatActive
+module
+
+public import StrictFlatActive
+
+@[expose] public section
+
 
 /-! A14. Integrate cumulative strip widths including the current strip. -/
 open Set MeasureTheory Filter

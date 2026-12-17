@@ -1,5 +1,10 @@
-import SharpEulerFinal
-import TreeEulerPrice
+module
+
+public import SharpEulerFinal
+public import TreeEulerPrice
+
+@[expose] public section
+
 
 /-! R10. A displacement from equal spacing costs at most
 9 (1-z) z² / 64 at the actual Euler price. -/

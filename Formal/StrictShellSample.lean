@@ -1,4 +1,9 @@
-import StrictShellDCT
+module
+
+public import StrictShellDCT
+
+@[expose] public section
+
 
 /-! A07. Take all three marker traces along a single regular sequence of ranks. -/
 open Set MeasureTheory Filter

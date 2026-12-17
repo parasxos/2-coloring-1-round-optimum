@@ -1,4 +1,9 @@
-import StrictRedivide
+module
+
+public import StrictRedivide
+
+@[expose] public section
+
 
 /-! R11. Compare the original partition with both adjacent integer partition sizes. -/
 open Set MeasureTheory Filter

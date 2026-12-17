@@ -1,4 +1,9 @@
-import TreeSplitMark
+module
+
+public import TreeSplitMark
+
+@[expose] public section
+
 
 /-! A09. Symmetric quartic interpolation extracts the ordinary clone
 identity at a bounded mark from four finite evaluations. No positivity

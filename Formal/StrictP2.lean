@@ -1,5 +1,10 @@
-import StrictEqualArea
-import DeleteSetup
+module
+
+public import StrictEqualArea
+public import DeleteSetup
+
+@[expose] public section
+
 
 /-!
 E01. Adjacent ones in the separated low-high-high-low pattern fit

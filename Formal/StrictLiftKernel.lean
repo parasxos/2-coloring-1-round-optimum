@@ -1,4 +1,9 @@
-import StrictLiftTotal
+module
+
+public import StrictLiftTotal
+
+@[expose] public section
+
 
 /-! W11–W18. Ordered child kernel at its transported price. -/
 open Set MeasureTheory Filter

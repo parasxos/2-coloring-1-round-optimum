@@ -1,4 +1,9 @@
-import SharpLargeScale
+module
+
+public import SharpLargeScale
+
+@[expose] public section
+
 
 /-! K09. The absolute shell estimate with the small-gap cubic retained. -/
 noncomputable section

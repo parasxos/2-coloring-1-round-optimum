@@ -1,5 +1,10 @@
-import StrictAnchorOutcome
-import SharpChildAxisFinal
+module
+
+public import StrictAnchorOutcome
+public import SharpChildAxisFinal
+
+@[expose] public section
+
 
 /-! W00. No null top and no reversed ordering after the joint quadratic test. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import SharpLargePins
+module
+
+public import SharpLargePins
+
+@[expose] public section
+
 
 /-! A12. Measurability and the exterior collision charge. -/
 open Set MeasureTheory Filter

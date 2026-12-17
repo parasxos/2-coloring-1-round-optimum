@@ -1,5 +1,10 @@
-import StrictMatchCell
-import StrictMatchTail
+module
+
+public import StrictMatchCell
+public import StrictMatchTail
+
+@[expose] public section
+
 
 /-! K07. A strict nonzero margin controls every live column below the weighted prefix. -/
 open Set MeasureTheory Filter

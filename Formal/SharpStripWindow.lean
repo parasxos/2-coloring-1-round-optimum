@@ -1,8 +1,13 @@
-import SharpStripScalar
-import SharpSpikeFinal
-import StripPrefix
-import TreeSpikeFinal
-import TreeEndFinal
+module
+
+public import SharpStripScalar
+public import SharpSpikeFinal
+public import StripPrefix
+public import TreeSpikeFinal
+public import TreeEndFinal
+
+@[expose] public section
+
 
 /-! A08. Recover the endpoint bound with the actual first strip and
 bound the prefix length before passing to any limiting shell. -/

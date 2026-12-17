@@ -1,5 +1,10 @@
-import TreeCollapseTrial
-import SharpEtaSpectator
+module
+
+public import TreeCollapseTrial
+public import SharpEtaSpectator
+
+@[expose] public section
+
 
 /-! F03. Pay for the exceptional low inputs by integrating a signed
 lower bound on the indicator of the unexceptional set. No monotonicity

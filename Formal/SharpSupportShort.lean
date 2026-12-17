@@ -1,4 +1,9 @@
-import SharpSupportTop
+module
+
+public import SharpSupportTop
+
+@[expose] public section
+
 
 /-! W04. The first fixed strip removes the height from both averaging lengths. -/
 open Set MeasureTheory Filter

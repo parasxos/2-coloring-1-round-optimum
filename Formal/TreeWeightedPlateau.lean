@@ -1,7 +1,12 @@
-import TreeWeightedSelected
-import TreeWeightedPremium
-import StrictPlateauLayer
-import SharpProjectionTail
+module
+
+public import TreeWeightedSelected
+public import TreeWeightedPremium
+public import StrictPlateauLayer
+public import SharpProjectionTail
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology
@@ -33,7 +38,7 @@ theorem top_sign (hf:Measurable f) (ha:Alternating f) (hs:OneAtTies (1-(r:ℝ)) 
     have hi := (upper_inverse hf ha v.1 h₀).trans_eq (congrArg (1-·) hx)
     have ho : (outDeg f (z,v.2):ℝ)≤1-inverseTrace (flipOuter f) v.2 :=
       (upper_inverse (flipOuter_meas hf) (flipOuter_alt ha) v.2 h₀).trans_eq (congrArg (1-·) hy)
-    refine propext (iff_of_true (hz.mpr ?_) (mem_univ _))
+    refine iff_of_true (hz.mpr ?_) (mem_univ _)
     change (inDeg f (v.1,z):ℝ)+outDeg f (z,v.2)≤_
     linarith only [hi,ho,h]
   apply Subtype.ext

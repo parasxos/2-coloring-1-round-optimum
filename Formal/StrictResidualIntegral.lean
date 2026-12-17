@@ -1,4 +1,9 @@
-import StrictResidualLocal
+module
+
+public import StrictResidualLocal
+
+@[expose] public section
+
 
 /-! R09. Integrating the two pointwise prices and charging the exact area gives both corner bounds. -/
 open Set MeasureTheory Filter

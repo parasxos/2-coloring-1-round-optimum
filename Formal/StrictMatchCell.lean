@@ -1,5 +1,10 @@
-import StrictMatchBound
-import StrictMatchCost
+module
+
+public import StrictMatchBound
+public import StrictMatchCost
+
+@[expose] public section
+
 
 /-! K07. Ordered prices force a uniform restriction on each column with a free hit. -/
 open Set MeasureTheory Filter

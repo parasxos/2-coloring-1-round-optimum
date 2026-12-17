@@ -1,5 +1,10 @@
-import TreePairLocal
-import TreeVariation
+module
+
+public import TreePairLocal
+public import TreeVariation
+
+@[expose] public section
+
 
 /-!
 M06. Integrated fields on ordered pairs. The shared-pair interaction is

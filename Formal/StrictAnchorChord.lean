@@ -1,5 +1,10 @@
-import StrictAnchorPair
-import StrictCornerCap
+module
+
+public import StrictAnchorPair
+public import StrictCornerCap
+
+@[expose] public section
+
 
 /-! W00. Bound both surplus integrals by their linear and quadratic chords. -/
 open Set MeasureTheory Filter

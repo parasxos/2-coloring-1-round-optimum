@@ -1,4 +1,9 @@
-import TreeWeightedLaw
+module
+
+public import TreeWeightedLaw
+
+@[expose] public section
+
 
 /-! W06. Centering the indicator of each measurable set gives
 the almost-everywhere insertion equation, including the derivative
@@ -19,7 +24,7 @@ def centeredTest (A : Set I) (x : I) := A.indicator (1:I→ℝ) x-volume.real A
 lemma centered_int {A : Set I} (hA : MeasurableSet A) :
     (∫ x, centeredTest A x)=0 := by
   unfold centeredTest
-  rw [integral_sub ((integrable_const 1).indicator hA) (integrable_const _),
+  erw [integral_sub ((integrable_const 1).indicator hA) (integrable_const _),
     integral_indicator_one hA,integral_const,probReal_univ,one_smul,sub_self]
 
 lemma test_field (hf : Measurable f) {A : Set I} (hA : MeasurableSet A) (τ : ℝ) :

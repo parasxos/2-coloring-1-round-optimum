@@ -1,4 +1,9 @@
-import SharpStripMissing
+module
+
+public import SharpStripMissing
+
+@[expose] public section
+
 
 /-! A07. A lower price for a missing central bit and an upper price
 for a remaining exterior bit. The two missing-column functions use

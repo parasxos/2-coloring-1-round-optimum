@@ -1,4 +1,9 @@
-import StrictLiftActual
+module
+
+public import StrictLiftActual
+
+@[expose] public section
+
 
 /-! W11–W18. For the combined perturbation only a negative low transfer is needed. -/
 open Set MeasureTheory Filter

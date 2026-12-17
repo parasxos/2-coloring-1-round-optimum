@@ -1,4 +1,9 @@
-import SharpKernelBudget
+module
+
+public import SharpKernelBudget
+
+@[expose] public section
+
 
 /-! P16. Only intermediate columns can have a positive row cost.
 The estimates apply to the original optimizer, including arbitrarily

@@ -1,4 +1,9 @@
-import StrictWeightedTrial
+module
+
+public import StrictWeightedTrial
+
+@[expose] public section
+
 
 /-! W08. Cap both sets of vanishing sections including the band loss. -/
 open Set MeasureTheory Filter

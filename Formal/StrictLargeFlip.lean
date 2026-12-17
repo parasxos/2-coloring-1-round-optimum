@@ -1,4 +1,9 @@
-import StrictLargeLower
+module
+
+public import StrictLargeLower
+
+@[expose] public section
+
 
 /-! A12. Complementation inside a retained cube with absolute mass. -/
 open Set MeasureTheory Filter
@@ -51,7 +56,7 @@ lemma stats_congr {F G : Event} (he : F =ᵐ[volume] G) : M F = M G ∧ J F = J 
   have ml : MeasurePreserving Tree.left volume volume := measurePreserving_snd.comp rot_pres
   filter_upwards [ml.quasiMeasurePreserving.ae he,measurePreserving_snd.quasiMeasurePreserving.ae he]
     with p hl hr
-  exact congrArg₂ And hl hr
+  exact and_congr hl hr
 
 theorem flip_score (hh : Measurable h) (g : Rule) :
     let r := retained (event h) (lowerCut (flipOuter g))
@@ -70,7 +75,6 @@ theorem flip_score (hh : Measurable h) (g : Rule) :
     have hu : p.1 < 1 := lt_of_le_of_ne p.1.2.2 hx
     have hw : p.2.1 < 1 := lt_of_le_of_ne p.2.1.2.2 hy
     have hi : p.2.2 < 1 := lt_of_le_of_ne p.2.2.2.2 hz
-    apply propext
     simp only [piece,hcube,S,r,retained,Set.mem_sdiff,mem_prod,mem_inter_iff,mem_compl_iff,
       mem_Ioc,mem_Ioo,v,hu,hw,hi,hu.le,hw.le,hi.le,and_true]
     tauto

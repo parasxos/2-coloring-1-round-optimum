@@ -1,4 +1,9 @@
-import StrictClipped
+module
+
+public import StrictClipped
+
+@[expose] public section
+
 
 /-! E06. Fubini converts the intermediate cubic to a cost on outer
 pairs. The cost is zero if the center section has zero threshold. -/

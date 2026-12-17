@@ -1,4 +1,9 @@
-import SharpProjectionBand
+module
+
+public import SharpProjectionBand
+
+@[expose] public section
+
 
 /-! P01 and P05. The tail estimate follows from the actual
 plateau cut, which also yields the stronger rank comparison. -/

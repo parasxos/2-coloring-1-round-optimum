@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-!
 Sharp shell bound from reports/sharp-shell.md. The row and column

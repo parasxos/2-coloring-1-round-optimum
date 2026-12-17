@@ -1,5 +1,10 @@
-import TreeSegmentSum
-import TreeSegmentCount
+module
+
+public import TreeSegmentSum
+public import TreeSegmentCount
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

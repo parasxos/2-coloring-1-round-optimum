@@ -1,5 +1,10 @@
-import SharpProjectionCut
-import TreeTopAxis
+module
+
+public import SharpProjectionCut
+public import TreeTopAxis
+
+@[expose] public section
+
 
 /-! P04. The last label limit may have zero outgoing length even
 though no ordinary rank realizes that endpoint. Take the limit of
@@ -32,7 +37,6 @@ theorem plateau_inverse (hf : Measurable f) (ha : Alternating f) (h : Minimal 0 
   rw [← h',← inBand_one ha]
   apply measureReal_congr
   filter_upwards [hx] with y hy
-  apply propext
   refine ⟨fun hd => ?_,hy.2.1⟩
   have h₀ : ∀ᵐ z : I, f (y,x,z) = false := mass_zero_ae hd
   obtain ⟨t,hp,ht,hr⟩ := Action.sample_high (hy.1.and h₀)

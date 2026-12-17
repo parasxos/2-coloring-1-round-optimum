@@ -1,4 +1,9 @@
-import StrictKernelFinal
+module
+
+public import StrictKernelFinal
+
+@[expose] public section
+
 
 /-! Probability laws on arbitrary measurable subintervals and the
 two-slot payoff. No atomic diagonal values are used. -/

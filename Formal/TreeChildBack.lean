@@ -1,4 +1,9 @@
-import TreeChildFront
+module
+
+public import TreeChildFront
+
+@[expose] public section
+
 
 /-! W03. The final marked slot has one additional term from the last
 strip. Its associated incoming degree is fixed. -/
@@ -19,7 +24,6 @@ lemma before_strip : ∀ᵐ v:Pair, v.1∈J g l ∪ E₁ l w → v.2∈E₁ l w 
   rw [show q g=(lowerCut g:ℝ) from rfl,← ResetData.length]
   apply measureReal_congr
   filter_upwards [hv,volume.ae_ne (lowerCut g)] with z hz he
-  apply propext
   rcases hx with hx|hx
   · rcases lt_or_gt_of_ne he with h|h
     · exact iff_of_false (hz.stop h hx.1) h.not_gt
@@ -129,7 +133,6 @@ theorem back_pin : ∀ᵐ v:Pair, dB h F v≠0 → N h v.1 v.2=1-q g := by
     rw [show q g=(lowerCut g:ℝ) from rfl,← ResetData.length]
     apply measureReal_congr
     filter_upwards [hw,hy,volume.ae_ne (lowerCut g),volume.ae_ne (σ l)] with z hw hy hu hz
-    apply propext
     rcases lt_or_gt_of_ne hu with x|x
     · exact iff_of_false (hy.stop x hj.1.1) x.not_gt
     rcases lt_or_gt_of_ne hz with y|y

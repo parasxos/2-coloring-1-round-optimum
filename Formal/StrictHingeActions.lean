@@ -1,4 +1,9 @@
-import StrictHingeFill
+module
+
+public import StrictHingeFill
+
+@[expose] public section
+
 
 /-! W05. Both spectator actions hold at every center, including the complementary arms. -/
 open Set MeasureTheory Filter

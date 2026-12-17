@@ -1,5 +1,10 @@
-import StrictStripeWindow
-import StrictStripeFloor
+module
+
+public import StrictStripeWindow
+public import StrictStripeFloor
+
+@[expose] public section
+
 
 /-! A03. Restrict the ordered outgoing charge to the triangle. -/
 open Set MeasureTheory Filter

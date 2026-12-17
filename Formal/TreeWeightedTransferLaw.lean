@@ -1,4 +1,9 @@
-import TreeWeightedMove
+module
+
+public import TreeWeightedMove
+
+@[expose] public section
+
 
 /-! W06. Two raw parent trials imply both insertion equations.
 The constant parts of the parent score have been canceled. -/

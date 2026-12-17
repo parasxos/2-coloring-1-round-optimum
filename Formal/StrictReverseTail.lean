@@ -1,6 +1,11 @@
-import StrictBudget
-import StrictPlateauSum
-import SharpProjectionCut
+module
+
+public import StrictBudget
+public import StrictPlateauSum
+public import SharpProjectionCut
+
+@[expose] public section
+
 
 /-!
 P01. The positive residual in the outer interval is increasing. Its

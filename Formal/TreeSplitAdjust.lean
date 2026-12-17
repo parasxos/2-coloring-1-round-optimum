@@ -1,4 +1,9 @@
-import TreeSplitTail
+module
+
+public import TreeSplitTail
+
+@[expose] public section
+
 
 /-! A09. The split gain for the ordinary law. -/
 

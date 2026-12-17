@@ -1,4 +1,9 @@
-import StrictWeightedData
+module
+
+public import StrictWeightedData
+
+@[expose] public section
+
 
 /-! W07. Reflect and rescale the open residual, reusing the affine law. -/
 open Set MeasureTheory Filter

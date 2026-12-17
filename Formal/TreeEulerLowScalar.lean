@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! R10. The price of a cube omission is absorbed together with
 twice the interaction between the two interface bits. -/

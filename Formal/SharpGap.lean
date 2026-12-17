@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-!
 Scalar exclusion in all five boxes of reports/joint-child-zero.md §3,

@@ -1,6 +1,11 @@
-import TreeLiftSlots
-import TreeLiftDerivative
-import TreeLiftStrict
+module
+
+public import TreeLiftSlots
+public import TreeLiftDerivative
+public import TreeLiftStrict
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

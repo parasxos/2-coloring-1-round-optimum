@@ -1,4 +1,9 @@
-import StrictLiftBlend
+module
+
+public import StrictLiftBlend
+
+@[expose] public section
+
 
 /-! W11–W18. Split the six ordered placements using both orientations of the kernel. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import StrictTerminalSwap
+module
+
+public import StrictTerminalSwap
+
+@[expose] public section
+
 
 /-! P09. Selection of the permutation for each quadruple. The decisions
 made on ordinary ranks depend only on ranks that stay fixed. -/

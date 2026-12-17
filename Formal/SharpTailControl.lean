@@ -1,6 +1,11 @@
-import SharpMiddleProduct
-import SharpOrdered
-import TreeCharge
+module
+
+public import SharpMiddleProduct
+public import SharpOrdered
+public import TreeCharge
+
+@[expose] public section
+
 
 /-!
 C13. At the final p ranks, the inverse profile contains the full

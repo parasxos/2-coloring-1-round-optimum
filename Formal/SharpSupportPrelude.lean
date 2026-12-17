@@ -1,5 +1,10 @@
-import SharpEulerConclusion
-import SharpSupportData
+module
+
+public import SharpEulerConclusion
+public import SharpSupportData
+
+@[expose] public section
+
 
 /-! W02. The stronger lower bound on spacing and the sharpened
 Euler displacement apply after R12, without any support assumption. -/

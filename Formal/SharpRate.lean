@@ -1,4 +1,9 @@
-import SharpTrialLoss
+module
+
+public import SharpTrialLoss
+
+@[expose] public section
+
 
 /-! The rate bound of alt-delta §3. The only trial value needed
 for a chosen j is x = j*r in equation (4) of alt-contact.

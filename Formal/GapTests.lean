@@ -1,4 +1,9 @@
-import GapBox
+module
+
+public import GapBox
+
+@[expose] public section
+
 
 /-! A02. Two rational tests without an external solver. -/
 noncomputable section

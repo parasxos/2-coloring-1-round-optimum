@@ -1,4 +1,9 @@
-import SharpProjectionTotal
+module
+
+public import SharpProjectionTotal
+
+@[expose] public section
+
 
 /-! P08. On the central interval the second tail is constant.
 Use the clipped signed inequality directly on the first trace. -/

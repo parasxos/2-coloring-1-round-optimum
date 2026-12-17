@@ -1,4 +1,9 @@
-import SharpLargePair
+module
+
+public import SharpLargePair
+
+@[expose] public section
+
 
 /-! A12 §5. The intermediate wing is empty on Y. Its adjacent
 face on the original band is then full. -/

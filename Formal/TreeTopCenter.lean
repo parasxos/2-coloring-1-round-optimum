@@ -1,4 +1,9 @@
-import TreeTopOuter
+module
+
+public import TreeTopOuter
+
+@[expose] public section
+
 
 /-!
 C06. Regular centers approaching one determine the payoff of the

@@ -1,4 +1,9 @@
-import SharpKernelDiscriminant
+module
+
+public import SharpKernelDiscriminant
+
+@[expose] public section
+
 
 /-! The two representatives have identical lower-interval integrals.
 Intervals arbitrarily close to the short cut suffice. Monotonicity

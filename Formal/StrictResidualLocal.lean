@@ -1,4 +1,9 @@
-import StrictResidualRight
+module
+
+public import StrictResidualRight
+
+@[expose] public section
+
 
 /-! R09. The original optimizer satisfies both local estimates, with and without the full-row cap. -/
 open Set MeasureTheory Filter

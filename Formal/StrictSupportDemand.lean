@@ -1,4 +1,9 @@
-import StrictSupportExchange
+module
+
+public import StrictSupportExchange
+
+@[expose] public section
+
 
 /-! W02. Incoming incidence at missing pairs off the right arm. -/
 open Set MeasureTheory Filter

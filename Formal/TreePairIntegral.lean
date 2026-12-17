@@ -1,4 +1,9 @@
-import SharpBorder
+module
+
+public import SharpBorder
+
+@[expose] public section
+
 
 /-!
 C10 and C11. The two adjacent positions in the mean and the middle

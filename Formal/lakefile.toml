@@ -3,8 +3,8 @@ defaultTargets = ["Colouring"]
 
 [[require]]
 name = "mathlib"
-scope = "leanprover-community"
-rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.0"
 
 [[lean_lib]]
 name = "Colouring"
@@ -1480,4 +1480,13 @@ roots = [
   "ZeroPair",
   "ZeroSign",
   "ZeroTrial",
+]
+
+# The full development and its axiom reports.
+[[lean_lib]]
+name = "Checks"
+roots = [
+  "Results", "Audit", "AxiomAudit",
+  "SharpGap", "WeightedGuard", "StrictWeightedDelete", "TreeWeightedTransferLaw",
+  "TreeDialCopy", "TreeDialData", "TreeDialDiff", "TreeDialFinal", "TreeDialKeep", "TreeDialStrict",
 ]

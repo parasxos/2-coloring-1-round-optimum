@@ -1,4 +1,9 @@
-import SharpCap
+module
+
+public import SharpCap
+
+@[expose] public section
+
 
 /-! C08 of alt-deletion.md at 72d0ca1. Instead of bounding second
 derivatives of the rational functions, clear x² and use polynomial

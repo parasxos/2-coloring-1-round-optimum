@@ -1,4 +1,9 @@
-import StrictLiftKernel
+module
+
+public import StrictLiftKernel
+
+@[expose] public section
+
 
 /-! W11–W18. Extraction of the homogeneous parent quadratic from the five signed scores. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import SharpEqual
+module
+
+public import SharpEqual
+
+@[expose] public section
+
 
 /-! E07 and P02. The common quadratic exclusion starts from these
 real inequalities. Both the null and reverse comparisons use the same

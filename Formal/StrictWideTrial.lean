@@ -1,4 +1,9 @@
-import StrictSupportMargin
+module
+
+public import StrictSupportMargin
+
+@[expose] public section
+
 
 /-! W04. Full exterior trial on the unmodified parent with its actual band actions. -/
 open Set MeasureTheory Filter

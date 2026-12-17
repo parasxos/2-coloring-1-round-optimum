@@ -1,6 +1,11 @@
-import TreeWeightedUpper
-import SharpProjectionBand
-import StrictPlateauData
+module
+
+public import TreeWeightedUpper
+public import SharpProjectionBand
+public import StrictPlateauData
+
+@[expose] public section
+
 
 /-! W06. Pass from the interior insertion equation to both endpoints.
 The selected incoming interface contributes at the upper endpoint

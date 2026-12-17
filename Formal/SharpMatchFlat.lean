@@ -1,5 +1,10 @@
-import SharpMatchCaps
-import SharpMatchOrientation
+module
+
+public import SharpMatchCaps
+public import SharpMatchOrientation
+
+@[expose] public section
+
 
 /-! W18. The choice at equality forces the projected edge to coincide
 with the lower cut as soon as the terminal length is short. -/

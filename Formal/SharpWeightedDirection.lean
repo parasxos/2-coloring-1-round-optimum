@@ -1,4 +1,9 @@
-import SharpWeightedSum
+module
+
+public import SharpWeightedSum
+
+@[expose] public section
+
 
 /-! W08. The lower bound on the signed cut difference uses the
 actual exchange slack and the cap on the second charge. -/

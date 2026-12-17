@@ -1,4 +1,9 @@
-import SharpWeightedData
+module
+
+public import SharpWeightedData
+
+@[expose] public section
+
 
 /-! W08. The Euler inequality localizes the parent length,
 then bounds the signed displacement from the center. -/

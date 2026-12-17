@@ -1,4 +1,9 @@
-import SharpRefined
+module
+
+public import SharpRefined
+
+@[expose] public section
+
 
 /-! Estimates of the common low area and the extra strip used
 in the two finite trials. -/

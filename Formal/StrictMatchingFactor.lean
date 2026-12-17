@@ -1,4 +1,9 @@
-import StrictMatchingBounds
+module
+
+public import StrictMatchingBounds
+
+@[expose] public section
+
 /-!
 Elementary endpoint comparison for the displacement factor.
 -/

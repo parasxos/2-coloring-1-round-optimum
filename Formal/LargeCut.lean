@@ -1,5 +1,10 @@
-import LargeIntegral
-import StrictLargeSlab
+module
+
+public import LargeIntegral
+public import StrictLargeSlab
+
+@[expose] public section
+
 
 /-! A12. Extend the last slab down to d, freezing all smaller windows.
 This is a trial in the original algorithm space. -/
@@ -53,7 +58,7 @@ lemma sel_sub (hd : edge g ≤ d) (hr : d < r) : selected g d r ⊆ ringSet g d 
 
 lemma trial_single (hd : edge g ≤ d) (hr : d < r) (h : Rule) :
     piece g (trial g h d r) r \ piece g (trial g h d r) d =ᵐ[volume] selected g d r := by
-  refine Eventually.of_forall fun v => propext ⟨fun h => ?_,fun hm => ?_⟩
+  refine Eventually.of_forall fun v => ⟨fun h => ?_,fun hm => ?_⟩
   · have he : v∈ringSet g d r := ⟨h.1.2,fun e => h.2 ⟨h.1.1,e⟩⟩
     exact (trial_eq he).mp h.1.1
   have he := sel_sub a hd hr hm

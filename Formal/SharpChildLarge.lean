@@ -1,5 +1,10 @@
-import SharpChildFar
-import SharpChildSmall
+module
+
+public import SharpChildFar
+public import SharpChildSmall
+
+@[expose] public section
+
 
 /-! W10. The six remaining rational comparisons. -/
 noncomputable section

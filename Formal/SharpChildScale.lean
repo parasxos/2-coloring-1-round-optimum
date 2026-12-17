@@ -1,6 +1,11 @@
-import SharpChildShell
-import SharpChildChoice
-import TreeWeightedPlateau
+module
+
+public import SharpChildShell
+public import SharpChildChoice
+public import TreeWeightedPlateau
+
+@[expose] public section
+
 
 /-! W10. Express the top shell inequalities in central units, retaining
 the positive part of each projection excess. -/

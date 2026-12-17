@@ -1,94 +1,99 @@
-import Tree
-import Rearrange
-import Sharp
-import SharpGap
-import SharpTransfer
-import Target
-import SharpEndpoint
-import SharpSlice
-import TreeScale
-import StrictTransport
-import SharpPrefix
-import StrictContact
-import TreeBinary
-import SharpCap
-import Hole
-import Bottom
-import SharpProjection
-import SharpDelete
-import SharpPlateau
-import SharpEqual
-import TreeHessian
-import TreeInsertion
-import StrictMatchingWeight
-import ContactData
-import SharpAssembly
-import SharpInversion
-import TreeNovel
-import TreeBottom
-import StrictMatchingGap
-import StrictTieEndpoint
-import StrictFlipInverse
-import TreePairIntegral
-import SharpReflect
-import RawDensity
-import RemovalBounds
-import SingleClass
-import Zero
-import SharpDirection
-import SharpCorners
-import TreeUpper
-import StrictTopDual
-import StrictEqual
-import StrictPlateau
-import SharpRefined
-import StrictSaturation
-import SharpRadius
-import TreeNullCap
-import DeleteReduction
-import SharpMargin
-import SharpEtaSpectator
-import StrictChildMissing
-import TreeCollapseLoss
-import DiagonalFinal
-import DiagonalSquares
-import Classification
-import StrictChildHigh
-import StrictChildSurplus
-import FinalReduction
-import MiddlePositive
-import SharpProjectionTail
-import PositiveReduction
-import LowTransfer
-import Matched
-import StrictLowFinal
-import StrictHighFinal
-import SharpKernelTransfer
-import SharpEndpointTrim
-import TreeEndTransfer
-import StrictKernelFinal
-import LowCritical
-import SharpKernelBounds
-import TreeKernelFold
-import TreeKernelQuad
-import SharpKernelSquare
-import EndpointReduction
-import GapSquare
-import SharpKernelBand
-import GapFinal
-import SharpKernelLimit
-import SharpSpikeTrace
-import TreeDiscriminant
-import TreeSpikeData
-import SharpSpikeFinal
-import WeightedGuard
-import SpikeReduction
-import StripTrial
-import TreeSplitDelta
-import FlatReduction
-import StrictOneFlatInitial
-import LargeVolume
-import LargeBoundary
-import StrictFlatLayer
-import TreeExact
-import TreeAttainment
+module
+
+public import Tree
+public import Rearrange
+public import Sharp
+public import SharpGap
+public import SharpTransfer
+public import Target
+public import SharpEndpoint
+public import SharpSlice
+public import TreeScale
+public import StrictTransport
+public import SharpPrefix
+public import StrictContact
+public import TreeBinary
+public import SharpCap
+public import Hole
+public import Bottom
+public import SharpProjection
+public import SharpDelete
+public import SharpPlateau
+public import SharpEqual
+public import TreeHessian
+public import TreeInsertion
+public import StrictMatchingWeight
+public import ContactData
+public import SharpAssembly
+public import SharpInversion
+public import TreeNovel
+public import TreeBottom
+public import StrictMatchingGap
+public import StrictTieEndpoint
+public import StrictFlipInverse
+public import TreePairIntegral
+public import SharpReflect
+public import RawDensity
+public import RemovalBounds
+public import SingleClass
+public import Zero
+public import SharpDirection
+public import SharpCorners
+public import TreeUpper
+public import StrictTopDual
+public import StrictEqual
+public import StrictPlateau
+public import SharpRefined
+public import StrictSaturation
+public import SharpRadius
+public import TreeNullCap
+public import DeleteReduction
+public import SharpMargin
+public import SharpEtaSpectator
+public import StrictChildMissing
+public import TreeCollapseLoss
+public import DiagonalFinal
+public import DiagonalSquares
+public import Classification
+public import StrictChildHigh
+public import StrictChildSurplus
+public import FinalReduction
+public import MiddlePositive
+public import SharpProjectionTail
+public import PositiveReduction
+public import LowTransfer
+public import Matched
+public import StrictLowFinal
+public import StrictHighFinal
+public import SharpKernelTransfer
+public import SharpEndpointTrim
+public import TreeEndTransfer
+public import StrictKernelFinal
+public import LowCritical
+public import SharpKernelBounds
+public import TreeKernelFold
+public import TreeKernelQuad
+public import SharpKernelSquare
+public import EndpointReduction
+public import GapSquare
+public import SharpKernelBand
+public import GapFinal
+public import SharpKernelLimit
+public import SharpSpikeTrace
+public import TreeDiscriminant
+public import TreeSpikeData
+public import SharpSpikeFinal
+public import WeightedGuard
+public import SpikeReduction
+public import StripTrial
+public import TreeSplitDelta
+public import FlatReduction
+public import StrictOneFlatInitial
+public import LargeVolume
+public import LargeBoundary
+public import StrictFlatLayer
+public import TreeExact
+public import TreeAttainment
+
+@[expose] public section
+

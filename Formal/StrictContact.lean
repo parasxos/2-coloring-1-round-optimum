@@ -1,5 +1,10 @@
-import StrictWeak
-import Contact
+module
+
+public import StrictWeak
+public import Contact
+
+@[expose] public section
+
 
 /-!
 M03 at every positive point of quartic contact.

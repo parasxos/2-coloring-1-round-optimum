@@ -1,5 +1,10 @@
-import SharpLargeAffine
-import LargeCut
+module
+
+public import SharpLargeAffine
+public import LargeCut
+
+@[expose] public section
+
 
 /-! A12 §6. The one-coordinate move on the high input square.
 The only limits needed are strict inequalities in sections of g. -/

@@ -1,5 +1,10 @@
-import StrictPlateau
-import SharpAssembly
+module
+
+public import StrictPlateau
+public import SharpAssembly
+
+@[expose] public section
+
 
 /-! E02. The sharper plateau estimate at equal cuts follows already
 from the total score estimate when its overflow coefficient is q/u. -/

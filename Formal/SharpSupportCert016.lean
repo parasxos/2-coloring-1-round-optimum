@@ -1,4 +1,9 @@
-import SharpSupportBox
+module
+
+public import SharpSupportBox
+
+@[expose] public section
+
 
 /-! W02 and W04. The kernel evaluates all 107 leaves in this closed box. -/
 namespace Colouring.Continuum.Residual.Support

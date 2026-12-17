@@ -1,4 +1,9 @@
-import Rearrange
+module
+
+public import Rearrange
+
+@[expose] public section
+
 open MeasureTheory Set Filter Topology
 open scoped unitInterval
 noncomputable section

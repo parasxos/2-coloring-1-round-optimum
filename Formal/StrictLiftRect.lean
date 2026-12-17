@@ -1,4 +1,9 @@
-import StrictLiftEvent
+module
+
+public import StrictLiftEvent
+
+@[expose] public section
+
 
 /-! W11–W18. Pure zero area makes each gate a rectangle for arbitrary absolutely continuous input laws. -/
 open Set MeasureTheory Filter
@@ -37,7 +42,6 @@ lemma last_rect (d r:I) : endSet g d r=ᵐ[volume]
     Strip.band g ×ˢ Ioo (lowerCut g) r ×ˢ Ioo d r := by
   filter_upwards [measurePreserving_fst.quasiMeasurePreserving.ae (CrossStrip.pins a c.pure)]
     with p hp
-  apply propext
   refine ⟨fun h=>⟨h.1.1.1,⟨h.1.1.high,h.1.2⟩,h.2⟩,fun h=>?_⟩
   exact ⟨⟨⟨h.1,(hp h.1.2).2.trans_lt h.2.1.1⟩,h.2.1.2⟩,h.2.2⟩
 
@@ -45,9 +49,8 @@ lemma product_rect (d r:I) : productSet g d r=ᵐ[volume]
     Strip.band g ×ˢ Ioo (lowerCut g) r ×ˢ Ioo d r ×ˢ tailSet g d := by
   have ml : MeasurePreserving Tree.left volume volume := measurePreserving_snd.comp Tree.rot_pres
   filter_upwards [ml.quasiMeasurePreserving.ae (last_rect a c d r)] with p hp
-  apply propext
   change Tree.left p∈endSet g d r ∧ p.2.2.2∈tailSet g d ↔ _
-  rw [iff_of_eq hp]
+  rw [hp]
   exact ⟨fun h=>⟨h.1.1,h.1.2.1,h.1.2.2,h.2⟩,fun h=>⟨⟨h.1,h.2.1,h.2.2.1⟩,h.2.2.2⟩⟩
 
 #print axioms product_rect

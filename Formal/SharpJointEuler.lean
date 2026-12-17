@@ -1,4 +1,9 @@
-import SharpJointData
+module
+
+public import SharpJointData
+
+@[expose] public section
+
 
 /-! W16. The retained Euler expense pays for part of the unweighted
 area in either orientation, always using the original A. -/

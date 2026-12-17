@@ -1,4 +1,9 @@
-import TreeCutNormalize
+module
+
+public import TreeCutNormalize
+
+@[expose] public section
+
 
 /-! Common terms of the two comparison inequalities at an interior
 crossing. The terms involving the mass B are bounded together with

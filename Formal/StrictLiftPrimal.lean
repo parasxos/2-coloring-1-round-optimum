@@ -1,5 +1,10 @@
-import StrictLiftSigned
-import SharpLiftCoefficients
+module
+
+public import StrictLiftSigned
+public import SharpLiftCoefficients
+
+@[expose] public section
+
 
 /-! W11–W18. Raw endpoint prices from the exact parent polynomial and the nominal child counts. -/
 open Set MeasureTheory Filter

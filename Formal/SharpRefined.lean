@@ -1,7 +1,12 @@
-import SharpRefinedPrice
-import SharpRefinedScalar
-import SharpRadius
-import TreeFinalSquare
+module
+
+public import SharpRefinedPrice
+public import SharpRefinedScalar
+public import SharpRadius
+public import TreeFinalSquare
+
+@[expose] public section
+
 
 /-! The sharper low corner (alt-contact §2, equation (5)).
 Once the high estimate is negative, the gap bound on the clipped

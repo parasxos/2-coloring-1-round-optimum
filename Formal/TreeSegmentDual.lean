@@ -1,4 +1,9 @@
-import TreeSegmentMissing
+module
+
+public import TreeSegmentMissing
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

@@ -1,4 +1,9 @@
-import UnequalRows
+module
+
+public import UnequalRows
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

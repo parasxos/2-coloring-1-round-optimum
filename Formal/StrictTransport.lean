@@ -1,4 +1,9 @@
-import Selection
+module
+
+public import Selection
+
+@[expose] public section
+
 
 /-!
 D03. Use one and the same measurable decoder on each input seed.

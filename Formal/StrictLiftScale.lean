@@ -1,4 +1,9 @@
-import StrictLiftNull
+module
+
+public import StrictLiftNull
+
+@[expose] public section
+
 
 /-! W11–W18. Both positive-part corrections transform with the square of the residual interval length. -/
 open Set MeasureTheory Filter

@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! Z08 without the interval enumeration. See alt-plateaus.md at 72d0ca1.
 Here s denotes √ρ and y denotes 1-ξ. -/

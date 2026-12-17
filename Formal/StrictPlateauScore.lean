@@ -1,4 +1,9 @@
-import StrictPlateauData
+module
+
+public import StrictPlateauData
+
+@[expose] public section
+
 
 /-! Z07. The cost of the missing area and inequality (3) of joint-plateaus. -/
 open MeasureTheory Set Filter

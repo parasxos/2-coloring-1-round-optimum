@@ -1,5 +1,10 @@
-import SharpSpikeFine
-import SharpCoverage
+module
+
+public import SharpSpikeFine
+public import SharpCoverage
+
+@[expose] public section
+
 
 /-! A05. A closed two-dimensional cover. At every refinement the
 same real D, b and R remain enclosed. A nonpositive lower bound for

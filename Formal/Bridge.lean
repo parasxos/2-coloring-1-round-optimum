@@ -1,5 +1,10 @@
-import Colouring
-import Flin
+module
+
+public import Colouring
+public import Flin
+
+@[expose] public section
+
 
 open MeasureTheory Distributed2Coloring
 open scoped unitInterval

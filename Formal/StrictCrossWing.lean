@@ -1,4 +1,9 @@
-import StrictCrossReset
+module
+
+public import StrictCrossReset
+
+@[expose] public section
+
 
 /-! R07. The entry and exit decisions are fixed if the start of the strip precedes t. -/
 open Set MeasureTheory Filter

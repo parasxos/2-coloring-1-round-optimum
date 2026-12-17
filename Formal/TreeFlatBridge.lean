@@ -1,7 +1,12 @@
-import StrictFlatPair
-import TreeFlatScalar
-import TreeLargePair
-import StrictOneFlatInitial
+module
+
+public import StrictFlatPair
+public import TreeFlatScalar
+public import TreeLargePair
+public import StrictOneFlatInitial
+
+@[expose] public section
+
 
 /-! A16. The true two-block comparison suffices. A comparison with
 n−1 or n+1 equal pieces is not used. -/

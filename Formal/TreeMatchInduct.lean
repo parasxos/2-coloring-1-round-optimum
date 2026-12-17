@@ -1,6 +1,11 @@
-import TreeMatchWidth
-import SharpMatchRaise
-import SharpMatchInitial
+module
+
+public import TreeMatchWidth
+public import SharpMatchRaise
+public import SharpMatchInitial
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

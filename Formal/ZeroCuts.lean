@@ -1,5 +1,10 @@
-import StrictBottomLaw
-import ZeroMean
+module
+
+public import StrictBottomLaw
+public import ZeroMean
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

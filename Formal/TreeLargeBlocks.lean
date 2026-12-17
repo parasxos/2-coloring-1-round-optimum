@@ -1,4 +1,9 @@
-import TreeSplitFinal
+module
+
+public import TreeSplitFinal
+
+@[expose] public section
+
 
 /-! A13. A prefix longer than one width contains a second whole
 block adjacent to the last. The statement only uses the almost

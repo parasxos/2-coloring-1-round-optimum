@@ -1,4 +1,9 @@
-import StrictCutStrong
+module
+
+public import StrictCutStrong
+
+@[expose] public section
+
 
 /-! E06 and P02. The full common scalar input for a selected rule. -/
 open Set MeasureTheory

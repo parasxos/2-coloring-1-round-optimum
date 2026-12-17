@@ -1,4 +1,9 @@
-import StrictWeak
+module
+
+public import StrictWeak
+
+@[expose] public section
+
 
 /-!
 M06. Localize on tiny neighborhoods of an ordered pair. Pairs in a

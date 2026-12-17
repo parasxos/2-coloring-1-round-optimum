@@ -1,4 +1,9 @@
-import SharpMatchSource
+module
+
+public import SharpMatchSource
+
+@[expose] public section
+
 
 /-! K08. Convert the active pair inequality into a price-independent
 upper bound on the clipped area coefficient. -/

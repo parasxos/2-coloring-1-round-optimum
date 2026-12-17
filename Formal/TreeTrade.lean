@@ -1,4 +1,9 @@
-import StrictTerminal
+module
+
+public import StrictTerminal
+
+@[expose] public section
+
 
 /-! Pair sections for deletion of matched masses at the two ends.
 The first two arguments of each section always index endpoint types. -/

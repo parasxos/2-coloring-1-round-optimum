@@ -1,4 +1,9 @@
-import StrictEulerEdges
+module
+
+public import StrictEulerEdges
+
+@[expose] public section
+
 
 /-! R10. Two ordered comparisons at finite marked pairs in the residual. -/
 open Set MeasureTheory Filter

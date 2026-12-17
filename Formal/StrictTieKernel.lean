@@ -1,5 +1,10 @@
-import StrictWeak
-import TreeVariation
+module
+
+public import StrictWeak
+public import TreeVariation
+
+@[expose] public section
+
 
 /-!
 M05. For a score-neutral change with no consecutive updates the difference

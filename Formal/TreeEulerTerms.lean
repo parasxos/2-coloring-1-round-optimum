@@ -1,4 +1,9 @@
-import TreeEulerBoxes
+module
+
+public import TreeEulerBoxes
+
+@[expose] public section
+
 
 /-! R10. Source of the unscaled interface functional. The density of the
 intermediate ranks has not been normalized, so a factor of the gap remains. -/

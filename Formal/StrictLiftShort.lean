@@ -1,5 +1,10 @@
-import StrictLiftCombined
-import StrictAnchorLocal
+module
+
+public import StrictLiftCombined
+public import StrictAnchorLocal
+
+@[expose] public section
+
 
 /-! W11–W18. A single positive transfer detects any nonzero average rise, in either orientation. -/
 open Set MeasureTheory Filter

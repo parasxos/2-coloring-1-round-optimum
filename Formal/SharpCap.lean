@@ -1,5 +1,10 @@
-import SharpEndpoint
-import Target
+module
+
+public import SharpEndpoint
+public import Target
+
+@[expose] public section
+
 
 /-!
 Scalar parts of the revised C09, C14a and B01 from

@@ -1,4 +1,9 @@
-import SharpLargeLow
+module
+
+public import SharpLargeLow
+
+@[expose] public section
+
 
 /-! A12 §5. A second application of the ordered comparison forces
 the prior action on all of Y. It also excludes two adjacent holes. -/

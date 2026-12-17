@@ -1,5 +1,10 @@
-import SharpSupportSound
-import SharpEulerPrice
+module
+
+public import SharpSupportSound
+public import SharpEulerPrice
+
+@[expose] public section
+
 
 /-! W02. The coefficient of the area error is at least twice the
 height plus the normalized gap. The comparison remains strict at

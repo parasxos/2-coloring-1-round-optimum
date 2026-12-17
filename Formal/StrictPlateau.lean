@@ -1,4 +1,9 @@
-import StrictPlateauSum
+module
+
+public import StrictPlateauSum
+
+@[expose] public section
+
 
 /-!
 Z07 through Z09. Joint plateau localization and deficit for actual

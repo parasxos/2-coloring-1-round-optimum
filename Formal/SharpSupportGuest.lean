@@ -1,4 +1,9 @@
-import StrictWeightedSplit
+module
+
+public import StrictWeightedSplit
+
+@[expose] public section
+
 
 /-! R13. The gain for the trial at a new rank, with the full band bonus. -/
 open Set MeasureTheory Filter

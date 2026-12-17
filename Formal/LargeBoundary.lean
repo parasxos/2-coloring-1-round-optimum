@@ -1,7 +1,12 @@
-import LargeLimit
-import LargeRaise
-import LargeSum
-import SharpLargeBridge
+module
+
+public import LargeLimit
+public import LargeRaise
+public import LargeSum
+public import SharpLargeBridge
+
+@[expose] public section
+
 
 /-! A12 and A13. The price at the initial trace follows from the
 exact finite comparison on every interval, by a one-sided limit. -/

@@ -1,4 +1,9 @@
-import SharpInversion
+module
+
+public import SharpInversion
+
+@[expose] public section
+
 
 /-!
 C04. The bottom sign is strict, including on the equality set.

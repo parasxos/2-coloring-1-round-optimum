@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
+
 
 /-! Exact dyadic enclosures with unbounded signed numerators.
 The scale agrees with the discovery checker. Division by an interval

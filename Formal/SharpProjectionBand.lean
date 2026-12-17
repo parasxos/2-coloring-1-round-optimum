@@ -1,5 +1,10 @@
-import SharpProjectionEdges
-import SharpProjectionInverse
+module
+
+public import SharpProjectionEdges
+public import SharpProjectionInverse
+
+@[expose] public section
+
 
 /-! P04–P06. Trace consequences of the four projection inequalities,
 including the exact first constant interval when one actual

@@ -1,4 +1,9 @@
-import GapArea
+module
+
+public import GapArea
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

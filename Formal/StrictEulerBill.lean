@@ -1,4 +1,9 @@
-import StrictEulerSlack
+module
+
+public import StrictEulerSlack
+
+@[expose] public section
+
 
 /-! R10. Retain the actual two exterior prices on the arms before applying any chord relaxation. -/
 open Set MeasureTheory Filter
@@ -49,7 +54,7 @@ lemma last_upper (hα:height g l+Large.gap g ≤ α g l) :
         linarith only [hα,k_rows a.flat.meas a.flat.alt hy.2]) (dA_range a l y).1]
   by_cases hh : y∈H g l (α g l)
   · rwa [indicator_of_mem hh]
-  have hv : y∈F g l := by_contra fun h => hh ((iff_of_eq he).mpr ⟨hy,h⟩)
+  have hv : y∈F g l := by_contra fun h => hh (he.mpr ⟨hy,h⟩)
   rw [indicator_of_notMem hh]
   refine hc.trans (mul_nonpos_of_nonpos_of_nonneg ?_ (T_nn _ _ _))
   rw [show M g l y=0 from sub_eq_zero.mpr hv.2.symm]
@@ -73,7 +78,7 @@ lemma first_upper :
         (measurable_const.prodMk measurable_id)).int.integrableOn
         (integrable_const _) measurableSet_Ioo (fun _ _ => (ind_box _ _).2)
     rwa [setIntegral_const,smul_eq_mul,mul_one,band_mass a.term.sel] at hh
-  have hv : y∈FC g l := by_contra fun h' => h ((iff_of_eq he).mpr ⟨hy,h'⟩)
+  have hv : y∈FC g l := by_contra fun h' => h (he.mpr ⟨hy,h'⟩)
   rw [indicator_of_notMem h,firstGain,show nA g l y=0 from sub_eq_zero.mpr hv.2.symm]
   linarith only [Fwd_cost g l y,mul_nonneg c.pos.le (ri_nn g l y)]
 

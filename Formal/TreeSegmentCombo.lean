@@ -1,5 +1,10 @@
-import TreeSegmentPair
-import TreeSegmentDual
+module
+
+public import TreeSegmentPair
+public import TreeSegmentDual
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

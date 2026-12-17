@@ -1,4 +1,9 @@
-import StrictLiftChild
+module
+
+public import StrictLiftChild
+
+@[expose] public section
+
 
 /-! W11–W18. Four-rank change of variables from the parent to the normalized child. -/
 open Set MeasureTheory Filter

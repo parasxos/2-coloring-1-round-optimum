@@ -1,7 +1,12 @@
-import Moments
-import SharpPrefix
-import TreeScale
-import Target
+module
+
+public import Moments
+public import SharpPrefix
+public import TreeScale
+public import Target
+
+@[expose] public section
+
 
 open MeasureTheory Set
 open scoped unitInterval

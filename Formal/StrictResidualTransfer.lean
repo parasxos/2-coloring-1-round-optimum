@@ -1,4 +1,9 @@
-import StrictResidualCap
+module
+
+public import StrictResidualCap
+
+@[expose] public section
+
 
 /-! R09. Keep actual band weights when transferring the band-centre price back to the high cube. -/
 open Set MeasureTheory Filter

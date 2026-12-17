@@ -1,6 +1,11 @@
-import TreeEulerCount
-import TreeEulerPrice
-import StrictIntervalMass
+module
+
+public import TreeEulerCount
+public import TreeEulerPrice
+public import StrictIntervalMass
+
+@[expose] public section
+
 
 /-! R10. The Euler identity on the original optimal representative.
 Only a single band marker is needed. The derivative fixes the full parent

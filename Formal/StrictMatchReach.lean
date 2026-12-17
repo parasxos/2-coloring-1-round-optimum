@@ -1,4 +1,9 @@
-import StrictMatchSource
+module
+
+public import StrictMatchSource
+
+@[expose] public section
+
 
 /-! K05. Exact low row thresholds at every regular upper rank. -/
 open Set MeasureTheory Filter

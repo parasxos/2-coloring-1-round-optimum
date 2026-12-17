@@ -1,4 +1,9 @@
-import StrictLiftVoid
+module
+
+public import StrictLiftVoid
+
+@[expose] public section
+
 
 /-! W11–W18. The nominal values of the endpoint interactions. -/
 open Set MeasureTheory Filter

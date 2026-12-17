@@ -1,6 +1,11 @@
-import TreeKernelMix
-import TreeEndpoints
-import SharpTradeTrace
+module
+
+public import TreeKernelMix
+public import TreeEndpoints
+public import SharpTradeTrace
+
+@[expose] public section
+
 
 /-! The two lower endpoints, and the sum of the two mixed kernels. -/
 open Set MeasureTheory Filter

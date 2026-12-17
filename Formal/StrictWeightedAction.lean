@@ -1,5 +1,10 @@
-import StrictWeightedOrder
-import StrictWeightedSections
+module
+
+public import StrictWeightedOrder
+public import StrictWeightedSections
+
+@[expose] public section
+
 
 /-! W07. Integrate positions against the removed interval. -/
 open Set MeasureTheory Filter

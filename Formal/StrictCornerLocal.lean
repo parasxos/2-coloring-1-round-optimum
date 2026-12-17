@@ -1,4 +1,9 @@
-import StrictCornerWidth
+module
+
+public import StrictCornerWidth
+
+@[expose] public section
+
 
 /-! W09. A reverse jump produces positive mass with arbitrarily small forward width. -/
 open Set MeasureTheory Filter

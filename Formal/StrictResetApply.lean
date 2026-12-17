@@ -1,4 +1,9 @@
-import StrictResetPrice
+module
+
+public import StrictResetPrice
+
+@[expose] public section
+
 
 /-! A09. A family of ordered pairs with common incident prices can
 be reset simultaneously to the same limiting actions, with no change

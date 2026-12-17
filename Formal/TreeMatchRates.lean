@@ -1,5 +1,10 @@
-import TreeLiftStrict
-import TreeWeightedPairTrial
+module
+
+public import TreeLiftStrict
+public import TreeWeightedPairTrial
+
+@[expose] public section
+
 
 open Set MeasureTheory Filter
 open scoped unitInterval Classical Topology

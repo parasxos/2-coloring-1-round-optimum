@@ -1,4 +1,9 @@
-import SharpChildTest
+module
+
+public import SharpChildTest
+
+@[expose] public section
+
 
 /-! W10. The case of nearby shifted cuts works for either orientation. -/
 noncomputable section
