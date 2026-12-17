@@ -19,6 +19,8 @@ where r is the positive root of r³ + 3r = 1 and u is the unique root of
 (4 − 6r²)u³ − 9u² + 6u − 1 = 0 in (0.2546266, 0.2546267). An explicit rule
 attains it.
 
+The paper is [arXiv:2612.26328](https://arxiv.org/abs/2612.26328).
+
 ## Status
 
 This repository is best read as research data: a statement and a
@@ -146,8 +148,11 @@ bound, the Lean files and declarations that carry it.
 @misc{Moschovakos2026ExactOptimum,
   author = {Paris Moschovakos},
   title = {The exact optimum for 2-coloring cycles in one round},
-  howpublished = {Machine-checked proof, \url{https://github.com/parasxos/2-coloring-1-round-optimum}},
-  year = {2026}
+  year = {2026},
+  eprint = {2612.26328},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.DC},
+  note = {Machine-checked proof at \url{https://github.com/parasxos/2-coloring-1-round-optimum}}
 }
 ```
 

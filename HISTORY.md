@@ -3,6 +3,12 @@
 Corrections and additions are listed here, newest first. Earlier states remain
 in the Git history.
 
+## 17 December 2026
+
+- Added the arXiv identifier of the paper, arXiv:2612.26328 (`README.md`,
+  `Formal/formalization.yaml`).
+- No change to the proof.
+
 ## 16 December 2026
 
 - Added a standalone statement of the result and proofs of it from the main

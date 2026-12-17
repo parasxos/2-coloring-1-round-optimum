@@ -11,6 +11,7 @@ project:
 sources:
   - title: "The exact optimum for 2-coloring cycles in one round"
     authors: ["Paris Moschovakos"]
+    id: "arXiv:2612.26328"
     type: article
     relationship: formalizes
     note: "The article proves the upper bound and outlines the lower bound. The complete proof of the lower bound exists only in this formalization."
