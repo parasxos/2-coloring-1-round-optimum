@@ -15,7 +15,7 @@ sources:
     id: "arXiv:2612.26328"
     type: paper
     relationship: formalizes
-    note: "The article proves the upper bound and outlines the lower bound. The complete proof of the lower bound exists only in this formalization."
+    note: "The article proves the upper bound and outlines the lower bound. This formalization contains a complete proof of the lower bound."
 
   - title: "2-Coloring Cycles in One Round"
     authors: ["Maxime Flin", "Alesya Raevskaya", "Ronja Stimpert", "Jukka Suomela", "Qingxin Yang"]
@@ -39,7 +39,14 @@ classification:
 automation:
   methods:
     - method: agent
-  notes: "Obtained with two frontier AI models."
+      models: ["gpt-6.3-astra"]
+      framework: "Codex"
+      tool_setup: "Found the exact value, wrote the written proof, and wrote the Lean development and its proof. For the port to Lean 4.37 it repaired 165 proofs."
+    - method: agent
+      models: ["claude-fable-5-2"]
+      framework: "Claude Code"
+      tool_setup: "Reviewed the written proof independently of the model that wrote it, rebuilt the Lean proof from a clean state, replayed it in the kernel and checked that the Lean statement is the problem as posed. For the port it checked that no statement changed and rebuilt the project."
+  notes: "Paris Moschovakos chose the problem, set up and directed the models, and decided what was released. The mathematical argument and the Lean code were written by the models. README.md, section How it was produced, gives the same account."
 
 status:
   scope: "Complete proof of the main result."
@@ -78,8 +85,9 @@ fidelity:
     proof of the lower bound and not a proof. See OUTLINE.md.
 
 review:
-  status: unchecked
-  notes: "No review by outside mathematicians."
+  status: agent-reviewed
+  reviewers: ["claude-fable-5-2"]
+  notes: "Claude Fable 5.2 reviewed the written proof and audited the Lean statement, independently of GPT-6.3 Astra, which wrote them. No outside mathematician has reviewed the proof."
 
 acknowledgements: >-
   Thanks to the authors of Lean 4, Mathlib and the other imported libraries,

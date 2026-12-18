@@ -1,8 +1,9 @@
 # The exact optimum for 2-coloring cycles in one round
 
 This repository contains a machine-checked proof, in Lean 4, of the result
-below. The result was obtained by Paris Moschovakos (CERN) with two
-frontier AI models.
+below. The result was obtained by Paris Moschovakos (CERN) with two AI
+models, GPT-6.3 Astra and Claude Fable 5.2. See
+[How it was produced](#how-it-was-produced).
 
 ## Result
 
@@ -160,6 +161,24 @@ bound, the Lean files and declarations that carry it.
   note = {Machine-checked proof at \url{https://github.com/parasxos/2-coloring-1-round-optimum}}
 }
 ```
+
+## How it was produced
+
+GPT-6.3 Astra (OpenAI), run in Codex, found the exact value, wrote the
+written proof, and wrote the Lean development and its proof.
+
+Claude Fable 5.2 (Anthropic), run in Claude Code, reviewed the written proof
+independently of the model that wrote it, rebuilt the Lean proof from a clean
+state, replayed it in the kernel and checked that the Lean statement is the
+problem as posed.
+
+For the port to Lean 4.37, GPT-6.3 Astra repaired the proofs of 165 lemmas
+and theorems, and Claude Fable 5.2 checked that no statement changed and
+rebuilt the project.
+
+Paris Moschovakos chose the problem, set up and directed the models, and
+decided what was released. The mathematical argument and the Lean code were
+written by the models. No outside mathematician has reviewed the proof.
 
 ## Credit
 

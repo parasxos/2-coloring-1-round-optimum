@@ -3,6 +3,14 @@
 Corrections and additions are listed here, newest first. Earlier states remain
 in the Git history.
 
+## 18 December 2026
+
+- Named the two AI models and described what they and the author did
+  (`README.md`, section How it was produced, and `Formal/formalization.yaml`).
+- The source note for arXiv:2612.26328 now says only that this formalization
+  contains a complete proof of the lower bound.
+- No change to the proof.
+
 ## 17 December 2026
 
 - Ported the sources to Lean 4.37.0, Mathlib v4.37.0 and Lean's module
