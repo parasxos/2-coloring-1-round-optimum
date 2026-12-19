@@ -1,7 +1,8 @@
 # The exact optimum for 2-coloring cycles in one round
 
-This repository contains a machine-checked proof, in Lean 4, of the result
-below. The result was obtained by Paris Moschovakos (CERN) with two AI
+This repository contains a Lean 4 proof of the result below and
+[optional arithmetic checks](#optional-arithmetic-checks) for the written
+proof. The result was obtained by Paris Moschovakos (CERN) with two AI
 models, GPT-6.3 Astra and Claude Fable 5.2. See
 [How it was produced](#how-it-was-produced).
 
@@ -22,11 +23,41 @@ attains it.
 
 The paper is [arXiv:2612.26328](https://arxiv.org/abs/2612.26328).
 
+## The written proof
+
+Version 1 gives the exact value and the algorithm that attains it. The
+v2 manuscript adds a self-contained proof of the lower bound. It allows
+a rule to omit an interval of labels in exchange for an explicit payment.
+At fixed total length and gap between the cuts, the proof chooses a
+maximizer with the shortest retained interval. After reflection and
+rescaling, the unchanged part of the rule competes in the same enlarged
+problem. This comparison recovers the parameters of the recursion.
+
+Section 6 explains the comparison. Appendices A to I give the details
+needed to check the proof by hand. Appendix J relates it to the
+[original Lean proof at `23d8240`](https://github.com/parasxos/2-coloring-1-round-optimum/tree/23d8240bf37b688e84f40ece906558445b2c0484/Formal).
+Lean establishes the same theorem by a different argument.
+
+## Optional arithmetic checks
+
+From the repository root, use Python 3.11 or newer with assertions enabled.
+Only the standard library is needed.
+
+```sh
+unset PYTHONOPTIMIZE
+python3 -B checks/run.py
+```
+
+The runner stops on failure. A successful run ends with `All checks passed.`
+The [ten checks](checks/README.md) cover selected identities, rational
+bounds and finite counting examples. They supply no input to the paper.
+The analytic arguments and their hypotheses still require a separate reading.
+
 ## Status
 
 This repository is best read as research data: a statement and a
 machine-checked proof of it, produced with AI models. No outside
-mathematician has reviewed it. The checks below establish that Lean accepts
+mathematician has reviewed it. The kernel checks below establish that Lean accepts
 the proof. They do not replace a reading of the statement, and they say
 nothing about parts that are not formalized. Corrections will be recorded in
 [HISTORY.md](HISTORY.md).
@@ -40,7 +71,7 @@ On credit, precedence and concurrent work we defer to the community.
 | Kernel replay | Passed in the Lean kernel and in four other checkers (lean4lean, nanoda, con-leche, con-ron), with `lake comparator --paranoid`, run without its sandbox |
 | Statement | Uses the definitions of Flin et al. unchanged. A standalone statement that imports only Mathlib is in `Formal/ComparatorChallenges`, and Comparator accepts the proof of it |
 | Toolchain | Lean 4.37.0 and Mathlib v4.37.0, with Lean's module system |
-| Human-readable proof | Upper bound only. For the lower bound there is an outline, [OUTLINE.md](OUTLINE.md) |
+| Human-readable proof | The v2 manuscript gives both bounds. [OUTLINE.md](OUTLINE.md) maps the separate Lean proof of the lower bound. |
 | Outside review | None |
 
 ## The theorems
@@ -100,7 +131,7 @@ reversed at each child. The correspondence between the two descriptions is
 not formalized. Lean proves the value for the witness. The paper proves it
 for the rule as written there.
 
-## Checking the proof
+## Checking the Lean proof
 
 You need Git, [elan](https://github.com/leanprover/elan) and Python 3.
 
@@ -164,10 +195,10 @@ bound, the Lean files and declarations that carry it.
 
 ## How it was produced
 
-GPT-6.3 Astra (OpenAI), run in Codex, found the exact value, wrote the
-written proof, and wrote the Lean development and its proof.
+GPT-6.3 Astra (OpenAI), run in Codex, found the exact value and wrote
+the original mathematical argument and Lean proof.
 
-Claude Fable 5.2 (Anthropic), run in Claude Code, reviewed the written proof
+Claude Fable 5.2 (Anthropic), run in Claude Code, reviewed the original argument
 independently of the model that wrote it, rebuilt the Lean proof from a clean
 state, replayed it in the kernel and checked that the Lean statement is the
 problem as posed.
@@ -176,9 +207,11 @@ For the port to Lean 4.37, GPT-6.3 Astra repaired the proofs of 165 lemmas
 and theorems, and Claude Fable 5.2 checked that no statement changed and
 rebuilt the project.
 
-Paris Moschovakos chose the problem, set up and directed the models, and
-decided what was released. The mathematical argument and the Lean code were
-written by the models. No outside mathematician has reviewed the proof.
+GPT-6.3 Astra produced the new written argument and the optional programs
+for v2. Multiple sessions of the same model checked the new argument.
+
+Paris Moschovakos initiated and directed the project and decided what
+to release. No outside mathematician has reviewed the proof.
 
 ## Credit
 
