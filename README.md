@@ -1,8 +1,8 @@
 # The exact optimum for 2-coloring cycles in one round
 
 This repository contains a Lean 4 proof of the result below and
-[optional arithmetic checks](#optional-arithmetic-checks) for the written
-proof. The result was obtained by Paris Moschovakos (CERN) with two AI
+[optional arithmetic checks](#optional-arithmetic-checks) for a written
+proof of the lower bound that is in preparation. The result was obtained by Paris Moschovakos (CERN) with two AI
 models, GPT-6.3 Astra and Claude Fable 5.2. See
 [How it was produced](#how-it-was-produced).
 
@@ -25,15 +25,17 @@ The paper is [arXiv:2612.26328](https://arxiv.org/abs/2612.26328).
 
 ## The written proof
 
-Version 1 gives the exact value and the algorithm that attains it. The
-v2 manuscript adds a self-contained proof of the lower bound. It allows
+Version 1 of the paper gives the exact value and the algorithm that
+attains it, and outlines the proof of the lower bound. Version 2, in
+preparation and not yet public, adds a self-contained written proof of
+the lower bound. It allows
 a rule to omit an interval of labels in exchange for an explicit payment.
 At fixed total length and gap between the cuts, the proof chooses a
 maximizer with the shortest retained interval. After reflection and
 rescaling, the unchanged part of the rule competes in the same enlarged
 problem. This comparison recovers the parameters of the recursion.
 
-Section 6 explains the comparison. Appendices A to I give the details
+In version 2, Section 6 explains the comparison. Appendices A to I give the details
 needed to check the proof by hand. Appendix J relates it to the
 [original Lean proof at `23d8240`](https://github.com/parasxos/2-coloring-1-round-optimum/tree/23d8240bf37b688e84f40ece906558445b2c0484/Formal).
 Lean establishes the same theorem by a different argument.
@@ -71,7 +73,7 @@ On credit, precedence and concurrent work we defer to the community.
 | Kernel replay | Passed in the Lean kernel and in four other checkers (lean4lean, nanoda, con-leche, con-ron), with `lake comparator --paranoid`, run without its sandbox |
 | Statement | Uses the definitions of Flin et al. unchanged. A standalone statement that imports only Mathlib is in `Formal/ComparatorChallenges`, and Comparator accepts the proof of it |
 | Toolchain | Lean 4.37.0 and Mathlib v4.37.0, with Lean's module system |
-| Human-readable proof | The v2 manuscript gives both bounds. [OUTLINE.md](OUTLINE.md) maps the separate Lean proof of the lower bound. |
+| Human-readable proof | Version 1 proves the upper bound and outlines the lower bound. A written proof of the lower bound is in preparation for version 2. [OUTLINE.md](OUTLINE.md) maps the Lean proof of the lower bound. |
 | Outside review | None |
 
 ## The theorems
@@ -208,7 +210,7 @@ and theorems, and Claude Fable 5.2 checked that no statement changed and
 rebuilt the project.
 
 GPT-6.3 Astra produced the new written argument and the optional programs
-for v2. Multiple sessions of the same model checked the new argument.
+for version 2, which is in preparation. Multiple sessions of the same model checked the new argument.
 
 Paris Moschovakos initiated and directed the project and decided what
 to release. No outside mathematician has reviewed the proof.

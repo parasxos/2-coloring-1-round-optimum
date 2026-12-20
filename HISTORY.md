@@ -3,6 +3,11 @@
 Corrections and additions are listed here, newest first. Earlier states remain
 in the Git history.
 
+## 20 December 2026
+
+- The README now says that the written proof of the lower bound is in
+  preparation for version 2 of the paper, which is not yet public.
+
 ## 18 December 2026
 
 - Named the two AI models and described what they and the author did
